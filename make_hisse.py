@@ -157,7 +157,7 @@ def draw_chart(sc, prog, entry=False, peak=False, now=False, t=0.0):
         d.rounded_rectangle((P2(ex + 4, ey - 52), P2(ex + 190, ey - 20)), 10, fill=(255, 212, 0, 255)); d.text(P2(ex + 97, ey - 36), "KAPANIŞ " + tr(PRICE[0]) + " $", font=anton(26), fill=(0, 0, 0), anchor="mm")
     if peak and prog >= 0.99:
         ex, ey = pts[1]; d.ellipse((P2(ex - 9, ey - 9), P2(ex + 9, ey + 9)), fill=(255, 255, 255, 255), outline=(60, 230, 140, 255), width=4)
-        d.rounded_rectangle((P2(ex - 190, ey + 10), P2(ex - 10, ey + 42)), 10, fill=(60, 230, 140, 255)); d.text(P2(ex - 100, ey + 26), "ÖĞLE " + tr(PRICE[1]) + " $", font=anton(26), fill=(0, 0, 0), anchor="mm")
+        d.rounded_rectangle((P2(ex - 190, ey + 10), P2(ex - 10, ey + 42)), 10, fill=(60, 230, 140, 255)); d.text(P2(ex - 100, ey + 26), CFG.get("seans","ÖĞLE") + " " + tr(PRICE[1]) + " $", font=anton(26), fill=(0, 0, 0), anchor="mm")
 
 # ---------------------------------------------------------------- KARE
 def frame(t):
@@ -253,12 +253,12 @@ def frame(t):
             d.text((360, 320), CFG["ticker"], font=anton(84), fill=WHITE, anchor="mm"); d.text((190, 420), tr(PRICE[0]) + " $", font=anton(64), fill=(255, 212, 0), anchor="mm"); d.text((530, 420), tr(PRICE[1]) + " $", font=anton(64), fill=(255, 212, 0), anchor="mm")
             d.line((300, 420, 400, 420), fill=(255, 212, 0), width=10); d.polygon([(420, 420), (390, 395), (390, 445)], fill=(255, 212, 0))
             d.text((360, 540), "+%" + CFG["yuzde"], font=anton(120), fill=(60, 230, 140), anchor="mm")
-            d.text((360, 640), "ÖNCEKİ KAPANIŞTAN ÖĞLEYE FİYAT HAREKETİ", font=anton(26), fill=(170, 185, 215), anchor="mm")
+            d.text((360, 640), "ÖNCEKİ KAPANIŞTAN " + CFG.get("seans","ÖĞLE") + " FİYATINA HAREKET", font=anton(26), fill=(170, 185, 215), anchor="mm")
     if "warn" in fx:
         a = back_out((t - st) / 0.35)
         if a > 0.05:
             d = ImageDraw.Draw(img); d.rounded_rectangle((50, 300, 670, 560), 28, fill=(255, 212, 0), outline=BLACK, width=6)
-            d.text((360, 385), "ÖĞLE FİYATI", font=anton(80), fill=BLACK, anchor="mm"); d.text((360, 470), "SATIŞ FİYATI DEĞİL", font=anton(64), fill=(200, 30, 30), anchor="mm")
+            d.text((360, 385), CFG.get("seans","ÖĞLE") + " FİYATI", font=anton(64 if len(CFG.get("seans","ÖĞLE")) > 6 else 80), fill=BLACK, anchor="mm"); d.text((360, 470), "SATIŞ FİYATI DEĞİL", font=anton(64), fill=(200, 30, 30), anchor="mm")
     if "endcard" in fx:
         a = back_out((t - st) / 0.35)
         if a > 0.05:

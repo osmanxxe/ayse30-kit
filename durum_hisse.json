@@ -1,7 +1,9 @@
 {
- "son_gun": 2,
- "kullanilan_tickerlar": [],
+ "son_gun": 3,
+ "kullanilan_tickerlar": [
+  "TKLF"
+ ],
  "paylasim_saati": "22:21 Europe/Istanbul",
  "hesap": "ayse30_gun (TikTok)",
- "not": "Kullanici Gun 1 ve 2'yi kendisi paylasti; seri Gun 3'ten baslar (N=son_gun+1). Kanal cumlesi: 'Hisseleri merak ediyorsaniz ya da siz de girmek isterseniz, kanalin linki biyografide, gelebilirsiniz.'"
+ "not": "Gun 3 (TKLF) 18 Aralik 22:14 paylasildi (kullanici istegiyle, test videosu). Seri Gun 4'ten devam eder. Hisse serisi Zeynep/Lara (13:30) serisinden AYRI; karistirma."
 }

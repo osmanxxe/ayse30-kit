@@ -289,6 +289,8 @@ def frame(t):
         tag(img, VOTE[0], 200, 330, TIMES[v0][0], t, bg_col=(60, 170, 160), fg=WHITE, size=44, rot=-5)
         tag(img, VOTE[1], 500, 430, TIMES[v0][0] + 0.4, t, bg_col=(255, 77, 141), fg=WHITE, size=44, rot=5)
         if "yaz" in fx: outlined(img, (360, 560), "YORUMLARA YAZ", anton(56), WHITE, 7)
+    if "yaz" in fx and not VOTE:
+        outlined(img, (360, 330), "YORUMLARA YAZ", anton(64), YEL, 8)
     if "follow" in fx:
         outlined(img, (360, 200), "TAKİP ET", anton(84), YEL, 8); outlined(img, (360, 290), HANDLE, anton(52), WHITE, 6)
         outlined(img, (360, 360), "YARIN DEVAM", anton(40), WHITE, 5)

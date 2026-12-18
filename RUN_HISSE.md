@@ -16,12 +16,12 @@ Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gu
 - Videoda TEK uyarı cümlesi: "Bu <seans/zirve> fiyatı, satış fiyatı değil." Başka uyarı cümlesi ekleme.
 - Risk uyarısı yalnızca bitiş kartında ve alt uyarı yazısında ("Yatırımlar risk içerir. Geçmiş performans gelecekteki getirileri garanti etmez."), anlatıma sokulmaz. Bitiş kartı "ABD BORSASI | ANALİZLER | EĞİTİM". Alt yazı (disc) sona kadar görünür.
 - "Zirve/kâr/kazandım" yok; yükseliş vaadi yok.
-- Sondaki kanal çağrısı: "Hisseleri merak ediyorsanız ya da siz de girmek isterseniz, kanalın linki biyografide, gelebilirsiniz." (Girdiğim işlemleri paylaştığım kanal cümlesi sadece kullanıcının gerçek işlemi olan videoda.) Sonda: "Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz."
+- Sondaki kanal çağrısı: "Girdiğimiz hisseleri kaçırmamak için biyografideki bağlantıdan kanala gelin." (Girdiğim işlemleri paylaştığım kanal cümlesi sadece kullanıcının gerçek işlemi olan videoda.) Sonda: "Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz."
 
 ## TikTok açıklaması: HER ZAMAN BOŞ (text yok, metadata.tiktok.title yok, hashtag yok). Kullanıcı notundaki caption şablonu TikTok'ta KULLANILMAZ.
 
 ## Metin şablonu (nötr, 12 cümle = 12 sahne, ~35 sn) — ses/hisse_gun01.txt ve bolumler/hisse_gun01.py örnek
-Gün N. Bu grafiğe bak, bir hisse <dönem/seans> <X> katına çıktı. Bugünün öne çıkan hissesi <TICKER>. Önceki kapanış <fiyat>. <Seans> fiyatı <fiyat>. Yaklaşık yüzde <Z> hareket. Bu <seans> fiyatı, satış fiyatı değil. Bu gün N, yarın gün N+1'de yeni bir hisseye bakacağız. Hisseleri merak ediyorsanız ya da siz de girmek isterseniz, kanalın linki biyografide, gelebilirsiniz. Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz.
+Gün N. Bu grafiğe bak, bir hisse <dönem/seans> <X> katına çıktı. Bugünün öne çıkan hissesi <TICKER>. Önceki kapanış <fiyat>. <Seans> fiyatı <fiyat>. Yaklaşık yüzde <Z> hareket. Bu <seans> fiyatı, satış fiyatı değil. Bu gün N, yarın gün N+1'de yeni bir hisseye bakacağız. Girdiğimiz hisseleri kaçırmamak için biyografideki bağlantıdan kanala gelin. Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz.
 Sayılar harfle; ticker sesli harf harf ("Ti-Key-El-Ef"), altyazıda gerçek ticker (kelime sayısı aynı). ses/hisse_gunNN_tts.txt (sesli) + ses/hisse_gunNN.txt (altyazı).
 
 ## Adımlar

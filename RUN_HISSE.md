@@ -1,23 +1,35 @@
 # Hisse serisi — günlük otomasyon (TikTok ayse30_gun, seans içi çalışır)
 
-ZAMANLAMA (kullanıcı talimatı): Görev piyasa saatinde (yaklaşık 22:20 Europe/Istanbul = 14:20 ET) çalışır; hisseyi O ANKİ canlı seanstaki en yüksek yükselenler arasından seç (stockanalysis.com gainers, Yahoo/Benzinga gainers; sayfanın şu anki saatli olduğunu doğrula). Hafta sonu/tatilde son işlem gününün seanslarına bak. Videoyu hazırla ve hemen paylaş (shareNow); fiyat etiketi "SEANS" olur ve seans içi fiyat değişebileceği için doğrulanmış anlık fiyatı kullan.
+Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gunNN.py, durum.json, RUN.md) dokunma. Soru sorma, kod gösterme (otomatik çalışmada).
 
-Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gunNN.py, durum.json, RUN.md) dokunma. Soru sorma, kod gösterme.
+## Zamanlama ve seçim (kullanıcı talimatı)
+- Görev piyasa saatinde (~22:20 Europe/Istanbul = 14:20 ET) çalışır, videoyu hazırlar ve hemen paylaşır (shareNow).
+- Yalnızca %40 ve üzeri yükselmiş hisse. Önce O ANKİ canlı seans (piyasa öncesi / normal seans / piyasa sonrası; hangisindeysek) en yüksek yükselenler; yoksa günün diğer seansları; yoksa haftalık (son 5 işlem günü); yoksa aylık. Dönemi videoda söyle, "önceki kapanış" yerine dönem başı fiyatını kullan. Hiçbirinde doğrulanmış hisse yoksa video üretme, paylaşma, sadece rapor yaz.
+- Her gün FARKLI hisse; bir hisse asla tekrar kullanılmaz (durum_hisse.json kullanilan_tickerlar). Hafta sonu/tatilde son işlem gününe bak.
+- Kaynaklar: stockanalysis.com gainers/premarket/after-hours, Yahoo, Benzinga, Motley Fool. Sayfa bugünün tarihli/saatli olmalı; mümkünse iki kaynakla doğrula; kaynaklar çelişirse o hisseyi geç. Ara fiyat UYDURMA (grafik yalnızca iki doğrulanmış fiyatı gösterir). Haber nedenini doğrulayamıyorsan söyleme.
 
-## Kesin kurallar
-- TikTok açıklaması (text) HER ZAMAN BOŞ. metadata.tiktok.title da verme. Asla açıklama/hashtag yazma.
-- SEÇİM KURALI (kullanıcı talimatı): yalnızca %40 ve üzeri yükselmiş hisseler. ABD borsasının 3 seansı da geçerli: piyasa öncesi (premarket), normal seans, piyasa sonrası (after-hours). O günün bu seanslarından birinde en az %40 yükselen, doğrulanmış bir hisse seç (kaynaklar: stockanalysis.com premarket/after-hours gainers, chartmill premarket movers, Motley Fool/Yahoo/Benzinga; sayfanın bugünün tarihli olduğunu kontrol et). Günlük (3 seans) %40 üstü bulunamazsa SIRAYLA haftalık (son 5 işlem günü), o da yoksa aylık (son ~1 ay) %40 ve üzeri yükselmiş hisseye geç; videoda dönemi açıkça söyle ("bu hafta", "bu ay") ve "önceki kapanış" yerine dönem başı fiyatını kullan, seans etiketi buna uysun (örn. "HAFTALIK"). Hiçbirinde doğrulanmış hisse yoksa video üretme, paylaşma, sadece rapor yaz. Aynı hisse bir daha ASLA kullanılmaz (durum_hisse.json kullanilan_tickerlar). Videoda hangi seans olduğunu söyle ("piyasa öncesinde", "piyasa sonrasında" ya da "seans içinde"); "önceki kapanış" ve "o anki fiyat" gerçek ve doğrulanmış olsun. Bu hisseler genelde 5 doların altındadır: aşırı oynaklık ve kayıp riski cümlesi ZORUNLU, ve bu fiyat satış fiyatı değil.
-- Her gün FARKLI hisse (durum_hisse.json kullanilan_tickerlar'da olmayan), o günün yükselenlerinden; güvenilir kaynakla (Motley Fool/Yahoo/Benzinga, tarihi bugün olan sayfa) doğrula. Doğrulayamadığın fiyatı kullanma, ara fiyat UYDURMA (grafik yalnızca iki doğrulanmış fiyatı gösterir: önceki kapanış ve gün içi fiyat).
-- "Zirve/kâr/giriş yaptım/aldım" yok. Ekranda ve seste "satış fiyatı değil", "kâr değil, fiyat hareketi" kalır. Yükseliş vaadi, yatırım tavsiyesi yok. Düşük fiyatlı hissede aşırı oynaklık/kayıp riskini bir cümleyle söyle.
-- Bitiş kartı ve alt uyarı (disc) sonuna kadar kalır. Sonda "Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz."
-- API anahtarı dosyaya yazma. Ses/video kontrolü başarısızsa hiçbir şey paylaşma, eski videoyu tekrar yollama; sadece rapor yaz.
+## GİRİŞ KURALI (kullanıcı notu, kesin)
+"Giriş yaptım / girdim / aldım" cümlesi YALNIZCA kullanıcı o gün sohbette gerçek işlemini (TICKER, giriş fiyatı, zirve fiyatı) yazdıysa ve onun rakamlarıyla kurulur. Otomatik çalışmada (kullanıcı bilgisi yok) ASLA "giriş yaptım" deme: nötr "Bugünün öne çıkan hissesi X" anlatımı kullan. Bu iki hâlde de aşağıdaki tarz geçerli.
+
+## ANLATIM TARZI (kullanıcı notu, kesin)
+- Sade, özgüvenli, kısa. Korkutucu/uyarı dolu değil: "çok kıvrak", "çok düşebilir", "riskin gerçek yüzü", "dikkat et", "risk hep var", "yatırım tavsiyesi değil", "aşırı oynaklık" gibi cümleler YOK. Geri düşüş/kırmızı grafik anlatılmaz.
+- Videoda TEK uyarı cümlesi: "Bu <seans/zirve> fiyatı, satış fiyatı değil." Başka uyarı cümlesi ekleme.
+- Risk uyarısı yalnızca bitiş kartında ve alt uyarı yazısında ("Yatırımlar risk içerir. Geçmiş performans gelecekteki getirileri garanti etmez."), anlatıma sokulmaz. Bitiş kartı "ABD BORSASI | ANALİZLER | EĞİTİM". Alt yazı (disc) sona kadar görünür.
+- "Zirve/kâr/kazandım" yok; yükseliş vaadi yok.
+- Sondaki kanal çağrısı: "Analiz ve eğitim içeriklerim için profilimdeki bağlantıya göz atabilirsin." (Girdiğim işlemleri paylaştığım kanal cümlesi sadece kullanıcının gerçek işlemi olan videoda.) Sonda: "Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz."
+
+## TikTok açıklaması: HER ZAMAN BOŞ (text yok, metadata.tiktok.title yok, hashtag yok). Kullanıcı notundaki caption şablonu TikTok'ta KULLANILMAZ.
+
+## Metin şablonu (nötr, 12 cümle = 12 sahne, ~35 sn) — ses/hisse_gun01.txt ve bolumler/hisse_gun01.py örnek
+Gün N. Bu grafiğe bak, bir hisse <dönem/seans> <X> katına çıktı. Bugünün öne çıkan hissesi <TICKER>. Önceki kapanış <fiyat>. <Seans> fiyatı <fiyat>. Yaklaşık yüzde <Z> hareket. Bu <seans> fiyatı, satış fiyatı değil. Bu gün N, yarın gün N+1'de yeni bir hisseye bakacağız. Analiz ve eğitim içeriklerim için profilimdeki bağlantıya göz atabilirsin. Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz.
+Sayılar harfle; ticker sesli harf harf ("Ti-Key-El-Ef"), altyazıda gerçek ticker (kelime sayısı aynı). ses/hisse_gunNN_tts.txt (sesli) + ses/hisse_gunNN.txt (altyazı).
 
 ## Adımlar
-1. osmanxxe/ayse30-kit oturumda yoksa add_repo (push) + klonla. durum_hisse.json oku. N = son_gun+1.
-2. Buffer (org 6b1494829a5817de0a00fe97, TikTok channel 6b257e93b77058c0401488a6): bugüne 19:30 için zaten scheduled/sent HİSSE postu varsa dur. (13:30 Zeynep postu ayrı, ona bakma.)
-3. Hisseyi seç/doğrula. hisse_cfg/gunNN.json: {"ticker","onceki","simdi","yuzde","seans"}; seans = "PİYASA ÖNCESİ" | "SEANS" | "PİYASA SONRASI" | "ÖĞLE" (grafik/uyarı kartı etiketi; kısa tut). Etiket metinlerini (bolumler/hisse_gunNN.py) ve sesi seansa göre yaz. onceki = önceki kapanış, simdi = bugünkü fiyat.
-4. ses/hisse_gunNN.txt (altyazı) ve ses/hisse_gunNN_tts.txt (sesli okunacak; ticker harf harf "Bi-Bi" gibi, aynı kelime sayısı). Şablon: ses/hisse_gun01.txt (16 cümle, ~47 sn). bolumler/hisse_gunNN.py: bolumler/hisse_gun01.py'yi kopyala; "GÜN 1/YARIN GÜN 2", etiketler (KAPANIŞ ve seans fiyatı etiketleri; make_hisse.py grafiğinde 'ÖĞLE' etiketi yerine seansa uygun etiket kullan: PİYASA ÖNCESİ / SEANS / PİYASA SONRASI, haber etiketi) ve HL güncelle. Cümle sayısı = S sayısı.
-5. Ses: ElevenLabs creative_generate_speech, eleven_multilingual_v2, voice_id KQTJakrZuLnQvH2n7LwW (Yelda), generations_count 1, _tts.txt tek seferde. creative_get_generations → preview_url, curl ile ses/hisse_gunNN.mp3. Süre 35-50 sn.
-6. `GUN=NN STILL=1,6,9,13,18,24,30,36,42,46 python3 make_hisse.py` → chk/kontrol_hisseNN.jpg'ye Read ile bak. `GUN=NN python3 hisse_mix.py`. Render: START=0 END=16, 16-32, 32-60 (GUN=NN python3 make_hisse.py), sonra `AUDIO=ses/hisse_gunNN_mix.mp3 OUT=video/Hisse_GunNN_raw.mp4 EP=N python3 birlestir.py` (video/parcalar/ önce silinir).
-7. /mnt/user-data/outputs/Hisse_GunNN.mp4'e kopyala, sync, sha256sum, upload_client_file. create_post: TikTok channel, automatic, shareNow (ya da bugün 19:30+03:00 customScheduled), assets video, text BOŞ.
-8. durum_hisse.json güncelle, yeni dosyaları commit+push. En fazla 4 satır rapor.
+1. osmanxxe/ayse30-kit oturumda yoksa add_repo (push) + klonla. durum_hisse.json oku; N = son_gun+1. Bugüne zaten paylaşılmış/planlı HİSSE postu varsa dur (Buffer org 6b1494829a5817de0a00fe97, TikTok channel 6b257e93b77058c0401488a6; Zeynep 13:30 postu ayrı).
+2. Hisseyi seç/doğrula. hisse_cfg/gunNN.json: {"ticker","onceki","simdi","yuzde","seans"}; seans = "PİYASA ÖNCESİ" | "SEANS" | "PİYASA SONRASI" | "HAFTALIK" | "AYLIK" (kısa etiket).
+3. Metin + sahne planı: hisse_gun01 dosyalarını kopyalayıp güncelle (cümle sayısı = S sayısı). hisse_mix.py efekt indeksleri 12 sahneli şablona göredir (ticker=5, uyarı=6, geçiş=7, kapanış=8).
+4. Ses: ElevenLabs creative_generate_speech, eleven_multilingual_v2, voice_id KQTJakrZuLnQvH2n7LwW (Yelda), generations_count 1; creative_get_generations → preview_url, curl ile ses/hisse_gunNN.mp3. Süre 25-50 sn.
+5. `GUN=NN STILL=1,5,9,13,18,24,30 python3 make_hisse.py` → chk/kontrol_hisseNN.jpg'ye Read ile bak. `GUN=NN python3 hisse_mix.py`. Render parça parça: START=0 END=17, 17-34, 34-60; sonra `rm -rf video/parcalar` öncesi yapılmış olmalı; `AUDIO=ses/hisse_gunNN_mix.mp3 OUT=video/Hisse_GunNN.mp4 EP=N python3 birlestir.py`.
+6. /mnt/user-data/outputs/Hisse_GunNN.mp4'e kopyala, sync, sha256sum, upload_client_file. create_post: TikTok channel, automatic, shareNow, assets video, text BOŞ.
+7. durum_hisse.json güncelle, yeni dosyaları commit+push. En fazla 4 satır rapor.
+- Ses/video kontrolü başarısızsa hiçbir şey paylaşma. API anahtarı dosyaya yazma. osmanxxe/onurbey-2 ve nasdaqmete-video'ya dokunma.

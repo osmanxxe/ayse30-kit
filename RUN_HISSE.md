@@ -1,4 +1,6 @@
-# Hisse serisi — günlük otomasyon (TikTok ayse30_gun, akşam postu)
+# Hisse serisi — günlük otomasyon (TikTok ayse30_gun, seans içi çalışır)
+
+ZAMANLAMA (kullanıcı talimatı): Görev piyasa saatinde (yaklaşık 22:20 Europe/Istanbul = 14:20 ET) çalışır; hisseyi O ANKİ canlı seanstaki en yüksek yükselenler arasından seç (stockanalysis.com gainers, Yahoo/Benzinga gainers; sayfanın şu anki saatli olduğunu doğrula). Hafta sonu/tatilde son işlem gününün seanslarına bak. Videoyu hazırla ve hemen paylaş (shareNow); fiyat etiketi "SEANS" olur ve seans içi fiyat değişebileceği için doğrulanmış anlık fiyatı kullan.
 
 Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gunNN.py, durum.json, RUN.md) dokunma. Soru sorma, kod gösterme.
 

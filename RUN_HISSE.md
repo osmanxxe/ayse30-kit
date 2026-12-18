@@ -16,16 +16,16 @@ Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gu
 - Videoda TEK uyarı cümlesi: "Bu <seans/zirve> fiyatı, satış fiyatı değil." Başka uyarı cümlesi ekleme.
 - Risk uyarısı yalnızca bitiş kartında ve alt uyarı yazısında ("Yatırımlar risk içerir. Geçmiş performans gelecekteki getirileri garanti etmez."), anlatıma sokulmaz. Bitiş kartı "ABD BORSASI | ANALİZLER | EĞİTİM". Alt yazı (disc) sona kadar görünür.
 - "Zirve/kâr/kazandım" yok; yükseliş vaadi yok.
-- Sondaki kanal çağrısı: "Analiz ve eğitim içeriklerim için profilimdeki bağlantıya göz atabilirsin." (Girdiğim işlemleri paylaştığım kanal cümlesi sadece kullanıcının gerçek işlemi olan videoda.) Sonda: "Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz."
+- Sondaki kanal çağrısı: "Hisseleri merak ediyorsanız ya da siz de girmek isterseniz, kanalın linki biyografide, gelebilirsiniz." (Girdiğim işlemleri paylaştığım kanal cümlesi sadece kullanıcının gerçek işlemi olan videoda.) Sonda: "Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz."
 
 ## TikTok açıklaması: HER ZAMAN BOŞ (text yok, metadata.tiktok.title yok, hashtag yok). Kullanıcı notundaki caption şablonu TikTok'ta KULLANILMAZ.
 
 ## Metin şablonu (nötr, 12 cümle = 12 sahne, ~35 sn) — ses/hisse_gun01.txt ve bolumler/hisse_gun01.py örnek
-Gün N. Bu grafiğe bak, bir hisse <dönem/seans> <X> katına çıktı. Bugünün öne çıkan hissesi <TICKER>. Önceki kapanış <fiyat>. <Seans> fiyatı <fiyat>. Yaklaşık yüzde <Z> hareket. Bu <seans> fiyatı, satış fiyatı değil. Bu gün N, yarın gün N+1'de yeni bir hisseye bakacağız. Analiz ve eğitim içeriklerim için profilimdeki bağlantıya göz atabilirsin. Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz.
+Gün N. Bu grafiğe bak, bir hisse <dönem/seans> <X> katına çıktı. Bugünün öne çıkan hissesi <TICKER>. Önceki kapanış <fiyat>. <Seans> fiyatı <fiyat>. Yaklaşık yüzde <Z> hareket. Bu <seans> fiyatı, satış fiyatı değil. Bu gün N, yarın gün N+1'de yeni bir hisseye bakacağız. Hisseleri merak ediyorsanız ya da siz de girmek isterseniz, kanalın linki biyografide, gelebilirsiniz. Yarın hangi sektöre bakalım? Teknoloji mi, enerji mi? Yorumlara yaz.
 Sayılar harfle; ticker sesli harf harf ("Ti-Key-El-Ef"), altyazıda gerçek ticker (kelime sayısı aynı). ses/hisse_gunNN_tts.txt (sesli) + ses/hisse_gunNN.txt (altyazı).
 
 ## Adımlar
-1. osmanxxe/ayse30-kit oturumda yoksa add_repo (push) + klonla. durum_hisse.json oku; N = son_gun+1. Bugüne zaten paylaşılmış/planlı HİSSE postu varsa dur (Buffer org 6b1494829a5817de0a00fe97, TikTok channel 6b257e93b77058c0401488a6; Zeynep 13:30 postu ayrı).
+1. osmanxxe/ayse30-kit oturumda yoksa add_repo (push) + klonla. durum_hisse.json oku; N = son_gun+1 (seri GÜN 3'ten başlar; durum_hisse.json son_gun=2). Bugüne zaten paylaşılmış/planlı HİSSE postu varsa dur (Buffer org 6b1494829a5817de0a00fe97, TikTok channel 6b257e93b77058c0401488a6; Zeynep 13:30 postu ayrı).
 2. Hisseyi seç/doğrula. hisse_cfg/gunNN.json: {"ticker","onceki","simdi","yuzde","seans"}; seans = "PİYASA ÖNCESİ" | "SEANS" | "PİYASA SONRASI" | "HAFTALIK" | "AYLIK" (kısa etiket).
 3. Metin + sahne planı: hisse_gun01 dosyalarını kopyalayıp güncelle (cümle sayısı = S sayısı). hisse_mix.py efekt indeksleri 12 sahneli şablona göredir (ticker=5, uyarı=6, geçiş=7, kapanış=8).
 4. Ses: ElevenLabs creative_generate_speech, eleven_multilingual_v2, voice_id KQTJakrZuLnQvH2n7LwW (Yelda), generations_count 1; creative_get_generations → preview_url, curl ile ses/hisse_gunNN.mp3. Süre 25-50 sn.

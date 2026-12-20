@@ -1,6 +1,16 @@
 {
-  "son_bolum": 9,
-  "hikaye_ozeti": "Zeynep okulda Lara'nın tuzağına düştü (Gün 5), kamera kaydıyla aklandı (6), Lara cezalandırıldı (7). Mert'in telefonuna Lara'dan şantaj mesajı geldi: Mert'in gizli şarkı yazdığını kaydetmiş, sınıfa göndermekle tehdit ediyor (8). Zeynep'in fikriyle Mert sırrını sınıfın önünde kendisi şarkıyla söyledi, sınıf alkışladı, Lara'nın tehdidi boşa çıktı (9). Müdür okul yetenek yarışmasını duyurdu. Gün 9 oylaması: KATIL / VAZGEÇ (kazanan seçilmedi; hikâyeyi sen belirle, Gün 10 buradan devam eder). Karakterler: Zeynep (anlatıcı), Lara, Mert, Müdür, Anne, Lara'nın annesi (yönetim kurulu üyesi).",
+  "son_bolum": 10,
+  "hikaye_ozeti": "Zeynep okulda Lara'nın tuzağına düştü (Gün 5), kamera kaydıyla aklandı (6), Lara cezalandırıldı (7). Mert'in telefonuna Lara'dan şantaj mesajı geldi: Mert'in gizli şarkı yazdığını kaydetmiş, sınıfa göndermekle tehdit ediyor (8). Zeynep'in fikriyle Mert sırrını sınıfın önünde kendisi şarkıyla söyledi, sınıf alkışladı, Lara'nın tehdidi boşa çıktı (9). Müdür okul yetenek yarışmasını duyurdu. Gün 9 oylaması KATIL/VAZGEÇ: KATIL seçildi. Gün 10: Mert yarışmaya yazılmaya gitti ama kayıt listesinde adı silinmiş, yerine Defne yazılmıştı; Defne yazmadığına yemin etti. Lara'nın telefonuna Defne'nin hesabından 'plan tamam' mesajı düştü ama Defne Zeynep'in yanındaydı. Akşam Zeynep'in çantasında imzasız not çıktı: 'Yanındaki biri ikili oynuyor.' Şüpheliler: Hatice / Defne. Gün 10 oylaması (tahmin): HATİCE / DEFNE (kazanan seçilmedi; hikâyeyi sen belirle, Gün 11 buradan devam eder; entrika hattı: sevgili üçgeni, ikili oynayan arkadaş, gizli mesaj). Karakterler: Zeynep (anlatıcı), Lara, Mert, Müdür, Anne, Hatice, Defne, Lara'nın annesi (yönetim kurulu üyesi).",
   "ana_hesap": "ayse30_gun (TikTok)",
-  "paylasim_saati": "13:30 Europe/Istanbul"
+  "paylasim_saati": "13:30 Europe/Istanbul",
+  "performans": [
+    {
+      "bolum": 9,
+      "views": 549,
+      "ort_izleme_sn": 10.52,
+      "begeni": 20,
+      "yorum": 1,
+      "tarih": "2026-12-19"
+    }
+  ]
 }

@@ -33,3 +33,7 @@ Sayılar harfle; ticker sesli harf harf ("Ti-Key-El-Ef"), altyazıda gerçek tic
 6. /mnt/user-data/outputs/Hisse_GunNN.mp4'e kopyala, sync, sha256sum, upload_client_file. create_post: TikTok channel, automatic, shareNow, assets video, text BOŞ.
 7. durum_hisse.json güncelle, yeni dosyaları commit+push. En fazla 4 satır rapor.
 - Ses/video kontrolü başarısızsa hiçbir şey paylaşma. API anahtarı dosyaya yazma. osmanxxe/onurbey-2 ve nasdaqmete-video'ya dokunma.
+
+## Her çalışmada kayıt ve bildirim (kullanıcı onayı, 23 Aralık 2026)
+- Sonuç ne olursa olsun `hisse_log.md` dosyasına tek satır ekle: tarih saat | PAYLAŞILDI veya PAYLAŞILMADI | hisse | neden (hangi adım, hangi hata ya da hangi kaynaklara bakıldı). Commit + push et.
+- Video paylaşılamadıysa PushNotification aracıyla (ToolSearch ile yükle) kısa nedeni bildir.

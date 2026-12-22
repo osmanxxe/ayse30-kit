@@ -57,6 +57,8 @@ _girl("hatice", hair="#3a1f1a", hair_l="#6a3f3a", hair_d="#1f100c", hairstyle="b
       inner="#ffffff", pants="#3b3346", pants_d="#29232f", shoe="#5b4128", shoe_d="#3a2a1a", lash=3, makeup=True, skin="#e8b893")
 _girl("defne_z", **{**CHARS["zey2"], "folder": "art_defne_z", "hairstyle": "long", "braid_one": False, "glasses": None, "hair": "#1f1a1c", "hair_l": "#4a4044",
       "hair_d": "#0c0a0b", "skin": "#e2b08c", "skin_d": "#c8936e", "iris": "#3a2a20", "lash": 3})
+_girl("ayse", hair="#4a2618", hair_l="#8a4e30", hair_d="#28140c", hairstyle="ponytail", outfit="hoodie", top="#a98be0", top_d="#8766c4", top_l="#c9b2f0",
+      lash=4, iris="#3f7a52", earrings=True, freckles=True, skin="#f3c9a8", skin_d="#daa987")   # yeni seri: 30 Günde Yeni Ben
 EXPRS = ["normal", "blink", "happy", "sad", "shock", "eek", "scheme", "tired", "cry", "talk0", "talk1", "talk2"]
 
 

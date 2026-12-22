@@ -47,6 +47,7 @@ VOTE = None; HL = set(); PLAN = []
 MSG = ("Sınıf Grubu", "Yeni mesaj", "")          # "msgcard" efektinin yazıları (emoji koyma, kutu çıkar)
 CAL = "1"                                       # "calendar" efektindeki sayı
 CHECK = []                                      # "checklist" efektinin maddeleri
+DAY = EP                                        # ekrandaki gün numarası (yeni seride bölüm dosyası değiştirir)
 # Bölümün çekim planı: bolumler/gunNN.py  (VOTE, HL, PLAN, istenirse IK burada tanımlanır)
 exec(open(ROOT / "bolumler" / f"gun{EP:02d}.py", encoding="utf-8").read())
 GROUPS = caption_groups(WORDS, HL)
@@ -242,7 +243,7 @@ def frame(t):
     if "vote" not in fx:
         for a, b, g in GROUPS:
             if a <= t < b: caption(img, g, t, y=1010); break
-    tag(img, f"{EP}. GÜN", 95, 70, 0, t, size=34, rot=-3)
+    tag(img, f"{DAY}. GÜN", 95, 70, 0, t, size=34, rot=-3)
 
     ImageDraw.Draw(img).rounded_rectangle((20, 1252, 20 + 680 * t / DUR, 1260), 4, fill=YEL)
     return img

@@ -1,6 +1,6 @@
 {
-  "son_bolum": 11,
-  "hikaye_ozeti": "Zeynep okulda Lara'nın tuzağına düştü (Gün 5), kamera kaydıyla aklandı (6), Lara cezalandırıldı (7). Mert'in telefonuna Lara'dan şantaj mesajı geldi: Mert'in gizli şarkı yazdığını kaydetmiş, sınıfa göndermekle tehdit ediyor (8). Zeynep'in fikriyle Mert sırrını sınıfın önünde kendisi şarkıyla söyledi, sınıf alkışladı, Lara'nın tehdidi boşa çıktı (9). Müdür okul yetenek yarışmasını duyurdu. Gün 9 oylaması KATIL/VAZGEÇ: KATIL seçildi. Gün 10: Mert yarışmaya yazılmaya gitti ama kayıt listesinde adı silinmiş, yerine Defne yazılmıştı; Defne yazmadığına yemin etti. Lara'nın telefonuna Defne'nin hesabından 'plan tamam' mesajı düştü ama Defne Zeynep'in yanındaydı. Akşam Zeynep'in çantasında imzasız not çıktı: 'Yanındaki biri ikili oynuyor.' Şüpheliler: Hatice / Defne. Gün 10 oylaması (tahmin): HATİCE / DEFNE (kazanan seçilmedi; hikâyeyi sen belirle, Gün 11 buradan devam eder; entrika hattı: sevgili üçgeni, ikili oynayan arkadaş, gizli mesaj). Karakterler: Zeynep (anlatıcı), Lara, Mert, Müdür, Anne, Hatice, Defne, Lara'nın annesi (yönetim kurulu üyesi). Gün 11 (hikâyeyi ben seçtim): Zeynep, Hatice'nin telefonunda Mert'ten 'şarkı senin için' mesajını gördü; Mert aynı sözü Zeynep'e de söylemişti. Notu Defne yazmış; listedeki adı Hatice değiştirmiş, Lara istemiş. Mert o mesajı atmadığını söyledi, telefona yeni bir mesaj geldi (içeriği açıklanmadı). Gün 11 oylaması: MERT YALANCI / LARA'NIN OYUNU (hikâyeyi sen belirle; Gün 12 yeni mesajla devam eder).",
+  "son_bolum": 12,
+  "hikaye_ozeti": "Zeynep okulda Lara'nın tuzağına düştü (Gün 5), kamera kaydıyla aklandı (6), Lara cezalandırıldı (7). Mert'in telefonuna Lara'dan şantaj mesajı geldi: Mert'in gizli şarkı yazdığını kaydetmiş, sınıfa göndermekle tehdit ediyor (8). Zeynep'in fikriyle Mert sırrını sınıfın önünde kendisi şarkıyla söyledi, sınıf alkışladı, Lara'nın tehdidi boşa çıktı (9). Müdür okul yetenek yarışmasını duyurdu. Gün 9 oylaması KATIL/VAZGEÇ: KATIL seçildi. Gün 10: Mert yarışmaya yazılmaya gitti ama kayıt listesinde adı silinmiş, yerine Defne yazılmıştı; Defne yazmadığına yemin etti. Lara'nın telefonuna Defne'nin hesabından 'plan tamam' mesajı düştü ama Defne Zeynep'in yanındaydı. Akşam Zeynep'in çantasında imzasız not çıktı: 'Yanındaki biri ikili oynuyor.' Şüpheliler: Hatice / Defne. Gün 10 oylaması (tahmin): HATİCE / DEFNE (kazanan seçilmedi; hikâyeyi sen belirle, Gün 11 buradan devam eder; entrika hattı: sevgili üçgeni, ikili oynayan arkadaş, gizli mesaj). Karakterler: Zeynep (anlatıcı), Lara, Mert, Müdür, Anne, Hatice, Defne, Lara'nın annesi (yönetim kurulu üyesi). Gün 11 (hikâyeyi ben seçtim): Zeynep, Hatice'nin telefonunda Mert'ten 'şarkı senin için' mesajını gördü; Mert aynı sözü Zeynep'e de söylemişti. Notu Defne yazmış; listedeki adı Hatice değiştirmiş, Lara istemiş. Mert o mesajı atmadığını söyledi, telefona yeni bir mesaj geldi (içeriği açıklanmadı). Gün 11 oylaması: MERT YALANCI / LARA'NIN OYUNU (hikâyeyi sen belirle; Gün 12 yeni mesajla devam eder). Gün 12 (hikâyeyi ben seçtim, keşfet modu, 34 sn): Mert'in telefonuna bilinmeyen numaradan 'Zeynep'e söyleme, o mesajı Hatice'nin telefonuna ben yazdım' mesajı geldi; Lara uzaktan gülüyordu, Hatice ve Defne şaşkın kaldı, Mert yalan söylemediğine yemin etti. Telefona yeni mesaj düştü: 'Bu akşam kütüphanede, yalnız gel.' Gün 12 oylaması: MERT YALANCI / LARA'NIN OYUNU (hikâyeyi sen belirle; Gün 13 kütüphane buluşmasıyla devam eder). Not: Gün 11 performansı 298 izlenme, ort. 8.27 sn (%24), keşfet modu sürüyor: ilk cümle kısa soru, 12-13 cümle, 30-35 sn, döngülü son.",
   "ana_hesap": "ayse30_gun (TikTok)",
   "paylasim_saati": "13:30 Europe/Istanbul",
   "performans": [
@@ -17,6 +17,14 @@
       "views": 387,
       "ort_izleme_sn": 8.82,
       "begeni": 15,
+      "yorum": 2,
+      "tarih": "2026-12-21"
+    },
+    {
+      "bolum": 11,
+      "views": 298,
+      "ort_izleme_sn": 8.27,
+      "begeni": 18,
       "yorum": 2,
       "tarih": "2026-12-21"
     }

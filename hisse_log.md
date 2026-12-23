@@ -1,0 +1,1 @@
+2026-12-23 22:21 | PAYLASILMADI | - | Dogrulama yok: stockanalysis gainers sayfasi 22 Aralik tarihli, premarket 17 Aralik, afterhours 20 Kasim (eski kopya); tek bugunluk kaynak stockmarketwatch 09:07 ET premarket (HTCR/HIHO/JDZG) ve sayfa ici yuzdeler celisik, ikinci kaynak yok, canli seans verisi yok

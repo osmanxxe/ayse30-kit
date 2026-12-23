@@ -1,6 +1,6 @@
 {
- "son_bolum": 13,
- "hikaye_ozeti": "Zeynep serisi Bölüm 13 ile final yaptı (23 Aralık). Yeni seri '30 Günde Yeni Ben' (Ayşe) Bölüm 14 = 1. GÜN ile başlar; henüz olay yok.",
+ "son_bolum": 14,
+ "hikaye_ozeti": "Bölüm 14 = 1. GÜN (telefonsuz sabah): Ayşe'nin defterine imzasız not geldi: '30. güneye varamayacaksın'. Ayşe otuz günde yeni ben olmaya karar verdi, telefonu çekmeceye gömdü. Asya alay etti ('bir saat bile dayanamazsın'). Gün sonunda defterde yeni bir not var (içeriği henüz açıklanmadı). Buffer'da 23 Aralık 13:30 için planlandı.",
  "ana_hesap": "ayse30_gun (TikTok)",
  "paylasim_saati": "13:30 Europe/Istanbul",
  "performans": [
@@ -27,6 +27,17 @@
    "begeni": 18,
    "yorum": 2,
    "tarih": "2026-12-21"
+  },
+  {
+   "bolum": 12,
+   "views": 314,
+   "ort_izleme_sn": 7.74,
+   "begeni": 16,
+   "yorum": 3,
+   "tarih": "2026-12-22"
   }
+ ],
+ "verilen_ipuclari": [
+  "1. GÜN: defterde imzasız not '30. güne varamayacaksın'; sonda ikinci bir not belirdi (içeriği sonraki bölümde)."
  ]
 }

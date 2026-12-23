@@ -266,6 +266,22 @@ def frame(t):
             d.text((360, 200), ENDCARD[0], font=anton(40), fill=YEL, anchor="mm")
             d.rounded_rectangle((30, 1100, 690, 1200), 16, fill=(0, 0, 0, 190))
             d.text((360, 1130), ENDCARD[1], font=anton(30), fill=WHITE, anchor="mm"); d.text((360, 1170), ENDCARD[2], font=anton(30), fill=WHITE, anchor="mm")
+    if "hook" in fx:
+        a = back_out((t - st + 0.25) / 0.3)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((40, 170, 680, 620), 34, fill=(11, 18, 32), outline=YEL, width=8)
+        outlined(img, (360, 260), CFG.get("donem", "1 GÜNDE"), anton(84), WHITE, 7)
+        outlined(img, (360, 420), "+%" + CFG["yuzde"], anton(int(190 * max(0.6, min(1.08, a)))), (60, 230, 140), 10)
+        outlined(img, (360, 555), "BU HİSSE HANGİSİ?", anton(60), YEL, 7)
+    if "news" in fx:
+        a = back_out((t - st) / 0.3)
+        if a > 0.05:
+            d = ImageDraw.Draw(img); d.rounded_rectangle((50, 300, 670, 580), 28, fill=WHITE, outline=BLACK, width=6)
+            d.rounded_rectangle((80, 330, 320, 400), 14, fill=(200, 30, 30)); d.text((200, 365), "HABER", font=anton(46), fill=WHITE, anchor="mm")
+            d.text((360, 490), CFG.get("haber", ""), font=anton(48), fill=BLACK, anchor="mm")
+    if "cta" in fx:     # yüzü kapatmaması için gövde hizasında
+        k = 1 + 0.05 * math.sin(t * 8)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((360 - 310 * k, 800, 360 + 310 * k, 920), 40, fill=(38, 160, 230), outline=WHITE, width=6)
+        d.text((360, 860), "KANAL LİNKİ BİYODA", font=anton(int(58 * k)), fill=WHITE, anchor="mm")
     em = sc_.get("emoji")
     if em:
         kind, tin = em; tt = st + tin
@@ -290,7 +306,7 @@ def frame(t):
         tag(img, VOTE[1], 500, 430, TIMES[v0][0] + 0.4, t, bg_col=(255, 77, 141), fg=WHITE, size=44, rot=5)
         if "yaz" in fx: outlined(img, (360, 560), "YORUMLARA YAZ", anton(56), WHITE, 7)
     if "yaz" in fx and not VOTE:
-        outlined(img, (360, 330), "YORUMLARA YAZ", anton(64), YEL, 8)
+        outlined(img, (360, 180), "YORUMLARA YAZ", anton(64), YEL, 8)
     if "follow" in fx:
         outlined(img, (360, 200), "TAKİP ET", anton(84), YEL, 8); outlined(img, (360, 290), HANDLE, anton(52), WHITE, 6)
         outlined(img, (360, 360), "YARIN DEVAM", anton(40), WHITE, 5)

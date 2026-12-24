@@ -1,2 +1,3 @@
 2026-12-23 22:21 | PAYLASILMADI | - | Dogrulama yok: stockanalysis gainers sayfasi 22 Aralik tarihli, premarket 17 Aralik, afterhours 20 Kasim (eski kopya); tek bugunluk kaynak stockmarketwatch 09:07 ET premarket (HTCR/HIHO/JDZG) ve sayfa ici yuzdeler celisik, ikinci kaynak yok, canli seans verisi yok
 2026-12-24 01:55 | PAYLASILDI | HTCR | Gun 5 (23 Aralik kapanisi, gecikmeli; bulut tarayicidan dogrulandi, viral sablon)
+2026-12-24 22:30 | PAYLASILMADI | - | Dogrulama yok: bulut tarayici araci oturumda yok; WebFetch (stockanalysis, Yahoo) izin yanitlanmadigi icin engellendi; WebSearch yalniz baslik veriyor (fiyat/onceki kapanis yok), iki kaynakli dogrulama yapilamadi

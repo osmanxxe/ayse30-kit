@@ -1,6 +1,6 @@
 {
- "son_bolum": 14,
- "hikaye_ozeti": "Bölüm 14 = 1. GÜN (telefonsuz sabah): Ayşe'nin defterine imzasız not geldi: '30. güneye varamayacaksın'. Ayşe otuz günde yeni ben olmaya karar verdi, telefonu çekmeceye gömdü. Asya alay etti ('bir saat bile dayanamazsın'). Gün sonunda defterde yeni bir not var (içeriği henüz açıklanmadı). Buffer'da 23 Aralık 13:30 için planlandı.",
+ "son_bolum": 15,
+ "hikaye_ozeti": "Bölüm 15 = 2. GÜN (odanı 10 dakikada topla): Defterde ikinci imzasız not: 'Odanı toplayamazsın' (kâğıttan çilek kokusu geliyor). Ayşe zamanlayıcıyla odayı topladı, Asya kapıda 'toplayamazsın' diye alay etti, Ayşe son saniyede bitirdi. Gün sonunda yastığının altında üçüncü bir not var (içeriği henüz açıklanmadı). Buffer'da 24 Aralık 13:30 için planlandı.",
  "ana_hesap": "ayse30_gun (TikTok)",
  "paylasim_saati": "13:30 Europe/Istanbul",
  "performans": [
@@ -35,9 +35,26 @@
    "begeni": 16,
    "yorum": 3,
    "tarih": "2026-12-22"
+  },
+  {
+   "bolum": 13,
+   "views": 170,
+   "ort_izleme_sn": 10.06,
+   "begeni": 7,
+   "yorum": 2,
+   "tarih": "2026-12-24"
+  },
+  {
+   "bolum": 14,
+   "views": 186,
+   "ort_izleme_sn": 9.44,
+   "begeni": 10,
+   "yorum": 2,
+   "tarih": "2026-12-24"
   }
  ],
  "verilen_ipuclari": [
-  "1. GÜN: defterde imzasız not '30. güne varamayacaksın'; sonda ikinci bir not belirdi (içeriği sonraki bölümde)."
+  "1. GÜN: defterde imzasız not '30. güne varamayacaksın'; sonda ikinci bir not belirdi (içeriği sonraki bölümde).",
+  "2. GÜN: ikinci not 'Odanı toplayamazsın', kâğıttan ÇİLEK KOKUSU geliyor; sonda yastığın altında üçüncü not (içeriği sonraki bölümde)."
  ]
 }

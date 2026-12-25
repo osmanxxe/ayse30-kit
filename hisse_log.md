@@ -2,3 +2,4 @@
 2026-12-24 01:55 | PAYLASILDI | HTCR | Gun 5 (23 Aralik kapanisi, gecikmeli; bulut tarayicidan dogrulandi, viral sablon)
 2026-12-24 22:30 | PAYLASILMADI | - | Dogrulama yok: bulut tarayici araci oturumda yok; WebFetch (stockanalysis, Yahoo) izin yanitlanmadigi icin engellendi; WebSearch yalniz baslik veriyor (fiyat/onceki kapanis yok), iki kaynakli dogrulama yapilamadi
 2026-12-24 23:21 | PAYLASILMADI | - | Dogrulama yok: bulut tarayici araci oturumda yok; WebFetch (stockanalysis, Yahoo) izin yanitlanmadigi icin engellendi; WebSearch yalniz baslik veriyor (fiyat/onceki kapanis yok, 40%+ ABD hissesi dogrulanamadi), iki kaynakli dogrulama yapilamadi
+2026-12-25 19:26 | PAYLASILDI | XIFR | Gun 6 (24 Aralik kapanisi, +95,6%; stockanalysis + Google Finance)

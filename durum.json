@@ -1,6 +1,6 @@
 {
- "son_bolum": 15,
- "hikaye_ozeti": "Bölüm 15 = 2. GÜN (odanı 10 dakikada topla): Defterde ikinci imzasız not: 'Odanı toplayamazsın' (kâğıttan çilek kokusu geliyor). Ayşe zamanlayıcıyla odayı topladı, Asya kapıda 'toplayamazsın' diye alay etti, Ayşe son saniyede bitirdi. Gün sonunda yastığının altında üçüncü bir not var (içeriği henüz açıklanmadı). Buffer'da 24 Aralık 13:30 için planlandı.",
+ "son_bolum": 16,
+ "hikaye_ozeti": "Bölüm 16 = 3. GÜN (hayır diyebilmek): Yastık altındaki üçüncü not 'Hayır diyemezsin' (yine çilek kokulu). Asya ödevini yaptırmak istedi, Ayşe nazikçe 'hayır, ama istersen birlikte bakarız' dedi; Asya şaşırıp gülümsedi. Sonda dolapta dördüncü not var (içeriği henüz açıklanmadı). Buffer'da 25 Aralık 13:30 için planlandı (post 6b2e3af21190b2fe84878ba5).",
  "ana_hesap": "ayse30_gun (TikTok)",
  "paylasim_saati": "13:30 Europe/Istanbul",
  "performans": [
@@ -51,10 +51,19 @@
    "begeni": 10,
    "yorum": 2,
    "tarih": "2026-12-24"
+  },
+  {
+   "bolum": 15,
+   "views": 480,
+   "ort_izleme_sn": 9.93,
+   "begeni": 14,
+   "yorum": 2,
+   "tarih": "2026-12-24"
   }
  ],
  "verilen_ipuclari": [
   "1. GÜN: defterde imzasız not '30. güne varamayacaksın'; sonda ikinci bir not belirdi (içeriği sonraki bölümde).",
-  "2. GÜN: ikinci not 'Odanı toplayamazsın', kâğıttan ÇİLEK KOKUSU geliyor; sonda yastığın altında üçüncü not (içeriği sonraki bölümde)."
+  "2. GÜN: ikinci not 'Odanı toplayamazsın', kâğıttan ÇİLEK KOKUSU geliyor; sonda yastığın altında üçüncü not (içeriği sonraki bölümde).",
+  "3. GÜN: üçüncü not 'Hayır diyemezsin', yine ÇİLEK KOKUSU; sonda dolapta dördüncü not (içeriği sonraki bölümde)."
  ]
 }

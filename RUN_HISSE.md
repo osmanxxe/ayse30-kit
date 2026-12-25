@@ -29,10 +29,13 @@ Neden: HTCR videosu (23,1 sn) ort. 3,6 sn izlendi, 198 izlenme; hisse adı 2. c�
 - Seslendirme mp3'ü indirildikten sonra hızlandır: ffmpeg -filter:a atempo=1.08.
 - Kazanç vaadi, "kaçırdın", "kesin", sahte giriş/kâr YOK. Rakamlar yalnızca doğrulanmış gerçek rakam.
 
-## Veri kaynağı (23 Aralık hatası: WebFetch eski tarihli kopya gösterdi, video çıkmadı)
-1. ÖNCE bulut tarayıcı (ToolSearch: mcp__remote-browser__browser_navigate): https://stockanalysis.com/markets/gainers/ (ve /premarket/, /afterhours/), hisse sayfası https://stockanalysis.com/stocks/<tik>/ ; ikinci kaynak https://www.google.com/finance/quote/<TICKER>:NASDAQ.
-2. Tarayıcı yoksa WebFetch/WebSearch (mode extended).
-3. Canlı veri yine doğrulanamazsa PAYLAŞIMI ATLAMA: son KAPANMIŞ seansın %40+ yükselenini kullan, videoda tarihini söyle ("... Aralık kapanışı"), seans = "KAPANIŞ". O da yoksa haftalık/aylık. Uydurma yok.
+## Veri kaynağı (25 Aralık 2026: tarayıcı/WebFetch olmadığı için 24 Aralık akşamı video çıkmadı)
+1. ÖNCE repodaki `veri/yukselenler.json` (klondan sonra oku). GitHub Actions hafta içi 12:00-03:00 (İstanbul) arasında yarım saatte bir günceller. Listeler: piyasa_oncesi, seans, piyasa_sonrasi, hafta. Her listede stockanalysis satırları ("sayfa_tarihi" dahil) + hissenin Yahoo rakamları ("yahoo"). Stockanalysis ile Yahoo rakamı uyuşuyorsa bu iki kaynak sayılır; uyuşmuyorsa o hisseyi geç.
+2. Üç seansın ÜÇÜNE de bak (piyasa öncesi, seans, piyasa sonrası); önce o anki seans, sonra diğerleri, sonra hafta (hafta yalnızca dönem başı fiyatı ayrıca doğrulanabiliyorsa).
+3. Güncellik: "alindi_utc" hafta içi 2 saatten eskiyse dosya bayattır. "sayfa_tarihi" son işlem günü olmalı ve videoda o tarih söylenmeli.
+4. Dosya bayat veya boşsa: bulut tarayıcı (varsa), sonra WebFetch/WebSearch. Canlı veri doğrulanamazsa son KAPANMIŞ seansın %40+ yükselenini kullan. Uydurma yok.
+5. Haber nedeni dosyada yoktur: WebSearch ile doğrula; doğrulanamazsa haber cümlesini ve "news" sahnesini çıkar.
+6. Push öncesi `git pull --rebase` (veri botu da bu repoya yazıyor).
 
 ## Adımlar
 1. osmanxxe/ayse30-kit oturumda yoksa add_repo (push) + klonla. durum_hisse.json oku; N = son_gun+1 (seri GÜN 3'ten başlar; durum_hisse.json son_gun=2). Bugün saat 12:00'den (İstanbul) sonra paylaşılmış/planlı HİSSE postu (metni boş olan) varsa hiçbir şey yapma ve dur (23:21 yedek çalışması için) (Buffer org 6b1494829a5817de0a00fe97, TikTok channel 6b257e93b77058c0401488a6; Zeynep 13:30 postu ayrı).

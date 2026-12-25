@@ -20,10 +20,12 @@ Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gu
 
 ## TikTok açıklaması: HER ZAMAN BOŞ (text yok, metadata.tiktok.title yok, hashtag yok). Kullanıcı notundaki caption şablonu TikTok'ta KULLANILMAZ.
 
-## Viral şablon (24 Aralık 2026, amaç: kanala üye çekmek) — örnek: bolumler/hisse_gun05.py, ses/hisse_gun05*.txt, hisse_cfg/gun05.json
+## Merak şablonu (25 Aralık 2026) — örnek sahne planı: bolumler/hisse_sablon.py (bolumler/hisse_gunNN.py olarak kopyala)
+Neden: HTCR videosu (23,1 sn) ort. 3,6 sn izlendi, 198 izlenme; hisse adı 2. cümlede söylendiği için merak hemen bitiyordu. Tek değişiklik: ad geç söylenir.
 - 10 cümle = 10 sahne, 20-28 sn. İlk kare dev yüzde ("hook"), sonda "KANAL LİNKİ BİYODA" bandı ("cta"). Gün cümlesi okunmaz (GÜN rozeti ekranda).
-- Metin: <Kanca, rakama uygun: "Bir günde iki katından fazla!" / "Bir günde yüzde X!">. Hisse <TICKER harf harf>. Önceki kapanış <..>. <Tarih/seans> fiyatı <..>. Yaklaşık yüzde <Z> hareket. Haberde <kısa neden>. Bu <seans/kapanış> fiyatı, satış fiyatı değil. Girdiğimiz hisseleri kaçırmamak için biyografideki bağlantıdan kanala gelin. Yarın hangi hisseyi analiz edelim? Yorumlara yaz.
-- cfg alanları: "haber" (kısa, BÜYÜK harf; kaynakta doğrulanmadıysa haber cümlesini ve "news" sahnesini çıkar), "donem" (kanca üst yazısı; varsayılan "1 GÜNDE", haftalıkta "1 HAFTADA"), "seans" ("SEANS", "KAPANIŞ" vb.).
+- Metin: <Kanca, rakama uygun: "Bir günde iki katından fazla!" / "Bir günde yüzde X!">. Haberde <kısa neden>. Önceki kapanış <..>. <Tarih/seans> fiyatı <..>. Peki hangi hisse? <TICKER harf harf>, yaklaşık yüzde <Z> hareket. Bu <seans/kapanış> fiyatı, satış fiyatı değil. Girdiğimiz hisseleri kaçırmamak için biyografideki bağlantıdan kanala gelin. Yarın hangi hisseyi analiz edelim? Yorumlara yaz.
+- İlk 4-5 sahnede ticker ne seste, ne etikette, ne grafikte görünür ("gizli" etiketi grafikte ???? yazar).
+- cfg alanları: "haber" (kısa, BÜYÜK harf; kaynakta doğrulanmadıysa haber cümlesini ve "news" sahnesini çıkar; haberde ticker/şirket adı geçmesin), "donem" (kanca üst yazısı; varsayılan "1 GÜNDE", haftalıkta "1 HAFTADA"), "seans" ("SEANS", "KAPANIŞ" vb.).
 - Seslendirme mp3'ü indirildikten sonra hızlandır: ffmpeg -filter:a atempo=1.08.
 - Kazanç vaadi, "kaçırdın", "kesin", sahte giriş/kâr YOK. Rakamlar yalnızca doğrulanmış gerçek rakam.
 

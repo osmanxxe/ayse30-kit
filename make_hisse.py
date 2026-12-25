@@ -135,12 +135,12 @@ def cat(img, x, y, mode, t):
 PRICE = [CFG["onceki"], CFG["simdi"]]   # yalnızca doğrulanmış iki fiyat; aradaki çizgi düz (ara hareket UYDURULMAZ)
 PK = 1
 def tr(v): return f"{v:.2f}".replace(".", ",")
-def draw_chart(sc, prog, entry=False, peak=False, now=False, t=0.0):
+def draw_chart(sc, prog, entry=False, peak=False, now=False, t=0.0, gizli=False):
     """Monitör ekranı. Eksen rakamı yok; yalnızca ticker, önceki kapanış ve (varsa) şimdiki fiyat etiketleri."""
     d = ImageDraw.Draw(sc, "RGBA"); X0, Y0, X1, Y1 = 316, 306, 694, 638
     def P2(x, y): return (int(x * 2), int(y * 2))
     d.rounded_rectangle((P2(X0, Y0), P2(X1, Y1)), 14, fill=(11, 18, 32, 255))
-    d.text(P2(X0 + 16, Y0 + 24), CFG["ticker"], font=anton(54), fill=(255, 255, 255), anchor="lm")
+    d.text(P2(X0 + 16, Y0 + 24), "? ? ? ?" if gizli else CFG["ticker"], font=anton(54), fill=(255, 255, 255), anchor="lm")
     d.text(P2(X1 - 16, Y0 + 24), "ABD BORSASI", font=anton(26), fill=(140, 160, 200), anchor="rm")
     gx0, gx1, gy0, gy1 = X0 + 22, X1 - 22, Y1 - 28, Y0 + 90
     for k in range(4): d.line((P2(gx0, gy1 + k * (gy0 - gy1) / 3), P2(gx1, gy1 + k * (gy0 - gy1) / 3)), fill=(40, 55, 85, 255), width=2)
@@ -166,7 +166,7 @@ def frame(t):
     sc = stage(sc_["bg"]); fx = sc_["fx"]
     ch_ = sc_.get("chart")
     if ch_:
-        p0, p1, ent, pk, nw = ch_; draw_chart(sc, p0 + (p1 - p0) * ease(min(1, f * 1.3)), ent, pk, nw, t)
+        p0, p1, ent, pk, nw = ch_; draw_chart(sc, p0 + (p1 - p0) * ease(min(1, f * 1.3)), ent, pk, nw, t, "gizli" in fx)
     if "stage" in fx:
         d = ImageDraw.Draw(sc); d.rectangle((0, 1940, 1440, 2560), fill=(80, 46, 90)); d.rectangle((0, 1940, 1440, 1972), fill=(240, 200, 90))
     if "spot" in fx:

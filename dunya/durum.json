@@ -1,1 +1,15 @@
-{"sonraki": 2, "bolumler": [{"no": 1, "tarih": "2026-12-25", "dunya": "'yok, almayayım' demek 'iki katını ver' demek"}]}
+{
+ "sonraki": 3,
+ "bolumler": [
+  {
+   "no": 1,
+   "tarih": "2026-12-25",
+   "dunya": "'yok, almayayım' demek 'iki katını ver' demek"
+  },
+  {
+   "no": 2,
+   "tarih": "2026-12-26",
+   "dunya": "'beş dakikaya oradayım' diyen beş dakika sonra oraya ışınlanır"
+  }
+ ]
+}

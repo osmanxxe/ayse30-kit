@@ -46,6 +46,31 @@ ARM={'down':((-132,-455),(-142,-345),(132,-455),(142,-345)),
 'flowers':((-105,-420),(-20,-445),(105,-420),(20,-445)),
 'point':((-132,-455),(-142,-345),(175,-505),(262,-540))}
 
+def hand(c,hx,hy,ex,ey,d,skin,one=False):
+    """beş parmaklı çizgi film eli: avuç + 4 parmak + başparmak, ön kol yönünde"""
+    dx,dy=hx-ex,hy-ey;n=math.hypot(dx,dy) or 1;dx/=n;dy/=n
+    if hy<ey: dx*=.5;dy=dy*.5-.5;n=math.hypot(dx,dy) or 1;dx/=n;dy/=n
+    px,py=-dy,dx
+    if px*(-d)+py*(-.2)<0: px,py=-px,-py          # +p = başparmak tarafı (gövdeye doğru)
+    def P(a,b): return (hx+dx*a+px*b,hy+dy*a+py*b)
+    F=[[P(10,o),P(10+l,o*1.18)] for o,l in((15,28),(4.5,33),(-6,31),(-16,23))]
+    if one: F=[F[0]]+[[f[0],P(18,o*1.18)] for f,o in zip(F[1:],(4.5,-6,-16))];F[0][1]=P(48,17)
+    T=[P(-4,17),P(8,29),P(19,34)] if not one else [P(-4,17),P(10,27),P(16,14)]
+    palm=[P(-14,-12),P(-14,12),P(11,13),P(11,-13)]
+    for col,add in((INK,9),(skin,0)):
+        for f in F: line(c,f,11.5+add,col)
+        line(c,T,13+add,col)
+        line(c,palm+[palm[0]],16+add,col)
+        c.move_to(*palm[0])
+        for q in palm[1:]:c.line_to(*q)
+        c.close_path();c.set_source_rgb(*rgb(col));c.fill()
+    for i in range(3):
+        a=((F[i][0][0]+F[i+1][0][0])/2,(F[i][0][1]+F[i+1][0][1])/2)
+        short=min((F[i],F[i+1]),key=lambda f:math.hypot(f[1][0]-f[0][0],f[1][1]-f[0][1]))
+        b=((a[0]+short[1][0]-short[0][0]),(a[1]+short[1][1]-short[0][1]))
+        line(c,[a,b],3.2)
+    line(c,[P(-2,15),P(9,18)],3.2)
+
 def person(c,P,x,y,s,mood='idle',talk=0,look=0,blink=False,arms=None,fat=1.0,tilt=0,walk=None,t=0):
     c.save();c.translate(x,y);c.scale(s,s)
     ell(c,0,6,135*fat,18,(.45,.4,.38),0)
@@ -146,8 +171,8 @@ def person(c,P,x,y,s,mood='idle',talk=0,look=0,blink=False,arms=None,fat=1.0,til
         sh=(d*88,-540);el=(A[i*2][0]*(1+(fat-1)*.6),A[i*2][1]);hd=(A[i*2+1][0]*(1+(fat-1)*.4),A[i*2+1][1])
         col=top if d<0 else dk(top,.86)
         limb(c,[sh,el,hd],col,44)
-        ell(c,hd[0],hd[1],27,27,skin,5)
-        line(c,[(hd[0]-d*16,hd[1]-10),(hd[0]-d*30,hd[1]-24)],14,INK);line(c,[(hd[0]-d*16,hd[1]-10),(hd[0]-d*28,hd[1]-22)],8,skin)
+        one=d>0 and (math.hypot(A[3][0]-130,A[3][1]+540)<8 or math.hypot(A[3][0]-262,A[3][1]+540)<8)
+        hand(c,hd[0],hd[1],el[0],el[1],d,skin,one)
     c.restore()
 
 CH=dict(

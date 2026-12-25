@@ -1,3 +1,5 @@
+> İPTAL (25 Aralık 2026, kullanıcı): "30 Günde Yeni Ben" serisi durduruldu. Yerine dunya/RUN.md.
+
 # 30 Günde Yeni Ben (Ayşe) — günlük otomasyon (TikTok: ayse30_gun, Buffer)
 
 Zeynep serisi 13. bölümde (23 Aralık 2026) final yaptı. 14. bölümden itibaren bu seri. Kod gösterme, kullanıcıya soru sorma.

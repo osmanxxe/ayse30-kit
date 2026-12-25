@@ -1,0 +1,685 @@
+{
+ "alindi_utc": "2026-12-25T16:40:44+00:00",
+ "listeler": {
+  "piyasa_oncesi": {
+   "sayfa_tarihi": "Dec 24, 2026 - Premarket SPY S&P500  0.31%",
+   "hisseler": [
+    {
+     "No.": "1",
+     "Symbol": "FBLG",
+     "Company Name": "FibroBiologics, Inc.",
+     "% Change": "105.50%",
+     "Premkt. Price": "0.04",
+     "Pre. Volume": "554,885,514",
+     "Market Cap": "284.07K",
+     "yahoo": {
+      "onceki_kapanis": 0.02,
+      "seans_fiyati": 0.032,
+      "son_fiyat": 0.030099,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "2",
+     "Symbol": "XIFR",
+     "Company Name": "XPLR Infrastructure, LP",
+     "% Change": "96.92%",
+     "Premkt. Price": "10.85",
+     "Pre. Volume": "9,338,561",
+     "Market Cap": "1.02B",
+     "yahoo": {
+      "onceki_kapanis": 5.51,
+      "seans_fiyati": 10.78,
+      "son_fiyat": 10.76,
+      "seans_zamani_utc": "2026-12-24T18:00:02+00:00"
+     }
+    },
+    {
+     "No.": "3",
+     "Symbol": "CLRB",
+     "Company Name": "Cellectar Biosciences, Inc.",
+     "% Change": "78.24%",
+     "Premkt. Price": "1.04",
+     "Pre. Volume": "60,186,723",
+     "Market Cap": "12.05M",
+     "yahoo": {
+      "onceki_kapanis": 0.5835,
+      "seans_fiyati": 1.2,
+      "son_fiyat": 1.11,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "4",
+     "Symbol": "FOFO",
+     "Company Name": "Hang Feng Technology Innovation Co., Ltd.",
+     "% Change": "76.03%",
+     "Premkt. Price": "0.27",
+     "Pre. Volume": "15,822,435",
+     "Market Cap": "865.02K",
+     "yahoo": {
+      "onceki_kapanis": 0.1527,
+      "seans_fiyati": 0.1099,
+      "son_fiyat": 0.1087,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "5",
+     "Symbol": "TAOP",
+     "Company Name": "Taoping Inc.",
+     "% Change": "66.11%",
+     "Premkt. Price": "0.30",
+     "Pre. Volume": "46,264,494",
+     "Market Cap": "2.81M",
+     "yahoo": {
+      "onceki_kapanis": 0.1779,
+      "seans_fiyati": 0.2926,
+      "son_fiyat": 0.227,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "6",
+     "Symbol": "PMA",
+     "Company Name": "PMA Graphene Technology Group Inc.",
+     "% Change": "38.25%",
+     "Premkt. Price": "1.73",
+     "Pre. Volume": "-",
+     "Market Cap": "17.78M",
+     "yahoo": {
+      "onceki_kapanis": 1.2514,
+      "seans_fiyati": 1.37,
+      "son_fiyat": 1.32,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "7",
+     "Symbol": "JUNS",
+     "Company Name": "Jupiter Neurosciences, Inc.",
+     "% Change": "35.37%",
+     "Premkt. Price": "3.98",
+     "Pre. Volume": "14,965,346",
+     "Market Cap": "5.16M",
+     "yahoo": {
+      "onceki_kapanis": 2.94,
+      "seans_fiyati": 3.91,
+      "son_fiyat": 3.5847,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "8",
+     "Symbol": "EHGO",
+     "Company Name": "Eshallgo International Inc.",
+     "% Change": "35.05%",
+     "Premkt. Price": "3.80",
+     "Pre. Volume": "13,607,908",
+     "Market Cap": "3.25M",
+     "yahoo": {
+      "onceki_kapanis": 2.81,
+      "seans_fiyati": 3.44,
+      "son_fiyat": 3.9299,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "9",
+     "Symbol": "RGP",
+     "Company Name": "Resources Connection, Inc.",
+     "% Change": "33.66%",
+     "Premkt. Price": "2.70",
+     "Pre. Volume": "1,889,713",
+     "Market Cap": "99.59M",
+     "yahoo": {
+      "onceki_kapanis": 2.02,
+      "seans_fiyati": 2.87,
+      "son_fiyat": 2.91,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "10",
+     "Symbol": "AURE",
+     "Company Name": "Aurelion Inc.",
+     "% Change": "28.77%",
+     "Premkt. Price": "0.86",
+     "Pre. Volume": "7,216",
+     "Market Cap": "25.78M",
+     "yahoo": {
+      "onceki_kapanis": 0.6671,
+      "seans_fiyati": 0.7448,
+      "son_fiyat": 0.775677,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    }
+   ]
+  },
+  "seans": {
+   "sayfa_tarihi": "Dec 24, 2026 SPY S&P500  0.79%  QQQ Nasdaq",
+   "hisseler": [
+    {
+     "No.": "1",
+     "Symbol": "SGLY",
+     "Company Name": "Compower Ltd.",
+     "% Change": "126.74%",
+     "Stock Price": "4.240",
+     "Volume": "33,303,697",
+     "Market Cap": "2.37M",
+     "yahoo": {
+      "onceki_kapanis": 1.87,
+      "seans_fiyati": 4.24,
+      "son_fiyat": 3.68,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "2",
+     "Symbol": "CLRB",
+     "Company Name": "Cellectar Biosciences, Inc.",
+     "% Change": "105.66%",
+     "Stock Price": "1.200",
+     "Volume": "149,668,399",
+     "Market Cap": "12.05M",
+     "yahoo": {
+      "onceki_kapanis": 0.5835,
+      "seans_fiyati": 1.2,
+      "son_fiyat": 1.11,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "3",
+     "Symbol": "XIFR",
+     "Company Name": "XPLR Infrastructure, LP",
+     "% Change": "95.64%",
+     "Stock Price": "10.78",
+     "Volume": "27,814,879",
+     "Market Cap": "1.02B",
+     "yahoo": {
+      "onceki_kapanis": 5.51,
+      "seans_fiyati": 10.78,
+      "son_fiyat": 10.76,
+      "seans_zamani_utc": "2026-12-24T18:00:02+00:00"
+     }
+    },
+    {
+     "No.": "4",
+     "Symbol": "WNW",
+     "Company Name": "Meiwu Technology Company Limited",
+     "% Change": "82.42%",
+     "Stock Price": "1.050",
+     "Volume": "99,827,597",
+     "Market Cap": "27.65M",
+     "yahoo": {
+      "onceki_kapanis": 0.5756,
+      "seans_fiyati": 1.05,
+      "son_fiyat": 0.6999,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "5",
+     "Symbol": "AXNX",
+     "Company Name": "Axonex AI Group Limited",
+     "% Change": "81.01%",
+     "Stock Price": "1.630",
+     "Volume": "27,529,672",
+     "Market Cap": "10.36M",
+     "yahoo": {
+      "onceki_kapanis": 0.87,
+      "seans_fiyati": 1.63,
+      "son_fiyat": 1.25,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "6",
+     "Symbol": "TEAD",
+     "Company Name": "Teads Holding Co.",
+     "% Change": "70.33%",
+     "Stock Price": "0.183",
+     "Volume": "379,863,275",
+     "Market Cap": "18.08M",
+     "yahoo": {
+      "onceki_kapanis": 0.1075,
+      "seans_fiyati": 0.1831,
+      "son_fiyat": 0.175,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "7",
+     "Symbol": "TAOP",
+     "Company Name": "Taoping Inc.",
+     "% Change": "64.47%",
+     "Stock Price": "0.293",
+     "Volume": "107,818,097",
+     "Market Cap": "2.81M",
+     "yahoo": {
+      "onceki_kapanis": 0.1779,
+      "seans_fiyati": 0.2926,
+      "son_fiyat": 0.227,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "8",
+     "Symbol": "FBLG",
+     "Company Name": "FibroBiologics, Inc.",
+     "% Change": "58.00%",
+     "Stock Price": "0.0316",
+     "Volume": "1,020,343,567",
+     "Market Cap": "284.07K",
+     "yahoo": {
+      "onceki_kapanis": 0.02,
+      "seans_fiyati": 0.032,
+      "son_fiyat": 0.030099,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "9",
+     "Symbol": "NUCL",
+     "Company Name": "Eagle Nuclear Energy Corp.",
+     "% Change": "48.12%",
+     "Stock Price": "3.540",
+     "Volume": "8,091,740",
+     "Market Cap": "105.08M",
+     "yahoo": {
+      "onceki_kapanis": 2.39,
+      "seans_fiyati": 3.54,
+      "son_fiyat": 3.5703,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "10",
+     "Symbol": "REBN",
+     "Company Name": "Reborn Coffee, Inc.",
+     "% Change": "47.61%",
+     "Stock Price": "1.020",
+     "Volume": "581,517",
+     "Market Cap": "8.79M",
+     "yahoo": {
+      "onceki_kapanis": 0.72,
+      "seans_fiyati": 1.02,
+      "son_fiyat": 1.16,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "11",
+     "Symbol": "BQ",
+     "Company Name": "Boqii Holding Limited",
+     "% Change": "45.54%",
+     "Stock Price": "0.757",
+     "Volume": "37,003,382",
+     "Market Cap": "5.96M",
+     "yahoo": {
+      "onceki_kapanis": 0.52,
+      "seans_fiyati": 0.757,
+      "son_fiyat": 0.5275,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "12",
+     "Symbol": "RFL",
+     "Company Name": "Rafael Holdings, Inc.",
+     "% Change": "42.50%",
+     "Stock Price": "0.883",
+     "Volume": "302,314",
+     "Market Cap": "46.08M",
+     "yahoo": {
+      "onceki_kapanis": 0.6198,
+      "seans_fiyati": 0.8832,
+      "son_fiyat": 0.7456,
+      "seans_zamani_utc": "2026-12-24T18:00:02+00:00"
+     }
+    }
+   ]
+  },
+  "piyasa_sonrasi": {
+   "sayfa_tarihi": "Dec 24, 2026 - After-hours SPY S&P500  0.0",
+   "hisseler": [
+    {
+     "No.": "1",
+     "Symbol": "EHGO",
+     "Company Name": "Eshallgo International Inc.",
+     "% Change": "14.24%",
+     "Afterhr. Price": "3.93",
+     "Afterhr. Close": "3.44",
+     "Market Cap": "3.25M",
+     "yahoo": {
+      "onceki_kapanis": 2.81,
+      "seans_fiyati": 3.44,
+      "son_fiyat": 3.9299,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "2",
+     "Symbol": "NUWE",
+     "Company Name": "Nuwellis, Inc.",
+     "% Change": "13.91%",
+     "Afterhr. Price": "5.98",
+     "Afterhr. Close": "5.25",
+     "Market Cap": "2.84M",
+     "yahoo": {
+      "onceki_kapanis": 5.9,
+      "seans_fiyati": 5.25,
+      "son_fiyat": 5.98,
+      "seans_zamani_utc": "2026-12-24T17:58:42+00:00"
+     }
+    },
+    {
+     "No.": "3",
+     "Symbol": "REBN",
+     "Company Name": "Reborn Coffee, Inc.",
+     "% Change": "13.73%",
+     "Afterhr. Price": "1.16",
+     "Afterhr. Close": "1.02",
+     "Market Cap": "8.79M",
+     "yahoo": {
+      "onceki_kapanis": 0.72,
+      "seans_fiyati": 1.02,
+      "son_fiyat": 1.16,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "4",
+     "Symbol": "SPRC",
+     "Company Name": "SciSparc Ltd.",
+     "% Change": "13.06%",
+     "Afterhr. Price": "0.30",
+     "Afterhr. Close": "0.26",
+     "Market Cap": "315.06K",
+     "yahoo": {
+      "onceki_kapanis": 0.282,
+      "seans_fiyati": 0.264,
+      "son_fiyat": 0.298,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "5",
+     "Symbol": "DRK",
+     "Company Name": "DarkHorse Technologies Inc.",
+     "% Change": "12.73%",
+     "Afterhr. Price": "1.24",
+     "Afterhr. Close": "1.10",
+     "Market Cap": "11.65M",
+     "yahoo": {
+      "onceki_kapanis": 1.38,
+      "seans_fiyati": 1.1,
+      "son_fiyat": 1.1982,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "6",
+     "Symbol": "INEO",
+     "Company Name": "INNEOVA Holdings Limited",
+     "% Change": "10.49%",
+     "Afterhr. Price": "2.95",
+     "Afterhr. Close": "2.67",
+     "Market Cap": "8.64M",
+     "yahoo": {
+      "onceki_kapanis": 2.72,
+      "seans_fiyati": 2.67,
+      "son_fiyat": 2.95,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "7",
+     "Symbol": "IPX",
+     "Company Name": "IperionX Limited",
+     "% Change": "9.50%",
+     "Afterhr. Price": "13.50",
+     "Afterhr. Close": "12.33",
+     "Market Cap": "446.56M",
+     "yahoo": {
+      "onceki_kapanis": 12.5,
+      "seans_fiyati": 12.33,
+      "son_fiyat": 13.5017,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "8",
+     "Symbol": "ACTU",
+     "Company Name": "Actuate Therapeutics, Inc.",
+     "% Change": "9.10%",
+     "Afterhr. Price": "0.21",
+     "Afterhr. Close": "0.19",
+     "Market Cap": "11.42M",
+     "yahoo": {
+      "onceki_kapanis": 0.1878,
+      "seans_fiyati": 0.1891,
+      "son_fiyat": 0.2063,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "9",
+     "Symbol": "PULM",
+     "Company Name": "Pulmatrix, Inc.",
+     "% Change": "8.85%",
+     "Afterhr. Price": "1.50",
+     "Afterhr. Close": "1.38",
+     "Market Cap": "5.03M",
+     "yahoo": {
+      "onceki_kapanis": 1.4399,
+      "seans_fiyati": 1.378,
+      "son_fiyat": 1.5,
+      "seans_zamani_utc": "2026-12-24T17:58:52+00:00"
+     }
+    },
+    {
+     "No.": "10",
+     "Symbol": "GIBO",
+     "Company Name": "GIBO Holdings Limited",
+     "% Change": "8.81%",
+     "Afterhr. Price": "67.46",
+     "Afterhr. Close": "62.00",
+     "Market Cap": "9.14M",
+     "yahoo": {
+      "onceki_kapanis": 61.5,
+      "seans_fiyati": 62.0,
+      "son_fiyat": 62.0,
+      "seans_zamani_utc": "2026-12-24T16:14:39+00:00"
+     }
+    }
+   ]
+  },
+  "hafta": {
+   "sayfa_tarihi": "Dec 24, 2026  Filter results    Indicators",
+   "hisseler": [
+    {
+     "No.": "1",
+     "Symbol": "JUNS",
+     "Company Name": "Jupiter Neurosciences, Inc.",
+     "Change 1W": "290.61%",
+     "Stock Price": "3.910",
+     "Volume": "29,337,381",
+     "Market Cap": "5.16M",
+     "yahoo": {
+      "onceki_kapanis": 2.94,
+      "seans_fiyati": 3.91,
+      "son_fiyat": 3.5847,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "2",
+     "Symbol": "SGLY",
+     "Company Name": "Compower Ltd.",
+     "Change 1W": "146.51%",
+     "Stock Price": "4.240",
+     "Volume": "33,303,697",
+     "Market Cap": "2.37M",
+     "yahoo": {
+      "onceki_kapanis": 1.87,
+      "seans_fiyati": 4.24,
+      "son_fiyat": 3.68,
+      "seans_zamani_utc": "2026-12-24T18:00:00+00:00"
+     }
+    },
+    {
+     "No.": "3",
+     "Symbol": "EUDA",
+     "Company Name": "EUDA Health Holdings Limited",
+     "Change 1W": "136.36%",
+     "Stock Price": "5.46",
+     "Volume": "28,369",
+     "Market Cap": "16.35M",
+     "yahoo": {
+      "onceki_kapanis": 5.37,
+      "seans_fiyati": 5.46,
+      "son_fiyat": 5.460000038146973,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "4",
+     "Symbol": "EHGO",
+     "Company Name": "Eshallgo International Inc.",
+     "Change 1W": "121.94%",
+     "Stock Price": "3.440",
+     "Volume": "19,544,334",
+     "Market Cap": "3.25M",
+     "yahoo": {
+      "onceki_kapanis": 2.81,
+      "seans_fiyati": 3.44,
+      "son_fiyat": 3.9299,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "5",
+     "Symbol": "HTCR",
+     "Company Name": "HeartCore Enterprises, Inc.",
+     "Change 1W": "121.28%",
+     "Stock Price": "2.350",
+     "Volume": "3,116,929",
+     "Market Cap": "3.65M",
+     "yahoo": {
+      "onceki_kapanis": 2.66,
+      "seans_fiyati": 2.35,
+      "son_fiyat": 2.3936,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "6",
+     "Symbol": "CSAI",
+     "Company Name": "Cloudastructure Inc.",
+     "Change 1W": "114.79%",
+     "Stock Price": "2.120",
+     "Volume": "4,700,296",
+     "Market Cap": "2.56M",
+     "yahoo": {
+      "onceki_kapanis": 1.94,
+      "seans_fiyati": 2.12,
+      "son_fiyat": 2.1549,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "7",
+     "Symbol": "BGLC",
+     "Company Name": "BioNexus Gene Lab Corp.",
+     "Change 1W": "112.25%",
+     "Stock Price": "1.230",
+     "Volume": "109,214",
+     "Market Cap": "4.30M",
+     "yahoo": {
+      "onceki_kapanis": 1.17,
+      "seans_fiyati": 1.23,
+      "son_fiyat": 1.18,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "8",
+     "Symbol": "GRSD",
+     "Company Name": "Grandstand Limited",
+     "Change 1W": "111.24%",
+     "Stock Price": "0.585",
+     "Volume": "1,405,101",
+     "Market Cap": "20.82M",
+     "yahoo": {
+      "onceki_kapanis": 0.6561,
+      "seans_fiyati": 0.5847,
+      "son_fiyat": 0.58,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "9",
+     "Symbol": "CLRB",
+     "Company Name": "Cellectar Biosciences, Inc.",
+     "Change 1W": "104.92%",
+     "Stock Price": "1.200",
+     "Volume": "149,668,399",
+     "Market Cap": "12.05M",
+     "yahoo": {
+      "onceki_kapanis": 0.5835,
+      "seans_fiyati": 1.2,
+      "son_fiyat": 1.11,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "10",
+     "Symbol": "XIFR",
+     "Company Name": "XPLR Infrastructure, LP",
+     "Change 1W": "101.12%",
+     "Stock Price": "10.78",
+     "Volume": "27,814,879",
+     "Market Cap": "1.02B",
+     "yahoo": {
+      "onceki_kapanis": 5.51,
+      "seans_fiyati": 10.78,
+      "son_fiyat": 10.76,
+      "seans_zamani_utc": "2026-12-24T18:00:02+00:00"
+     }
+    },
+    {
+     "No.": "11",
+     "Symbol": "FLD",
+     "Company Name": "Fold Holdings, Inc.",
+     "Change 1W": "96.00%",
+     "Stock Price": "9.80",
+     "Volume": "219,786",
+     "Market Cap": "21.58M",
+     "yahoo": {
+      "onceki_kapanis": 7.65,
+      "seans_fiyati": 9.8,
+      "son_fiyat": 9.96,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    },
+    {
+     "No.": "12",
+     "Symbol": "LBGJ",
+     "Company Name": "Li Bang International Corporation Inc.",
+     "Change 1W": "93.75%",
+     "Stock Price": "5.27",
+     "Volume": "161,624",
+     "Market Cap": "3.74M",
+     "yahoo": {
+      "onceki_kapanis": 4.15,
+      "seans_fiyati": 5.27,
+      "son_fiyat": 4.92,
+      "seans_zamani_utc": "2026-12-24T18:00:01+00:00"
+     }
+    }
+   ]
+  }
+ }
+}

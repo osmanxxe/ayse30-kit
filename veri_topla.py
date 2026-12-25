@@ -24,4 +24,5 @@ for ad, yol in [("piyasa_oncesi", "premarket/"), ("seans", "gainers/"), ("piyasa
         sonuc["listeler"][ad] = {"sayfa_tarihi": tarih[0] if tarih else None, "hisseler": rows}
     except Exception as e:
         sonuc["listeler"][ad] = {"hata": str(e)[:200]}
+import os; os.makedirs("veri", exist_ok=True)
 open("veri/yukselenler.json", "w", encoding="utf-8").write(json.dumps(sonuc, ensure_ascii=False, indent=1))

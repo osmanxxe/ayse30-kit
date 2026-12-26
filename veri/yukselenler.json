@@ -1,8 +1,8 @@
 {
- "alindi_utc": "2026-12-25T21:55:15+00:00",
+ "alindi_utc": "2026-12-26T02:13:30+00:00",
  "listeler": {
   "piyasa_oncesi": {
-   "sayfa_tarihi": "Dec 24, 2026 - Premarket SPY S&P500  0.31%",
+   "sayfa_tarihi": "Dec 24, 2026 - Premarket SPY S&P500  0.33%",
    "hisseler": [
     {
      "No.": "1",
@@ -471,7 +471,7 @@
      "% Change": "8.85%",
      "Afterhr. Price": "1.50",
      "Afterhr. Close": "1.38",
-     "Market Cap": "5.03M",
+     "Market Cap": "-",
      "yahoo": {
       "onceki_kapanis": 1.4399,
       "seans_fiyati": 1.378,

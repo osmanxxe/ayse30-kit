@@ -3,3 +3,4 @@
 2026-12-24 22:30 | PAYLASILMADI | - | Dogrulama yok: bulut tarayici araci oturumda yok; WebFetch (stockanalysis, Yahoo) izin yanitlanmadigi icin engellendi; WebSearch yalniz baslik veriyor (fiyat/onceki kapanis yok), iki kaynakli dogrulama yapilamadi
 2026-12-24 23:21 | PAYLASILMADI | - | Dogrulama yok: bulut tarayici araci oturumda yok; WebFetch (stockanalysis, Yahoo) izin yanitlanmadigi icin engellendi; WebSearch yalniz baslik veriyor (fiyat/onceki kapanis yok, 40%+ ABD hissesi dogrulanamadi), iki kaynakli dogrulama yapilamadi
 2026-12-25 19:26 | PAYLASILDI | XIFR | Gun 6 (24 Aralik kapanisi, +95,6%; stockanalysis + Google Finance)
+2026-12-26 22:24 | PAYLASILDI | CLRB | Gun 7 (24 Aralik kapanisi, +105,7%, 0,5835->1,20; stockanalysis + Yahoo uyustu; haber: 247MarketNews 24 Aralik klinik veri; post sent)

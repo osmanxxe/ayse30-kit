@@ -1,12 +1,13 @@
 {
- "son_gun": 6,
+ "son_gun": 7,
  "kullanilan_tickerlar": [
   "TKLF",
   "CSBR",
   "HTCR",
-  "XIFR"
+  "XIFR",
+  "CLRB"
  ],
  "paylasim_saati": "22:21 Europe/Istanbul",
  "hesap": "ayse30_gun (TikTok)",
- "not": "Gun 6 (XIFR) 24 Aralik kapanisi, 25 Aralik 19:26 shareNow. Seri Gun 7'den devam. Zeynep/Ayse (13:30) serisinden AYRI."
+ "not": "Gun 7 (CLRB) 24 Aralik kapanisi, 26 Aralik 22:23 shareNow. Seri Gun 8'den devam. Zeynep/Ayse (13:30) serisinden AYRI."
 }

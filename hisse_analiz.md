@@ -3,3 +3,4 @@ tarih | hisse | izlenme | ort. izlenme süresi | yapılan değişiklik
 
 2026-12-24 | HTCR (Gün 5) | veri henüz yok (Buffer 0, video paylaşılmadan önceki ölçüm; TikTok sayfası okunamadı) | veri henüz yok | değişiklik yok
 2026-12-25 | HTCR (Gün 5) | 198 (Buffer, 24 Aralık 13:02 UTC ölçümü; TikTok sayfası okunamadı, güncel sayı yok) | 3,63 sn / 23 sn | tek değişiklik: hisse adı sona yakın söylenir, önce haber + fiyat + "Peki hangi hisse?" (bolumler/hisse_sablon.py)
+2026-12-26 | XIFR (Gün 6) | veri henüz yok (Buffer ölçümü paylaşımdan önce; video linki yok, bulut tarayıcı yok, TikTok sayfası okunamadı) | veri henüz yok | değişiklik yok

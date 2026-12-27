@@ -1,13 +1,14 @@
 {
- "son_gun": 7,
- "kullanilan_tickerlar": [
-  "TKLF",
-  "CSBR",
-  "HTCR",
-  "XIFR",
-  "CLRB"
- ],
- "paylasim_saati": "22:21 Europe/Istanbul",
- "hesap": "ayse30_gun (TikTok)",
- "not": "Gun 7 (CLRB) 24 Aralik kapanisi, 26 Aralik 22:23 shareNow. Seri Gun 8'den devam. Zeynep/Ayse (13:30) serisinden AYRI."
+  "son_gun": 8,
+  "kullanilan_tickerlar": [
+    "TKLF",
+    "CSBR",
+    "HTCR",
+    "XIFR",
+    "CLRB",
+    "SGLY"
+  ],
+  "paylasim_saati": "22:21 Europe/Istanbul",
+  "hesap": "ayse30_gun (TikTok)",
+  "not": "Gun 8 (SGLY) 24 Aralik kapanisi, 27 Aralik 22:28 shareNow. Seri Gun 9'dan devam. Zeynep/Ayse (13:30) serisinden AYRI."
 }

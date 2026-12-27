@@ -1,5 +1,5 @@
 {
- "sonraki": 3,
+ "sonraki": 4,
  "bolumler": [
   {
    "no": 1,
@@ -10,6 +10,11 @@
    "no": 2,
    "tarih": "2026-12-26",
    "dunya": "herkesin kafasının üstünde hesabındaki para yazıyor"
+  },
+  {
+   "no": 3,
+   "tarih": "2026-12-28",
+   "dunya": "herkesin kafasında şarj yüzdesi yazıyor, sadece dedikoduyla doluyor (27 Aralık'ta elle hazırlandı, 28'i için planlı)"
   }
  ],
  "yayinlanmayan_fikirler": [

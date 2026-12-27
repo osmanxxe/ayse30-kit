@@ -1,5 +1,5 @@
 {
- "sonraki": 4,
+ "sonraki": 5,
  "bolumler": [
   {
    "no": 1,
@@ -13,8 +13,13 @@
   },
   {
    "no": 3,
+   "tarih": "2026-12-27",
+   "dunya": "herkesin kafasında şarj yüzdesi yazıyor, sadece dedikoduyla doluyor"
+  },
+  {
+   "no": 4,
    "tarih": "2026-12-28",
-   "dunya": "herkesin kafasında şarj yüzdesi yazıyor, sadece dedikoduyla doluyor (27 Aralık'ta elle hazırlandı, 28'i için planlı)"
+   "dunya": "50 bin lirayla 2009'a dönüş: her şey ucuz (izleyici isteği)"
   }
  ],
  "yayinlanmayan_fikirler": [

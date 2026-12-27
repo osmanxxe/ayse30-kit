@@ -9,6 +9,13 @@ Kullanıcı 25 Aralık 2026: yeni tarzı ("para yazan dünya", bolum/gun02.py) "
 - Viral kural: görsel olarak anında anlaşılan (sayaç, renk, boy, rozet...). Örnek fikirler: sarı olan her şey değerli ama altın değil; boyu uzun olan saygı görür, herkes topuklu giyer.
 - Süre 60-120 sn (2 dakikayı ASLA geçme).
 
+## Gerilim + komedi (kullanıcı, 27 Aralık 2026: ZORUNLU, her bölümde)
+- İlk saniye: hikâyenin en tehlikeli anından kanca (Ayşe köşeye sıkışmış), sonra "Üç dakika önce her şey normaldi" tarzı geri dönüş.
+- Sürekli bir tehdit: geri sayım / azalan gösterge, tik-tak ve kalp atışı sesi, gittikçe yaklaşan yakın çekim.
+- Her 10-15 saniyede bir yeni ters köşe veya gülünç an; açıklamadan önce kısa sessizlik.
+- Finalde beklenmedik büyük sürpriz (en komik darbe en sonda). Keyifli kalsın, karanlık olmasın.
+- Örnek: bolum/gun03.py.
+
 ## Değişmez
 - Ayşe: insan.CH['ayse'] (uzun saç, kırmızı toka, sarı ceket, kot). Değiştirme.
 - Ayşe'nin sesi ve sabit sesler (eleven_v4, Elevenlabs_MCP creative_generate_speech, generations_count 1; kısa İngilizce yön etiketi serbest: [shocked], [whispering]):

@@ -5,3 +5,4 @@
 2026-12-25 19:26 | PAYLASILDI | XIFR | Gun 6 (24 Aralik kapanisi, +95,6%; stockanalysis + Google Finance)
 2026-12-26 22:24 | PAYLASILDI | CLRB | Gun 7 (24 Aralik kapanisi, +105,7%, 0,5835->1,20; stockanalysis + Yahoo uyustu; haber: 247MarketNews 24 Aralik klinik veri; post sent)
 2026-12-27 22:29 | PAYLASILDI | SGLY | Gun 8 (24 Aralik kapanisi, +126,7%, 1,87->4,24; stockanalysis + Yahoo uyustu, Tickeron widget ayni; haber nedeni dogrulanamadi, haber cumlesi cikarildi)
+2026-12-28 22:30 | PAYLASILDI | WNW | Gun 9 (24 Aralik kapanisi, +82,4%, 0,5756->1,05; stockanalysis + Yahoo uyustu; canli sayfalar WebFetch izni yanitlanmadigi icin acilamadi, repodaki son kapanmis seans verisi kullanildi; haber nedeni dogrulanamadi, haber cumlesi cikarildi; post sent)

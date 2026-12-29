@@ -20,6 +20,7 @@ Kullanıcı "hep aynı senaryo, hepsinde kafasının üstünde bir şey var, ço
 - Süre 60-120 sn (2 dakikayı ASLA geçme).
 
 ## Gerilim + komedi (kullanıcı, 27 Aralık 2026: ZORUNLU, her bölümde)
+- Kullanıcı (29 Aralık): daha fazla heyecan. Her bölümde somut bir kayıp riski (son bir tane kaldı, yetişme süresi), ortada bir kapışma/koşuşturma anı, finale doğru hızlanan kalp atışı. Köşede geri sayım süresi (bölüm gun06.py örneği) konuya uyuyorsa kullan, her gün aynı numara olmasın.
 - İlk saniye: hikâyenin en tehlikeli anından kanca (Ayşe köşeye sıkışmış), sonra "Üç dakika önce her şey normaldi" tarzı geri dönüş.
 - Gerilim olayın kendisinden gelsin (kaçan sıra, kaybedilecek şey), sayaçtan değil; tik-tak/kalp sesi ve yakın çekim kullanılabilir.
 - Her 10-15 saniyede bir yeni ters köşe veya gülünç an; açıklamadan önce kısa sessizlik.

@@ -25,15 +25,18 @@
    "no": 7,
    "tarih": "2026-12-30",
    "dunya": "altın hariç sarı olan her şey servet (limon, kuyumcu, sahte patates)"
+  },
+  {
+   "no": 6,
+   "tarih": "2026-12-29",
+   "dunya": "sıraya en son giren ilk alınıyor (fırın, kapıyı kilitleme, anne arka kapıdan girmiş)"
   }
  ],
  "yayinlanmayan_fikirler": [
   "'beş dakikaya oradayım' diyen ışınlanır (kullanıcı bunun yerine para dünyasını seçti, tekrar kullanma)",
   "evlilik puanı 100 olanın sözü kesiliyor (kullanıcı beğenmedi, tekrar kullanma)"
  ],
- "siradaki_fikirler": [
-  "sıraya en son giren ilk alınıyor"
- ],
+ "siradaki_fikirler": [],
  "planli": [
   {
    "tarih": "2026-12-31",

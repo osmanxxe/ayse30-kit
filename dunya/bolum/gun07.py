@@ -1,4 +1,4 @@
-# BÖLÜM: altın hariç sarı olan her şey servet (yalnız Ayşe + anne)
+# BÖLÜM: altın hariç sarı olan her şey servet (kalabalık: kuyumcu, teyze, amca, kadın, anne)
 OUT='Ayse_Sari_Dunyasi.mp4'
 import json,os,random
 SPANS=json.load(open('spans.json'))
@@ -35,67 +35,84 @@ def Y(i,cap,shot,**kw): L('anne',i,cap,AN,shot,**kw)
 def Y2(i,cap,shot,**kw): L('anne2',i,cap,AN,shot,**kw)
 def Z(i,cap,shot,**kw): L('a',i,cap,AY,shot,**kw)
 def Z2(i,cap,shot,**kw): L('a2',i,cap,AY,shot,**kw)
+floor=mekan.floor
+def kuyumcu(c,b):
+    c.set_source_rgb(*rgb('dccbe8'));c.paint()
+    for y in (690,880):
+        box(c,-60,y,1200,26,'7a5a8c',6,5)
+        for k in range(8): bilezik(c,20+k*150+(y%70),y-20-(k%3)*8,30)
+    box(c,230,330,620,130,'5a3f6e',24,7);text(c,'KUYUMCU',540,420,80,'f6ecd2')
+    box(c,300,490,480,100,'f4eee0',16,6);text(c,'ALTIN KİLOSU 5 TL',540,556,44,'3b3049')
+    floor(c,1350,'b9a58f','a08a74')
+    r=random.Random(7)
+    for k in range(46): bilezik(c,r.uniform(-20,260),r.uniform(1400,1600),28)
+    for k in range(5): box(c,830+(k%2)*40,1500-k*55,220,58,'f0c02c',8,6)
+def tezgah(c,x=540,y=1330):
+    box(c,790,1130,430,320,'8a6aa0',14,7);box(c,770,1090,470,50,'e9dcc0',12,6)
+mekan.table=tezgah
+BG['kuyumcu']=kuyumcu
+COL.update(adam='ffc9a0',amca='9fd8ff',kadin='ffc2b4',teyze='e9c8ff')
+AD='adam'
+def D(*acts,z=1.0,**kw):
+    d=S('kuyumcu',(540,930,z),*acts,**kw);d['table']=1;return d
+def p(who,x,pose='down',mood='idle',look=0,s=.9,**kw): return a(who,x,pose,mood,look,s=s,**kw)
+def usta(po='down',mo='flat',x=930,**kw): return p(AD,x,po,mo,-.8,**kw)
+def q(who,po,mo,z=1.75,**kw): return one(who,po,mo,z=z,loc='kuyumcu',**kw)
+def say(k,i,cap,who,shot,**kw): L(k,i,cap,who,shot,**kw)
+def crowd(ay='hold',am='shock',**kw):
+    return D(p('teyze',90,'point','happy',.8,s=.82),p('amca',260,'up','shock',.6,s=.82),p(AY,450,ay,am,.2,**kw),p('kadin',640,'point','happy',-.6,s=.82),usta('up','shock'))
 # kanca
-Y(0,'Sakın sıkma! O limon bizim araba parası!',W2(ay('hold','shock',**LIM),an('point','shock')),gap=.1,sfx='boom')
-P(1.0,one(AY,'hold','flat',z=2.0,**LIM),sfx='whoosh',big='AZ ÖNCE')
-L('n',0,'Bu dünyada altın hariç, sarı olan her şey servet.','n',W2(ay('wave','happy'),an('hold','happy',**LIM),z=1.0),gap=.15,sfx='ding')
-L('n',1,'Ve bugün Ayşe bu dünyada.','n',one(AY,'wave','happy',z=1.4),gap=.15)
-Z(0,'Anne, alt tarafı salataya limon sıkacaktım.',W2(ay('hold','happy',**LIM),an('cross','shock')),gap=.1)
-Y(1,'Salataya mı? Sen çıldırdın mı kızım?',one(AN,'cheeks','shock',z=1.8),gap=.15,sfx='clap')
-Z(1,'Limon çok pahalıysa al sana altın bilezik.',W2(ay('one','happy'),an('cross','flat')),gap=.15)
-Y(2,'O bileziği ben mandal niyetine kullanıyorum.',S('mutfak',(540,640,1.25),ay('down','shock'),an('point','flat')),gap=.25,sfx='squeak')
-# yumurta
-Z2(0,'O zaman biz zenginiz! Dolapta on tane yumurta sarısı var!',one(AY,'up','happy',z=1.6),pre=.15,gap=.15,sfx='ding')
-Y2(0,'Vardı. Baban sabah menemen yaptı. Bir yıllık maaşı ekmek banıp yedi.',W2(ay('cheeks','shock'),an('explain','sad')),gap=.2,sfx='squeak')
-# dişler
-Z2(1,'Anne... benim dişlerim de biraz sarı.',one(AY,'one','happy',z=2.3),pre=.2,gap=.25,sfx='pop')
-Y2(1,'Aç bakayım ağzını!',W2(ay('down','shock',x=400),an('point','shock',x=680),z=1.3),gap=.15,sfx='whoosh')
-Y2(2,'Maşallah! Bugünden sonra diş fırçalamak yasak!',one(AN,'up','happy',z=1.8),gap=.15,sfx='ding')
-Z2(2,'Iyy! Anne ya!',one(AY,'cross','angry',z=2.0),gap=.25)
-# ceket
-Y(3,'Ayşe... senin ceketin sarı.',one(AN,'down','shock',z=2.4,l=-.5),pre=.5,gap=.3,sfx='boom')
-Z(2,'Anne, niye ceketime öyle bakıyorsun?',one(AY,'shrug','shock',z=1.8,l=.6),gap=.15,sfx='heart')
-Y(4,'Canım yavrum, güzel kızım, çıkar onu.',W2(ay('cross','shock',x=300),an('explain','happy',x=690,walkin=1),z=1.15),gap=.15)
-Z(3,'Çıkarmam! Üşürüm ben!',one(AY,'cross','angry',z=1.9),gap=.15,sfx='slap')
-Y(5,'Çıkarmıyorsan sen de kasaya gireceksin.',W2(ay('cross','shock'),an('point','angry')),gap=.2)
-P(.8,one(AY,'down','shock',loc='kasa',z=1.1),sfx='boom',big='ÇAT!')
-Z(4,'Anne, ben senin evladınım!',one(AY,'up','sad',loc='kasa',z=1.35),gap=.15)
-Y(6,'Artık evladım değilsin, yatırımımsın.',S('kasa',(540,930,1.08),ay('down','sad',x=420),an('hips','happy',x=800)),gap=.3,sfx='ding')
-# limon kayıyor
-Z(5,'Anne, limon elimden kayıyor!',one(AY,'hold','shock',loc='kasa',z=1.6,**LIM),pre=.3,gap=.08,sfx='boom')
-Y(7,'Tut! Sakın düşürme! Nefes bile alma!',S('kasa',(540,930,1.08),ay('hold','shock',x=420,**LIM),an('cheeks','shock',x=800)),gap=.1)
-P(.8,one(AY,'hold','shock',loc='kasa',z=2.2,**LIM),sfx='heart')
-P(.7,one(AN,'cheeks','shock',loc='kasa',z=2.4),sfx='heart')
-P(1.2,one(AY,'hold','shock',loc='kasa',z=1.7,**LIM),sfx='slap',big='FIŞŞŞ!')
-P(1.0,one(AY,'hold','flat',loc='kasa',z=1.7,**LIM))
-Y(8,'Sıktın... arabayı salataya sıktın.',one(AN,'cheeks','sad',z=1.9),pre=.2,gap=.2,sfx='squeak')
-Y(9,'Gel buraya!',W2(ay('cheeks','shock',x=300),an('up','angry',x=730,prop='terlik'),z=1.05),gap=.08,sfx='boom')
-Z(6,'Dur! Terlik sarı! Atarsan bir ev gider!',W2(ay('up','shock',x=300),an('up','angry',x=730,prop='terlik')),gap=.35,sfx='whoosh')
-Y(10,'Doğru, terliğe yazık. Neyse ki altın beş para etmiyor.',W2(ay('down','happy',x=300),an('up','happy',x=730,prop='kulce')),pre=.3,gap=.15,sfx='ding')
-Z(7,'Anne, külçe atılır mı?!',one(AY,'cheeks','shock',z=2.0),gap=.1,sfx='boom')
-Y(11,'Ne var? Beş kuruşluk şey.',one(AN,'up','sly',z=1.55,prop='kulce'),pre=.15,gap=.15)
-P(1.0,one(AY,'cheeks','shock',z=1.3),sfx='clap',big='GÜM!')
-P(1.6,W2(ay('down','flat',x=260),an('hips','sly',x=780),z=1.0),sfx='boom')
-for q in B:
-    if q['k']: q['gap']*=.8;q['pre']*=.8
+say('adam',1,'Kepengi indirin! Dükkanda limon var!',AD,crowd(**LIM),gap=.1,sfx='boom')
+P(.9,q(AY,'hold','shock',z=2.0,**LIM),sfx='whoosh',big='AZ ÖNCE')
+say('n',0,'Bu dünyada altın hariç, sarı olan her şey servet.','n',W2(ay('wave','happy'),an('hold','happy',**LIM),z=1.0),gap=.1,sfx='ding')
+say('n',1,'Ve bugün Ayşe bu dünyada.','n',one(AY,'wave','happy',z=1.4),gap=.1)
+say('a',0,'Anne, alt tarafı salataya limon sıkacaktım.',AY,W2(ay('hold','happy',**LIM),an('cross','shock')),gap=.1)
+say('anne',0,'Sakın sıkma! O limon bizim araba parası!',AN,one(AN,'cheeks','shock',z=1.8),gap=.1,sfx='slap')
+say('a3',0,'Madem bu kadar pahalı, ben de gider satarım!',AY,W2(ay('up','happy',walkin=-1),an('point','shock')),gap=.15,sfx='whoosh')
+# kuyumcu
+say('a3',1,'Abi, bu altınlar kaç para eder?',AY,D(p(AY,430,'one','happy',.8,walkin=-1,s=1.0),usta('cross','flat',x=850,s=1.0),z=1.05),pre=.2,gap=.15,sfx='ding')
+say('adam',0,'Altın mı? Ablacım, ben onunla kapıyı tutuyorum.',AD,q(AD,'explain','happy'),gap=.2,sfx='squeak')
+say('a3',2,'Peki... bu kaç para?',AY,D(p(AY,430,'hold','sly',.8,s=1.0,**LIM),usta('down','flat',x=850,s=1.0),z=1.2),pre=.2,gap=.15)
+P(.9,q(AD,'cheeks','shock',z=2.4),sfx='heart')
+# açık artırma
+say('teyze',0,'Kızım bana sat, bir daire veriyorum!','teyze',D(p(AY,450,'hold','shock',-.8,**LIM),p('teyze',190,'point','happy',.8,walkin=-1),usta('cheeks','shock')),gap=.1,sfx='boom')
+say('amca',0,'İki daire! Emekli ikramiyem de senin!','amca',D(p('teyze',110,'down','angry',.8,s=.85),p(AY,420,'hold','shock',.6,**LIM),p('amca',690,'up','shock',-.7,walkin=1,s=.85),usta('cheeks','shock')),gap=.1,sfx='slap')
+say('kadin',0,'Ben daha fazlasını veriyorum: kocamı!','kadin',D(p('teyze',80,'cross','shock',.8,s=.8),p('kadin',270,'up','happy',.7,walkin=-1,s=.85),p(AY,480,'hold','shock',-.7,**LIM),p('amca',690,'down','shock',-.7,s=.8),usta('down','shock')),gap=.1,sfx='pop')
+say('a3',3,'Kocanı ne yapayım abla?!',AY,q(AY,'shrug','shock'),gap=.2,sfx='squeak')
+P(.6,D(p('teyze',300,'point','angry',.8),p(AY,480,'hold','shock',0,**LIM),p('amca',660,'point','angry',-.8),usta('cheeks','shock')),sfx='slap')
+P(.6,D(p('amca',260,'up','angry',.8),p(AY,450,'up','shock',0,**LIM),p('kadin',620,'point','angry',-.8),p('teyze',790,'up','angry',-.8)),sfx='slap',big='KAPIŞMA!')
+# elektrik
+P(1.1,crowd('down','shock'),sfx='boom',big='CIZZZ!')
+say('a3',4,'Limonum! Limonum gitti!',AY,q(AY,'cheeks','shock',z=2.0),gap=.2,sfx='heart')
+say('teyze',1,'Amca aldı! Baksanıza, cebi şişmiş!','teyze',D(p('teyze',270,'point','angry',.8,s=1.0),p('amca',660,'shrug','shock',-.8,s=1.0),z=1.15),gap=.1,sfx='whoosh')
+say('amca',1,'O cebimdeki takma dişim be!','amca',q('amca','cross','angry'),gap=.3,sfx='squeak')
+P(1.3,D(p(AY,300,'point','shock',.8),p('kadin',600,'hold','shock',-.6,prop='limon'),usta('point','angry')),sfx='boom',big='HIRSIZ!')
+say('adam',2,'Bu limon değil... sarıya boyanmış patates!',AD,q(AD,'hold','shock',z=1.6,prop='patates'),pre=.2,gap=.35,sfx='boom')
+say('a3',5,'Gerçek limon kimde o zaman?!',AY,crowd('shrug','shock'),gap=.15,sfx='heart')
+# anne
+say('anne3',0,'Salata şahane oldu, buyurun bir tadın.',AN,D(p(AY,200,'down','shock',.8),p(AN,500,'hold','happy',-.3,walkin=1,s=1.0,prop='salata'),p('teyze',720,'down','shock',-.8,s=.8),usta('down','shock')),pre=.35,gap=.2,sfx='ding')
+say('a3',6,'Anne! Sen ne yaptın?!',AY,q(AY,'cheeks','shock',z=2.2),gap=.1,sfx='boom')
+say('anne3',1,'Evden çıkarken çantana boyalı patates koydum, kuzum.',AN,q(AN,'hold','sly',z=1.6,prop='salata'),gap=.25)
+say('anne3',2,'Limonsuz salata mı olurmuş?',AN,D(p(AY,250,'down','sad',.8),p(AN,540,'hold','happy',-.3,s=1.0,prop='salata'),p('kadin',740,'cheeks','shock',-.8,s=.8),usta('cheeks','shock')),gap=.25)
+say('adam',3,'Üç daireyi salataya sıktı!',AD,q(AD,'up','sad',z=1.7),gap=.08,sfx='squeak')
+P(.9,D(p('amca',200,'cheeks','shock',.8),p('teyze',420,'cheeks','shock',.8),usta('up','shock',y=1900)),sfx='boom',big='GÜM!')
+P(1.6,D(p('teyze',100,'down','shock',.8,s=.8),p(AY,350,'down','flat',0,s=1.0),p(AN,620,'hold','happy',-.6,s=1.0,prop='salata'),p('amca',860,'down','shock',-.8,s=.8),z=1.0),sfx='clap')
+for b in B:
+    if b['k']: b['gap']*=.85;b['pre']*=.8
 _frame=frame;_mix=mix
 def _idx():
-    s=next(i for i,b in enumerate(B) if b['k']=='a' and b['i']==5)
-    e=next(i for i,b in enumerate(B) if b.get('big')=='FIŞŞŞ!')
+    s=next(i for i,b in enumerate(B) if b.get('big')=='CIZZZ!')
+    e=next(i for i,b in enumerate(B) if b.get('big')=='HIRSIZ!')
     return s,e
 def frame(n):
     arr=np.array(_frame(n),copy=True);t=n/FPS;s,e=_idx()
-    tense=B[s]['t0']<=t<B[e]['t0'];squirt=B[e]['t0']<=t<B[e]['t1']
-    if not(tense or squirt): return arr
+    if not(B[s]['t0']+.15<=t<B[e]['t0']): return arr
     surf=C.ImageSurface(C.FORMAT_RGB24,W,H,data=arr);c=C.Context(surf)
-    if tense:
-        c.set_source_rgba(.85,.1,.08,.3+.45*max(0,math.sin(t*9)));c.set_line_width(48);c.rectangle(0,0,W,H);c.stroke()
-    else:
-        u=t-B[e]['t0'];r=random.Random(4)
-        for k in range(70):
-            ang=r.uniform(0,6.283);v=r.uniform(250,900);d=min(u,.9)*v
-            ell(c,540+math.cos(ang)*d,880+math.sin(ang)*d+380*u*u,r.uniform(9,30),r.uniform(9,30),'ffe44a',4)
-        text(c,'FIŞŞŞ!',540,330,150,'ffffff',30)
+    c.set_source_rgba(.03,.03,.12,.55);c.rectangle(0,0,W,H);c.fill()
+    c.set_source_rgba(.85,.1,.08,.3+.45*max(0,math.sin(t*9)));c.set_line_width(48);c.rectangle(0,0,W,H);c.stroke()
+    b=next(b for b in reversed(B) if b['t0']<=t)
+    if b.get('big') and t-b['t0']<.9: text(c,b['big'],540,330,150,'ffffff',30)
+    if b['k'] and b['a']<=t<=b['b']+b['gap']: caption(c,b,min(t,b['b']))
     surf.flush();return arr
 def mix():
     _mix()

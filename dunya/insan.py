@@ -195,6 +195,13 @@ def person(c,P,x,y,s,mood='idle',talk=0,look=0,blink=False,hands=None,seat=False
     if prop=='kulce':
         c.save();c.translate(hx,hy-30);c.rotate(-.12)
         box(c,-92,-42,184,84,'f0c02c',10,7);box(c,-66,-24,132,48,'ffdc5e',8,4);c.restore();ell(c,hx,hy,13,12,sk,4)
+    if prop=='salata':
+        for dx,col in((-40,'5f9a3f'),(-10,'d8483a'),(22,'7ab84e'),(46,'d8483a')): ell(c,hx+dx-30,hy-40,27,22,col,4)
+        path(c,[(hx-112,hy-34),(hx+52,hy-34),(hx+22,hy+26),(hx-82,hy+26)]);fs(c,'f4f0e6',6)
+    if prop=='patates':
+        c.save();c.translate(hx,hy-18);c.rotate(-.3);ell(c,0,0,52,36,'b98a54',6);ell(c,-14,-6,26,22,'ffd92e',0)
+        for dx,dy in((18,8),(28,-10),(4,16)): ell(c,dx,dy,4,4,'6b4a2a',0)
+        c.restore()
     if prop=='money':
         c.save();c.translate(hx+26,hy-6);c.rotate(-.15);box(c,-40,-24,84,46,'9fc79a',6,4);ell(c,2,-1,13,13,'cfe6c6',3);c.restore();ell(c,hx,hy,13,12,sk,4)
     c.restore()

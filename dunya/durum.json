@@ -33,5 +33,13 @@
  ],
  "siradaki_fikirler": [
   "sıraya en son giren ilk alınıyor"
+ ],
+ "planli": [
+  {
+   "tarih": "2026-12-31",
+   "bolum": "bolum/gun08.py",
+   "dunya": "yılbaşı ikramiyesi çıkan mahallenin borcunu öder",
+   "not": "hazır, kullanıcı onayı bekliyor; bu fikri tekrar kullanma"
+  }
  ]
 }

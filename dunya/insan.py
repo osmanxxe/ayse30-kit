@@ -202,6 +202,16 @@ def person(c,P,x,y,s,mood='idle',talk=0,look=0,blink=False,hands=None,seat=False
         c.save();c.translate(hx,hy-18);c.rotate(-.3);ell(c,0,0,52,36,'b98a54',6);ell(c,-14,-6,26,22,'ffd92e',0)
         for dx,dy in((18,8),(28,-10),(4,16)): ell(c,dx,dy,4,4,'6b4a2a',0)
         c.restore()
+    if prop in('bilet','biletyag'):
+        c.save();c.translate(hx,hy-44);c.rotate(-.12);box(c,-64,-46,128,88,'fff7e0',8,6);box(c,-64,-46,128,26,'d8463d',6,4)
+        for k,d in enumerate('7319'): text(c,d,-42+k*28,22,34,'3b3049')
+        if prop=='biletyag': ell(c,26,18,26,18,'e3bd5a',0)
+        c.restore();ell(c,hx,hy,13,12,sk,4)
+    if prop=='tepsi':
+        ell(c,hx-55,hy+4,118,26,'b9bdc4',6)
+        for dx,dy in((-105,-8),(-55,-14),(-5,-8),(-80,-32),(-30,-32)): box(c,hx+dx-27,hy+dy-16,54,30,'dc9b45',13,4)
+    if prop=='defter':
+        c.save();c.translate(hx,hy-40);c.rotate(.1);box(c,-60,-70,120,140,'34425a',10,7);box(c,-42,-48,84,34,'f4eee0',6,3);text(c,'VERESİYE',0,-23,19,'3b3049');c.restore();ell(c,hx,hy,13,12,sk,4)
     if prop=='money':
         c.save();c.translate(hx+26,hy-6);c.rotate(-.15);box(c,-40,-24,84,46,'9fc79a',6,4);ell(c,2,-1,13,13,'cfe6c6',3);c.restore();ell(c,hx,hy,13,12,sk,4)
     c.restore()

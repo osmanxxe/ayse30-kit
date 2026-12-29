@@ -188,6 +188,13 @@ def person(c,P,x,y,s,mood='idle',talk=0,look=0,blink=False,hands=None,seat=False
     if prop=='ekmek':
         ell(c,hx,hy-12,62,30,'d99a44',6)
         for d in(-28,0,28): line(c,[(hx+d-8,hy-26),(hx+d+8,hy-6)],6,rgb('a86a28'))
+    if prop=='limon':
+        c.save();c.translate(hx,hy-18);c.rotate(-.3);ell(c,0,0,50,36,'ffd92e',6);ell(c,52,0,11,9,'ffd92e',5);ell(c,-16,-12,12,7,'fff2a0',0);c.restore()
+    if prop=='terlik':
+        c.save();c.translate(hx,hy-50);c.rotate(.5);ell(c,0,0,44,86,'ffd92e',7);line(c,[(-40,-20),(0,-46),(40,-20)],20,rgb('e0a81a'));c.restore();ell(c,hx,hy,13,12,sk,4)
+    if prop=='kulce':
+        c.save();c.translate(hx,hy-30);c.rotate(-.12)
+        box(c,-92,-42,184,84,'f0c02c',10,7);box(c,-66,-24,132,48,'ffdc5e',8,4);c.restore();ell(c,hx,hy,13,12,sk,4)
     if prop=='money':
         c.save();c.translate(hx+26,hy-6);c.rotate(-.15);box(c,-40,-24,84,46,'9fc79a',6,4);ell(c,2,-1,13,13,'cfe6c6',3);c.restore();ell(c,hx,hy,13,12,sk,4)
     c.restore()

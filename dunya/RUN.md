@@ -14,10 +14,20 @@ Kullanıcı "hep aynı senaryo, hepsinde kafasının üstünde bir şey var, ço
 - Son 5 bölüme bak (durum.json): aynı mekanizma, aynı olay örgüsü, aynı konu (evlilik/görücü, para) tekrar etmesin. Mekân da değişsin (fırın, pazar, banka, hastane, okul, durak...).
 - Yazınca kendine sor: "Bunu duyan biri kuralı hemen anlayıp 'ben olsam ne yapardım' der mi?" Demezse yeniden yaz.
 
+## Günlük üretim standardı (kullanıcı, 29 Aralık 2026: kalıcı, aşağıdakilerle çelişirse BU geçerli)
+- Önce birbirinden farklı 3 senaryo fikri yaz; kalite, özgünlük, Türk izleyicisine uygunluk ve paylaşılma potansiyeline göre puanla; yalnız en güçlüsünü üret.
+- Her gün konu, olay örgüsü, mekân, mizah biçimi, problem, diyalog akışı, ters köşe ve final değişsin.
+- Ayşe merkezde; yanında EN FAZLA bir yardımcı karakter (bazen yalnız Ayşe). Kalabalık sahne yok.
+- Süre 60-90 saniye (1 dakikadan uzun; 1,5 dakikayı geçme).
+- İlk 2-3 saniyede kanca; doğal, gerçek hayatta söylenecek Türkçe; uzun giriş ve boş sahne yok; finalde güçlü ters köşe.
+- Kamera, mimik, ses efekti ve zamanlama komik anı desteklesin. Ayşe'nin tasarımı değişmez.
+- Teslimden önce kendini 10 üzerinden puanla (kanca, özgünlük, diyalog, mizah, mantık, final, animasyon, önceki bölümlerden farklılık, Türk izleyicisine uygunluk); ortalama 8'in altındaysa düzelt.
+- Gündemden emin olmadığın bilgiyi gerçek gibi sunma.
+
 ## Kullanıcının istedikleri
-- İnsansı karakterler (insan.py), 2-3 kişiyle sınırlı kalma: her bölümde farklı yan karakterler, arkada kalabalık.
+- İnsansı karakterler (insan.py); yardımcı karakter her bölümde değişebilir.
 - Konuşmalar gerçek insan gibi: "oğlum, kızım, abla, amca, ya, yani"; kısa, laf sokmalı, yapay cümle yok.
-- Süre 60-120 sn (2 dakikayı ASLA geçme).
+- Süre 60-90 sn.
 
 ## Gerilim + komedi (kullanıcı, 27 Aralık 2026: ZORUNLU, her bölümde)
 - Kullanıcı (29 Aralık): daha fazla heyecan. Her bölümde somut bir kayıp riski (son bir tane kaldı, yetişme süresi), ortada bir kapışma/koşuşturma anı, finale doğru hızlanan kalp atışı. Köşede geri sayım süresi (bölüm gun06.py örneği) konuya uyuyorsa kullan, her gün aynı numara olmasın.
@@ -55,7 +65,7 @@ Her gün yeni dünya (durum.json'daki kullanılanlara bak).
 3. Kelime zamanlarından spans.json yaz ({"a":[[bas,bitis],...]}), sonra `cd /tmp/bolum && python3 <repo>/dunya/ses.py spans.json`.
 4. Kurulum: `pip install cairocffi opencv-python-headless numpy scipy --break-system-packages`; yazı tipi Poppins Bold.
 5. `cd /tmp/bolum && PYTHONPATH=<repo>/dunya python3 <repo>/dunya/engine.py <repo>/dunya/bolum/gunNN.py sheet` → sheet.jpg'de taşma/çakışma bak, düzelt → `render` (timeout 600000).
-6. Kontrol: ffprobe 1080x1920, ses+görüntü, 60-120 sn. Geçmezse paylaşma.
+6. Kontrol: ffprobe 1080x1920, ses+görüntü, 60-90 sn. Geçmezse paylaşma.
 
 ## Paylaşım
 - Buffer org 6b1494829a5817de0a00fe97, TikTok channel 6b257e93b77058c0401488a6. upload_asset (file) + PUT, create_post customScheduled bugün 13:30+03:00 (geçtiyse shareNow).

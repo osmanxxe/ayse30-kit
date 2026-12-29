@@ -1,20 +1,30 @@
-# Ayşe Bu Dünyada — günlük bölüm (TikTok ayse30_gun, her akşam 19:30 İstanbul)
+# Ayşe Bu Dünyada — günlük bölüm (TikTok ayse30_gun, her gün 13:30 İstanbul)
 
-Kullanıcı 25 Aralık 2026: yeni tarzı ("para yazan dünya", bolum/gun02.py) "bayağı beğendim, entegre et" diye onayladı. ŞABLON BUDUR.
-Örnek aldığı videolar: "Nedim bu dünyada" tarzı (kafanın üstünde canlı sayaç/gösterge, kalabalık gerçek mekânlar, doğal konuşma).
+gun02.py yalnızca ÇİZİM ve KOD şablonudur (karakter, mekân, replik yapısı). Senaryo kalıbı ondan alınmaz.
+
+## SENARYO ÇEŞİTLİLİĞİ (kullanıcı, 29 Aralık 2026: ZORUNLU, her şeyden önce gelir)
+Kullanıcı "hep aynı senaryo, hepsinde kafasının üstünde bir şey var, çok saçma" dedi.
+- KAFA ÜSTÜ sayaç, yüzde, puan, para, rozet, gösterge YASAK. `val` kullanma.
+- Dünya, günlük hayatın basit bir kuralını ters çevirir; tek cümleyle anlaşılır. Kullanıcının verdiği örnekler:
+  - "Sıraya en son giren ilk alınıyor."
+  - "Altın hariç sarı olan her şey çok değerli ve pahalı."
+- Yedek fikirler (aynı ruhta): geç kalan ödüllendirilir; satıcı müşteriye para vermek için pazarlık eder; herkes yaşlandıkça çocuk muamelesi görür; eski ve yırtık eşya lüks sayılır; misafir ev sahibini ağırlar.
+- Komedi kuralın mantıklı sonuçlarından çıksın: insanlar o kurala göre ne yapardı? Rastgele bağırış, zorlama ters köşe olmasın; her olay bir öncekinin sonucu olsun.
+- Kural görüntüde eylemle görünsün (ters akan kuyruk, sarı eşyaları kasaya koyan insanlar).
+- Son 5 bölüme bak (durum.json): aynı mekanizma, aynı olay örgüsü, aynı konu (evlilik/görücü, para) tekrar etmesin. Mekân da değişsin (fırın, pazar, banka, hastane, okul, durak...).
+- Yazınca kendine sor: "Bunu duyan biri kuralı hemen anlayıp 'ben olsam ne yapardım' der mi?" Demezse yeniden yaz.
 
 ## Kullanıcının istedikleri
 - İnsansı karakterler (insan.py), 2-3 kişiyle sınırlı kalma: her bölümde farklı yan karakterler, arkada kalabalık.
 - Konuşmalar gerçek insan gibi: "oğlum, kızım, abla, amca, ya, yani"; kısa, laf sokmalı, yapay cümle yok.
-- Viral kural: görsel olarak anında anlaşılan (sayaç, renk, boy, rozet...). Örnek fikirler: sarı olan her şey değerli ama altın değil; boyu uzun olan saygı görür, herkes topuklu giyer.
 - Süre 60-120 sn (2 dakikayı ASLA geçme).
 
 ## Gerilim + komedi (kullanıcı, 27 Aralık 2026: ZORUNLU, her bölümde)
 - İlk saniye: hikâyenin en tehlikeli anından kanca (Ayşe köşeye sıkışmış), sonra "Üç dakika önce her şey normaldi" tarzı geri dönüş.
-- Sürekli bir tehdit: geri sayım / azalan gösterge, tik-tak ve kalp atışı sesi, gittikçe yaklaşan yakın çekim.
+- Gerilim olayın kendisinden gelsin (kaçan sıra, kaybedilecek şey), sayaçtan değil; tik-tak/kalp sesi ve yakın çekim kullanılabilir.
 - Her 10-15 saniyede bir yeni ters köşe veya gülünç an; açıklamadan önce kısa sessizlik.
 - Finalde beklenmedik büyük sürpriz (en komik darbe en sonda). Keyifli kalsın, karanlık olmasın.
-- Örnek: bolum/gun03.py.
+- Kod örneği (senaryo değil): bolum/gun03.py.
 
 ## Değişmez
 - Ayşe: insan.CH['ayse'] (uzun saç, kırmızı toka, sarı ceket, kot). Değiştirme.
@@ -38,8 +48,8 @@ Kullanıcı 25 Aralık 2026: yeni tarzı ("para yazan dünya", bolum/gun02.py) "
 Her gün yeni dünya (durum.json'daki kullanılanlara bak).
 
 ## Üretim (Claude kotasını az harca: motoru/çizimi yeniden yazma)
-1. `bolum/gunNN.py` yaz: gun02.py'yi şablon al (L=replik, P=sessiz an, a()=karakter, val=kafadaki sayaç, S/CU/SPLIT). Ortak kod sahne.py.
-   Yeni mekân mekan.py'ye, yeni karakter insan.CH'ye eklenir; başka göstergeli dünya için sahne.py'deki `bub` yerine bölüm dosyasında yeni `bub(c,A,b,t,cam)` tanımla. Konuşan karakter anahtarları COL'da olmalı.
+1. `bolum/gunNN.py` yaz: gun02.py'yi şablon al (L=replik, P=sessiz an, a()=karakter, S/CU/SPLIT). Ortak kod sahne.py.
+   Yeni mekân mekan.py'ye, yeni karakter insan.CH'ye eklenir; dünyanın gerektirdiği eşya/dekoru bölüm dosyasında çiz. Konuşan karakter anahtarları COL'da olmalı.
 2. Konuşmacı başına TEK ses: replikler sırayla, aralarında `[long pause]`. curl ile `/tmp/bolum/<anahtar>.mp3` (anahtar: n, a, anne, teyze, sofor, amca...).
 3. Kelime zamanlarından spans.json yaz ({"a":[[bas,bitis],...]}), sonra `cd /tmp/bolum && python3 <repo>/dunya/ses.py spans.json`.
 4. Kurulum: `pip install cairocffi opencv-python-headless numpy scipy --break-system-packages`; yazı tipi Poppins Bold.
@@ -47,7 +57,7 @@ Her gün yeni dünya (durum.json'daki kullanılanlara bak).
 6. Kontrol: ffprobe 1080x1920, ses+görüntü, 60-120 sn. Geçmezse paylaşma.
 
 ## Paylaşım
-- Buffer org 6b1494829a5817de0a00fe97, TikTok channel 6b257e93b77058c0401488a6. upload_asset (file) + PUT, create_post customScheduled bugün 19:30+03:00 (geçtiyse shareNow).
+- Buffer org 6b1494829a5817de0a00fe97, TikTok channel 6b257e93b77058c0401488a6. upload_asset (file) + PUT, create_post customScheduled bugün 13:30+03:00 (geçtiyse shareNow).
 - Açıklama ASLA boş olmasın (hisse görevi boş açıklamalıyı kendi videosu sanıyor):
   `Ayşe bu dünyada 🌍 <tek cümlelik kanca>\nYarın hangi dünyaya gitsin? Yorumlara yaz 👇\n#aysebudunyada #çizgifilm #komedi #keşfet`
 - Sonra durum.json güncelle, bölüm dosyasını commit + push.

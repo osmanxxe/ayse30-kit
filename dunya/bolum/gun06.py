@@ -8,11 +8,11 @@ def ekmek(c,x,y,s=1.0):
     c.save();c.translate(x,y);c.scale(s,s);ell(c,0,0,62,30,'d99a44',6)
     for d in(-28,0,28): line(c,[(d-8,-14),(d+8,6)],6,rgb('a86a28'))
     c.restore()
-def firin(c,b):
+def firin(c,b,bos=False):
     c.set_source_rgb(*rgb('f0dcb4'));c.paint()
     for y in(640,840):
         box(c,-60,y,760,26,'8a5c3c',6,5)
-        for k in range(5): ekmek(c,20+k*150,y-30,1.0)
+        for k in range(0 if bos else 5): ekmek(c,20+k*150,y-30,1.0)
     box(c,150,290,780,130,'a9504a',24,7);text(c,'SON GELEN İLK ALIR',540,378,56,'f6ecd2')
     # kapı
     box(c,30,470,270,880,'7c5238',10,8);box(c,65,520,200,300,'bfe3ea',14,6);ell(c,270,940,16,16,'e2b84e',5)
@@ -23,9 +23,10 @@ def firin(c,b):
 floor=mekan.floor
 def tezgah(c,x=540,y=1330):
     box(c,700,1120,520,330,'b07a4f',14,7);box(c,680,1095,560,50,'e9dcc0',12,6)
-    for k in range(3): ekmek(c,780+k*130,1070,.8)
+    ekmek(c,850,1065,1.05)
 mekan.table=tezgah
 BG['firin']=firin
+BG['firin2']=lambda c,b: firin(c,b,True)
 COL.update(adam='ffc9a0',amca='9fd8ff',kadin='ffc2b4',teyze='e9c8ff')
 AD='adam'
 def F(*acts,z=1.04,counter=True,**kw):
@@ -61,11 +62,16 @@ P(.55,F(a('teyze',250,'down','angry',-.5,walkin=-1),a('kadin',650,'down','sly',-
 P(.55,F(a('kadin',300,'up','happy',.5,walkin=-1),a('genc',560,'point','angry',-.5,walkin=-1),baker('cheeks','shock')),sfx='whoosh')
 L('a',4,'Siz niye çıkıp çıkıp giriyorsunuz ya?!',AY,F(a(AY,200,'up','shock',.6),a('teyze',450,'down','angry',-.6,walkin=-1,s=.92),a('genc',660,'down','sly',-.6,walkin=-1,s=.92),baker()),gap=.2,sfx='slap')
 L('adam',3,'Sabahtan beri kapı dönüyor, ekmek bayatladı.',AD,one(AD,'shrug','tired',z=1.8),gap=.2,sfx='squeak')
+L('adam2',0,'Dikkat! Son bir ekmek kaldı!',AD,one(AD,'up','shock',z=1.8),pre=.15,gap=.08,sfx='boom')
+P(.5,F(a('teyze',420,'point','angry',.8,walkin=-1),baker('cheeks','shock')),sfx='whoosh')
+P(.5,F(a('teyze',300,'point','angry',.8),a('kadin',560,'up','angry',.8,walkin=-1),baker('cheeks','shock')),sfx='whoosh')
+P(.9,F(a(AY,130,'up','shock',.8,s=.9),a('genc',330,'point','angry',.8,walkin=-1,s=.9),a('teyze',500,'up','angry',.8,s=.9),a('kadin',670,'point','angry',.8,s=.9),baker('up','shock')),sfx='slap',big='SON EKMEK!')
 L('anne',1,'Ayşe! Misafir kapıda, ekmek nerede?!',AN,call('shock','angry'),pre=.15,gap=.15,sfx='ding')
 L('a',5,'Anne, burada sıra bana hiç gelmiyor!',AY,call('sad','angry'),gap=.3,sfx='heart')
 # fikir
 L('a',6,'Dur bir dakika ya... Arkamdan kimse giremezse?',AY,one(AY,'one','sly',z=2.0),pre=.3,gap=.25,sfx='ding')
 P(.9,F(a(AY,470,'point','sly',-.8),baker(),door=1),sfx='clap',big='KLİK!')
+P(.7,one(AY,'cheeks','shock',x=470,z=1.8),sfx='boom',big='GÜM! GÜM!')
 L('a',0,'Kapıyı kilitledim! Artık en son benim!',AY,F(a(AY,500,'up','happy',.4),baker('cheeks','shock'),door=1),gap=.15,sfx='boom')
 L('adam',4,'Kural kuraldır. Buyur abla, son ekmek senin.',AD,F(a(AY,430,'hold','happy',.8),baker('one','tired'),door=1),pre=.2,gap=.2)
 P(1.0,one(AY,'hold','happy',z=2.3,prop='ekmek'),sfx='ding',big='BAŞARDIM!')
@@ -79,4 +85,36 @@ P(1.3,one(AY,'down','flat',z=2.3),sfx='boom')
 for q in B:
     if q['k']: q['gap']*=.6;q['pre']*=.6
     else: q['dur']*=.85
+# ek heyecan: son ekmekten sonra boş raflar, geri sayım, kalp atışı
+i0=next(i for i,b in enumerate(B) if b['k']=='adam2')
+for b in B[i0:]:
+    sh=b['shot']
+    for q in [sh]+([sh['top'],sh['bot']] if sh['loc']=='split' else []):
+        if q['loc']=='firin': q['loc']='firin2'
+_frame=frame;_mix=mix
+def _marks():
+    s=next(b for b in B if b['k']=='anne')['t0'];e=next(b for b in B if b.get('big')=='BAŞARDIM!')
+    return s,e['t0'],e['t1']
+def frame(n):
+    arr=np.array(_frame(n),copy=True);t=n/FPS;s,e,e1=_marks()
+    hook=t<B[2]['t0']
+    if not(hook or s<=t<e1): return arr
+    surf=C.ImageSurface(C.FORMAT_RGB24,W,H,data=arr);c=C.Context(surf)
+    if t>=e: lab='YETİŞTİM!';col='3fae66';sec=None
+    else:
+        sec=4 if hook else max(1,math.ceil(60*(1-(t-s)/(e-s))))
+        lab=f'MİSAFİRE 0:{sec:02d}' if sec<60 else 'MİSAFİRE 1:00';col='e0453c' if sec<=20 else '34425a'
+    k=1+(.07*max(0,math.sin(t*12)) if sec and sec<=20 else 0)
+    c.save();c.translate(540,125);c.scale(k,k);box(c,-270,-58,540,112,col,50,7);text(c,lab,0,22,58,'ffffff',0);c.restore()
+    if sec and sec<=12 and not hook:
+        c.set_source_rgba(.85,.1,.08,.35+.45*max(0,math.sin(t*9)));c.set_line_width(46);c.rectangle(0,0,W,H);c.stroke()
+    surf.flush();return arr
+def mix():
+    _mix()
+    w=wave.open('mix.wav','rb');m=np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(np.float64)/32767;w.close()
+    t=B[i0]['t0'];_,e,_=_marks();t0=t
+    while t<e-.3:
+        y=SFX['heart'];i=int(t*SR);j=min(len(m),i+len(y));m[i:j]+=y[:j-i]*.38
+        t+=.85-.47*(t-t0)/(e-t0)
+    w=wave.open('mix.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(m,-.98,.98)*32767).astype(np.int16).tobytes());w.close()
 build()

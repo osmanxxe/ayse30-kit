@@ -1,5 +1,5 @@
 {
- "sonraki": 5,
+ "sonraki": 8,
  "bolumler": [
   {
    "no": 1,
@@ -20,6 +20,11 @@
    "no": 4,
    "tarih": "2026-12-27",
    "dunya": "50 bin lirayla 2009'a dönüş: her şey ucuz (izleyici isteği)"
+  },
+  {
+   "no": 7,
+   "tarih": "2026-12-30",
+   "dunya": "altın hariç sarı olan her şey servet (limon, kuyumcu, sahte patates)"
   }
  ],
  "yayinlanmayan_fikirler": [
@@ -27,7 +32,6 @@
   "evlilik puanı 100 olanın sözü kesiliyor (kullanıcı beğenmedi, tekrar kullanma)"
  ],
  "siradaki_fikirler": [
-  "sıraya en son giren ilk alınıyor",
-  "altın hariç sarı olan her şey değerli ve pahalı"
+  "sıraya en son giren ilk alınıyor"
  ]
 }

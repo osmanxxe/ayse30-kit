@@ -15,7 +15,7 @@ Kullanıcı "hep aynı senaryo, hepsinde kafasının üstünde bir şey var, ço
 - Yazınca kendine sor: "Bunu duyan biri kuralı hemen anlayıp 'ben olsam ne yapardım' der mi?" Demezse yeniden yaz.
 
 ## Günlük üretim standardı (kullanıcı, 29 Aralık 2026: kalıcı, aşağıdakilerle çelişirse BU geçerli)
-- Önce birbirinden farklı 3 senaryo fikri yaz; kalite, özgünlük, Türk izleyicisine uygunluk ve paylaşılma potansiyeline göre puanla; yalnız en güçlüsünü üret.
+- Önce birbirinden farklı 4-5 senaryo fikri yaz; TikTok'ta viral olabilirliğe ve Türk izleyicisinin sevdiği entrika, heyecan, gerilime göre ele; kalite, özgünlük, Türk izleyicisine uygunluk ve paylaşılma potansiyeline göre puanla; yalnız en güçlüsünü üret.
 - Her gün konu, olay örgüsü, mekân, mizah biçimi, problem, diyalog akışı, ters köşe ve final değişsin.
 - ASLA VE ASLA yalnız 2 kişi arasında geçen video yapma (kullanıcı, 29 Aralık: çok sıkıcı, izlenmez). Ayşe merkezde; her videoda birden fazla yan karakter (en az 3-4) ve kalabalık sahneler.
 - Her videoda ENTRİKA: Ayşe dışarı çıkıp kuralı dener (ör. kuyumcuda altının para etmediğini görür, limonu satmaya kalkar), açık artırma/kapışma, kaybolan eşya/hırsız/suçlama, sonunda kimin oyunu olduğu ortaya çıkar. Örnek kod: bolum/gun07.py.

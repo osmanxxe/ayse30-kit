@@ -6,3 +6,4 @@ tarih | hisse | izlenme | ort. izlenme süresi | yapılan değişiklik
 2026-12-26 | XIFR (Gün 6) | veri henüz yok (Buffer ölçümü paylaşımdan önce; video linki yok, bulut tarayıcı yok, TikTok sayfası okunamadı) | veri henüz yok | değişiklik yok
 2026-12-27 | CLRB (Gün 7) | güncel veri henüz yok; son ölçüm 1525 (Buffer, paylaşımdan ~6 saat sonra; video linki yok, TikTok sayfası okunamadı) | 6,38 sn / 23,7 sn (XIFR, aynı şablon: 1596 izlenme, 2,81 sn) | değişiklik yok
 2026-12-28 | SGLY (Gün 8) | veri henüz yok (Buffer ölçümü paylaşımdan önce; bulut tarayıcı yok, TikTok sayfası okunamadı). Güncellenen: CLRB 2171 izlenme / 7,22 sn (27 Aralık ölçümü) | veri henüz yok | değişiklik yok
+2026-12-29 | WNW (Gün 9) | veri henüz yok (Buffer ölçümü paylaşımdan önce; video linki yok, bulut tarayıcı yok, TikTok sayfası okunamadı). Güncellenen: SGLY 298 izlenme / 4,94 sn, 6 beğeni, 2 yorum (28 Aralık 09:16 UTC ölçümü, tutmadı) | veri henüz yok | değişiklik yok

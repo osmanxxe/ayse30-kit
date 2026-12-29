@@ -185,6 +185,9 @@ def person(c,P,x,y,s,mood='idle',talk=0,look=0,blink=False,hands=None,seat=False
         hand(c,hd[0],hd[1],el[0],el[1],d,sk);c.restore()
     hx,hy=hs[1]
     if prop=='phone': c.save();c.translate(hx-6,hy-16);c.rotate(-.2);box(c,-22,-52,44,92,'2e2a37',11,4);ell(c,-4,-36,7,7,'8d8f99',0);c.restore()
+    if prop=='ekmek':
+        ell(c,hx,hy-12,62,30,'d99a44',6)
+        for d in(-28,0,28): line(c,[(hx+d-8,hy-26),(hx+d+8,hy-6)],6,rgb('a86a28'))
     if prop=='money':
         c.save();c.translate(hx+26,hy-6);c.rotate(-.15);box(c,-40,-24,84,46,'9fc79a',6,4);ell(c,2,-1,13,13,'cfe6c6',3);c.restore();ell(c,hx,hy,13,12,sk,4)
     c.restore()

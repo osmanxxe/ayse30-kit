@@ -44,7 +44,7 @@ Kullanıcı "hep aynı senaryo, hepsinde kafasının üstünde bir şey var, ço
 2. Anlatıcı: "Bu dünyada [kural]." + "Ve bugün Ayşe bu dünyada."
 3. Evde/ilk fark ediş (aile ile komik diyalog) → dışarıda günlük mekânda tırmanış (kalabalık, herkes kurala göre davranır).
 4. "Dur bir dakika ya..." → kuralı kullanır → önce harika, sonra ters teper → her şey geri döner → son darbe.
-5. "Yarın Ayşe hangi dünyaya gitsin? Yorumlara yaz."
+5. KAPANIŞ CÜMLESİ YOK (kullanıcı, 29 Aralık 2026): "Yarın Ayşe hangi dünyaya gitsin? Yorumlara yaz" seslendirmede ve ekranda olmaz. Video son espriyle ve kısa bir tepkiyle biter. (TikTok açıklaması aynı kalır.)
 Her gün yeni dünya (durum.json'daki kullanılanlara bak).
 
 ## Üretim (Claude kotasını az harca: motoru/çizimi yeniden yazma)

@@ -1,5 +1,5 @@
 {
- "alindi_utc": "2026-12-28T19:57:55+00:00",
+ "alindi_utc": "2026-12-29T02:54:50+00:00",
  "listeler": {
   "piyasa_oncesi": {
    "sayfa_tarihi": "Dec 28, 2026 - Premarket SPY S&P500  -0.48",
@@ -11,12 +11,12 @@
      "% Change": "50.00%",
      "Premkt. Price": "1.56",
      "Pre. Volume": "22,490,156",
-     "Market Cap": "1.36M",
+     "Market Cap": "1.39M",
      "yahoo": {
       "onceki_kapanis": 1.04,
-      "seans_fiyati": 1.626,
-      "son_fiyat": 1.6263999938964844,
-      "seans_zamani_utc": "2026-12-28T19:57:14+00:00"
+      "seans_fiyati": 1.66,
+      "son_fiyat": 1.71,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
@@ -26,12 +26,12 @@
      "% Change": "47.30%",
      "Premkt. Price": "0.51",
      "Pre. Volume": "98,835,169",
-     "Market Cap": "7.97M",
+     "Market Cap": "7.74M",
      "yahoo": {
       "onceki_kapanis": 0.3442,
-      "seans_fiyati": 0.3372,
-      "son_fiyat": 0.33719998598098755,
-      "seans_zamani_utc": "2026-12-28T19:57:41+00:00"
+      "seans_fiyati": 0.3269,
+      "son_fiyat": 0.3202,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
@@ -41,12 +41,12 @@
      "% Change": "42.25%",
      "Premkt. Price": "3.03",
      "Pre. Volume": "21,908,027",
-     "Market Cap": "28.77M",
+     "Market Cap": "27.99M",
      "yahoo": {
       "onceki_kapanis": 2.13,
-      "seans_fiyati": 2.93,
-      "son_fiyat": 2.930000066757202,
-      "seans_zamani_utc": "2026-12-28T19:57:30+00:00"
+      "seans_fiyati": 2.86,
+      "son_fiyat": 2.81,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
@@ -56,12 +56,12 @@
      "% Change": "30.83%",
      "Premkt. Price": "0.55",
      "Pre. Volume": "36,920,022",
-     "Market Cap": "35.78M",
+     "Market Cap": "31.95M",
      "yahoo": {
       "onceki_kapanis": 0.42,
-      "seans_fiyati": 0.559,
-      "son_fiyat": 0.5590999722480774,
-      "seans_zamani_utc": "2026-12-28T19:57:36+00:00"
+      "seans_fiyati": 0.509,
+      "son_fiyat": 0.5,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
@@ -71,12 +71,12 @@
      "% Change": "25.58%",
      "Premkt. Price": "4.32",
      "Pre. Volume": "4,148,068",
-     "Market Cap": "3.89M",
+     "Market Cap": "4.00M",
      "yahoo": {
       "onceki_kapanis": 3.44,
-      "seans_fiyati": 4.13,
-      "son_fiyat": 4.130199909210205,
-      "seans_zamani_utc": "2026-12-28T19:56:48+00:00"
+      "seans_fiyati": 4.23,
+      "son_fiyat": 4.1,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
@@ -86,12 +86,12 @@
      "% Change": "22.20%",
      "Premkt. Price": "0.18",
      "Pre. Volume": "41,262,738",
-     "Market Cap": "17.70M",
+     "Market Cap": "16.66M",
      "yahoo": {
       "onceki_kapanis": 0.15,
-      "seans_fiyati": 0.216,
-      "son_fiyat": 0.21570000052452087,
-      "seans_zamani_utc": "2026-12-28T19:57:47+00:00"
+      "seans_fiyati": 0.203,
+      "son_fiyat": 0.1861,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
@@ -101,12 +101,12 @@
      "% Change": "22.11%",
      "Premkt. Price": "0.13",
      "Pre. Volume": "121,958,850",
-     "Market Cap": "915.40K",
+     "Market Cap": "794.97K",
      "yahoo": {
       "onceki_kapanis": 0.1099,
-      "seans_fiyati": 0.1155,
-      "son_fiyat": 0.11550000309944153,
-      "seans_zamani_utc": "2026-12-28T19:57:46+00:00"
+      "seans_fiyati": 0.101,
+      "son_fiyat": 0.112748,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
@@ -116,12 +116,12 @@
      "% Change": "20.40%",
      "Premkt. Price": "10.15",
      "Pre. Volume": "1,750",
-     "Market Cap": "18.05M",
+     "Market Cap": "19.45M",
      "yahoo": {
       "onceki_kapanis": 8.43,
-      "seans_fiyati": 8.09,
-      "son_fiyat": 8.09000015258789,
-      "seans_zamani_utc": "2026-12-28T18:31:54+00:00"
+      "seans_fiyati": 8.601,
+      "son_fiyat": 8.60099983215332,
+      "seans_zamani_utc": "2026-12-28T20:52:04+00:00"
      }
     },
     {
@@ -131,12 +131,12 @@
      "% Change": "14.46%",
      "Premkt. Price": "0.55",
      "Pre. Volume": "15,665,440",
-     "Market Cap": "15.60M",
+     "Market Cap": "15.32M",
      "yahoo": {
       "onceki_kapanis": 0.4801,
-      "seans_fiyati": 0.6619,
-      "son_fiyat": 0.661899983882904,
-      "seans_zamani_utc": "2026-12-28T19:57:18+00:00"
+      "seans_fiyati": 0.65,
+      "son_fiyat": 0.6303,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
@@ -146,352 +146,352 @@
      "% Change": "14.07%",
      "Premkt. Price": "3.08",
      "Pre. Volume": "976",
-     "Market Cap": "3.22M",
+     "Market Cap": "3.28M",
      "yahoo": {
       "onceki_kapanis": 2.7,
-      "seans_fiyati": 2.69,
-      "son_fiyat": 2.690000057220459,
-      "seans_zamani_utc": "2026-12-28T19:52:33+00:00"
+      "seans_fiyati": 2.73,
+      "son_fiyat": 2.73,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     }
    ]
   },
   "seans": {
-   "sayfa_tarihi": "Dec 28, 2026 SPY S&P500  -0.25%  QQQ Nasda",
+   "sayfa_tarihi": "Dec 28, 2026 SPY S&P500  -0.22%  QQQ Nasda",
    "hisseler": [
     {
      "No.": "1",
-     "Symbol": "SXTC",
-     "Company Name": "China SXT Pharmaceuticals, Inc.",
-     "% Change": "97.54%",
-     "Stock Price": "0.812",
-     "Volume": "102,352,536",
-     "Market Cap": "33.61K",
+     "Symbol": "FFAI",
+     "Company Name": "Faraday Future Intelligent Electric Inc.",
+     "% Change": "6,940.00%",
+     "Stock Price": "3.872",
+     "Volume": "49,062,820",
+     "Market Cap": "49.45M",
      "yahoo": {
-      "onceki_kapanis": 0.411,
-      "seans_fiyati": 0.804,
-      "son_fiyat": 0.803691029548645,
-      "seans_zamani_utc": "2026-12-28T19:57:55+00:00"
+      "onceki_kapanis": 0.055,
+      "seans_fiyati": 0.048,
+      "son_fiyat": 0.0514,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "2",
-     "Symbol": "BDAI",
-     "Company Name": "Biddance AI Systems, Inc.",
-     "% Change": "94.70%",
-     "Stock Price": "2.570",
-     "Volume": "42,824,210",
-     "Market Cap": "23.11M",
+     "Symbol": "MIRA",
+     "Company Name": "MIRA Pharmaceuticals, Inc.",
+     "% Change": "5,617.65%",
+     "Stock Price": "2.916",
+     "Volume": "6,606,487",
+     "Market Cap": "122.54M",
      "yahoo": {
-      "onceki_kapanis": 1.32,
-      "seans_fiyati": 2.58,
-      "son_fiyat": 2.5799999237060547,
-      "seans_zamani_utc": "2026-12-28T19:57:50+00:00"
+      "onceki_kapanis": 0.051,
+      "seans_fiyati": 0.049,
+      "son_fiyat": 0.0491,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "3",
-     "Symbol": "UCAR",
-     "Company Name": "U Power Limited",
-     "% Change": "72.35%",
-     "Stock Price": "6.98",
-     "Volume": "1,834,996",
-     "Market Cap": "12.39M",
+     "Symbol": "AIDX",
+     "Company Name": "20/20 Biolabs, Inc.",
+     "% Change": "1,857.56%",
+     "Stock Price": "2.214",
+     "Volume": "898,465",
+     "Market Cap": "30.98M",
      "yahoo": {
-      "onceki_kapanis": 4.05,
-      "seans_fiyati": 7.025,
-      "son_fiyat": 7.025000095367432,
-      "seans_zamani_utc": "2026-12-28T19:57:52+00:00"
+      "onceki_kapanis": 0.1131,
+      "seans_fiyati": 0.1107,
+      "son_fiyat": 0.114,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "4",
-     "Symbol": "CTW",
-     "Company Name": "CTW",
-     "% Change": "61.76%",
-     "Stock Price": "1.650",
-     "Volume": "8,951,941",
-     "Market Cap": "103.17M",
+     "Symbol": "SES",
+     "Company Name": "SES AI Corporation",
+     "% Change": "1,824.84%",
+     "Stock Price": "7.12",
+     "Volume": "10,836,742",
+     "Market Cap": "2.54B",
      "yahoo": {
-      "onceki_kapanis": 1.02,
-      "seans_fiyati": 1.65,
-      "son_fiyat": 1.649899959564209,
-      "seans_zamani_utc": "2026-12-28T19:57:53+00:00"
+      "onceki_kapanis": 0.3699,
+      "seans_fiyati": 0.356,
+      "son_fiyat": 0.3565,
+      "seans_zamani_utc": "2026-12-28T21:00:02+00:00"
      }
     },
     {
      "No.": "5",
-     "Symbol": "COOT",
-     "Company Name": "Australian Oilseeds Holdings Limited",
-     "% Change": "55.77%",
-     "Stock Price": "1.620",
-     "Volume": "62,106,346",
-     "Market Cap": "1.36M",
+     "Symbol": "KTTA",
+     "Company Name": "Pasithea Therapeutics Corp.",
+     "% Change": "1,775.14%",
+     "Stock Price": "6.82",
+     "Volume": "316,293",
+     "Market Cap": "250.58M",
      "yahoo": {
-      "onceki_kapanis": 1.04,
-      "seans_fiyati": 1.626,
-      "son_fiyat": 1.6263999938964844,
-      "seans_zamani_utc": "2026-12-28T19:57:14+00:00"
+      "onceki_kapanis": 0.3636,
+      "seans_fiyati": 0.3409,
+      "son_fiyat": 0.3507,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "6",
-     "Symbol": "BODI",
-     "Company Name": "The Beachbody Company, Inc.",
-     "% Change": "47.07%",
-     "Stock Price": "2.890",
-     "Volume": "2,197,509",
-     "Market Cap": "21.11M",
+     "Symbol": "HOWL",
+     "Company Name": "Werewolf Therapeutics, Inc.",
+     "% Change": "1,529.72%",
+     "Stock Price": "15.79",
+     "Volume": "422,134",
+     "Market Cap": "767.40M",
      "yahoo": {
-      "onceki_kapanis": 1.965,
-      "seans_fiyati": 2.865,
-      "son_fiyat": 2.865000009536743,
-      "seans_zamani_utc": "2026-12-28T19:57:55+00:00"
+      "onceki_kapanis": 0.9689,
+      "seans_fiyati": 0.9869,
+      "son_fiyat": 1.0383,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "7",
-     "Symbol": "MRNO",
-     "Company Name": "Murano Global Investments Plc",
-     "% Change": "43.73%",
-     "Stock Price": "0.216",
-     "Volume": "135,076,807",
-     "Market Cap": "17.70M",
+     "Symbol": "BOXL",
+     "Company Name": "Boxlight Corporation",
+     "% Change": "1,283.66%",
+     "Stock Price": "1.862",
+     "Volume": "6,906,011",
+     "Market Cap": "1.57M",
      "yahoo": {
-      "onceki_kapanis": 0.15,
-      "seans_fiyati": 0.216,
-      "son_fiyat": 0.21570000052452087,
-      "seans_zamani_utc": "2026-12-28T19:57:47+00:00"
+      "onceki_kapanis": 0.1346,
+      "seans_fiyati": 0.1552,
+      "son_fiyat": 0.1552,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "8",
-     "Symbol": "XRX",
-     "Company Name": "Xerox Holdings Corporation",
-     "% Change": "40.08%",
-     "Stock Price": "1.835",
-     "Volume": "64,639,214",
-     "Market Cap": "244.44M",
+     "Symbol": "JEM",
+     "Company Name": "707 Cayman Holdings Limited",
+     "% Change": "1,108.39%",
+     "Stock Price": "4.952",
+     "Volume": "10,800,273",
+     "Market Cap": "3.44M",
      "yahoo": {
-      "onceki_kapanis": 1.31,
-      "seans_fiyati": 1.845,
-      "son_fiyat": 1.8450000286102295,
-      "seans_zamani_utc": "2026-12-28T19:57:55+00:00"
+      "onceki_kapanis": 0.4098,
+      "seans_fiyati": 0.2476,
+      "son_fiyat": 0.28,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "9",
-     "Symbol": "FFR",
-     "Company Name": "FF EAI Robotics Ecosystem Inc.",
-     "% Change": "39.80%",
-     "Stock Price": "1.000",
-     "Volume": "2,158,860",
-     "Market Cap": "23.96M",
+     "Symbol": "DUO",
+     "Company Name": "Fangdd Network Group Ltd.",
+     "% Change": "1,002.39%",
+     "Stock Price": "4.382",
+     "Volume": "17,546,538",
+     "Market Cap": "168.92M",
      "yahoo": {
-      "onceki_kapanis": 0.7153,
-      "seans_fiyati": 0.987,
-      "son_fiyat": 0.9869999885559082,
-      "seans_zamani_utc": "2026-12-28T19:57:35+00:00"
+      "onceki_kapanis": 0.3975,
+      "seans_fiyati": 0.4382,
+      "son_fiyat": 0.354,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "10",
-     "Symbol": "GPRO",
-     "Company Name": "GoPro, Inc.",
-     "% Change": "37.88%",
-     "Stock Price": "0.982",
-     "Volume": "238,688,908",
-     "Market Cap": "212.45M",
+     "Symbol": "SEGG",
+     "Company Name": "Sports Entertainment Gaming Global Corporation",
+     "% Change": "540.70%",
+     "Stock Price": "2.210",
+     "Volume": "142,950",
+     "Market Cap": "10.79M",
      "yahoo": {
-      "onceki_kapanis": 0.7122,
-      "seans_fiyati": 0.9859,
-      "son_fiyat": 0.9858999848365784,
-      "seans_zamani_utc": "2026-12-28T19:57:55+00:00"
+      "onceki_kapanis": 0.345,
+      "seans_fiyati": 0.368,
+      "son_fiyat": 0.3502,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "11",
-     "Symbol": "TMDE",
-     "Company Name": "TMD Energy Limited",
-     "% Change": "37.87%",
-     "Stock Price": "0.662",
-     "Volume": "34,264,926",
-     "Market Cap": "15.60M",
+     "Symbol": "SXTC",
+     "Company Name": "China SXT Pharmaceuticals, Inc.",
+     "% Change": "91.73%",
+     "Stock Price": "0.788",
+     "Volume": "125,126,509",
+     "Market Cap": "32.62K",
      "yahoo": {
-      "onceki_kapanis": 0.4801,
-      "seans_fiyati": 0.6619,
-      "son_fiyat": 0.661899983882904,
-      "seans_zamani_utc": "2026-12-28T19:57:18+00:00"
+      "onceki_kapanis": 0.411,
+      "seans_fiyati": 0.788,
+      "son_fiyat": 0.83,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "12",
-     "Symbol": "SPPL",
-     "Company Name": "Simpple Ltd.",
-     "% Change": "37.56%",
-     "Stock Price": "2.930",
-     "Volume": "34,358,265",
-     "Market Cap": "28.67M",
+     "Symbol": "BDAI",
+     "Company Name": "Biddance AI Systems, Inc.",
+     "% Change": "82.58%",
+     "Stock Price": "2.410",
+     "Volume": "44,723,989",
+     "Market Cap": "21.67M",
      "yahoo": {
-      "onceki_kapanis": 2.13,
-      "seans_fiyati": 2.93,
-      "son_fiyat": 2.930000066757202,
-      "seans_zamani_utc": "2026-12-28T19:57:30+00:00"
+      "onceki_kapanis": 1.32,
+      "seans_fiyati": 2.41,
+      "son_fiyat": 2.31,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     }
    ]
   },
   "piyasa_sonrasi": {
-   "sayfa_tarihi": "Dec 24, 2026 - After-hours SPY S&P500  0.0",
+   "sayfa_tarihi": "Dec 28, 2026 - After-hours SPY S&P500  -0.",
    "hisseler": [
     {
      "No.": "1",
-     "Symbol": "EHGO",
-     "Company Name": "Eshallgo International Inc.",
-     "% Change": "14.24%",
-     "Afterhr. Price": "3.93",
-     "Afterhr. Close": "3.44",
-     "Market Cap": "3.89M",
+     "Symbol": "AXG",
+     "Company Name": "Solowin Holdings",
+     "% Change": "33.74%",
+     "Afterhr. Price": "0.14",
+     "Afterhr. Close": "0.11",
+     "Market Cap": "102.15K",
      "yahoo": {
-      "onceki_kapanis": 3.44,
-      "seans_fiyati": 4.13,
-      "son_fiyat": 4.130199909210205,
-      "seans_zamani_utc": "2026-12-28T19:56:48+00:00"
+      "onceki_kapanis": 0.1425,
+      "seans_fiyati": 0.1058,
+      "son_fiyat": 0.1415,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "2",
-     "Symbol": "NUWE",
-     "Company Name": "Nuwellis, Inc.",
-     "% Change": "13.91%",
-     "Afterhr. Price": "5.98",
-     "Afterhr. Close": "5.25",
-     "Market Cap": "2.81M",
+     "Symbol": "SNTI",
+     "Company Name": "Senti Biosciences Holdings, Inc.",
+     "% Change": "26.28%",
+     "Afterhr. Price": "1.49",
+     "Afterhr. Close": "1.18",
+     "Market Cap": "1.11M",
      "yahoo": {
-      "onceki_kapanis": 5.25,
-      "seans_fiyati": 5.2,
-      "son_fiyat": 5.199999809265137,
-      "seans_zamani_utc": "2026-12-28T19:45:20+00:00"
+      "onceki_kapanis": 1.18,
+      "seans_fiyati": 1.18,
+      "son_fiyat": 1.4901,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "3",
-     "Symbol": "REBN",
-     "Company Name": "Reborn Coffee, Inc.",
-     "% Change": "13.73%",
-     "Afterhr. Price": "1.16",
-     "Afterhr. Close": "1.02",
-     "Market Cap": "7.76M",
+     "Symbol": "SLND",
+     "Company Name": "Southland Holdings, Inc.",
+     "% Change": "25.36%",
+     "Afterhr. Price": "0.54",
+     "Afterhr. Close": "0.43",
+     "Market Cap": "23.28M",
      "yahoo": {
-      "onceki_kapanis": 1.02,
-      "seans_fiyati": 0.93,
-      "son_fiyat": 0.9298999905586243,
-      "seans_zamani_utc": "2026-12-28T19:55:39+00:00"
+      "onceki_kapanis": 0.4272,
+      "seans_fiyati": 0.427,
+      "son_fiyat": 0.533,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "4",
-     "Symbol": "SPRC",
-     "Company Name": "SciSparc Ltd.",
-     "% Change": "13.06%",
-     "Afterhr. Price": "0.30",
-     "Afterhr. Close": "0.26",
-     "Market Cap": "332.16K",
+     "Symbol": "ZOAR",
+     "Company Name": "Zoar Limited",
+     "% Change": "20.37%",
+     "Afterhr. Price": "2.60",
+     "Afterhr. Close": "2.16",
+     "Market Cap": "388.80M",
      "yahoo": {
-      "onceki_kapanis": 0.2635,
-      "seans_fiyati": 0.2711,
-      "son_fiyat": 0.2711000144481659,
-      "seans_zamani_utc": "2026-12-28T19:57:23+00:00"
+      "onceki_kapanis": 2.35,
+      "seans_fiyati": 2.16,
+      "son_fiyat": 2.6,
+      "seans_zamani_utc": "2026-12-28T19:39:37+00:00"
      }
     },
     {
      "No.": "5",
-     "Symbol": "DRK",
-     "Company Name": "DarkHorse Technologies Inc.",
-     "% Change": "12.73%",
-     "Afterhr. Price": "1.24",
-     "Afterhr. Close": "1.10",
-     "Market Cap": "11.01M",
+     "Symbol": "XCH",
+     "Company Name": "XCHG Limited",
+     "% Change": "19.95%",
+     "Afterhr. Price": "4.75",
+     "Afterhr. Close": "3.96",
+     "Market Cap": "17.53M",
      "yahoo": {
-      "onceki_kapanis": 1.1,
-      "seans_fiyati": 1.035,
-      "son_fiyat": 1.034999966621399,
-      "seans_zamani_utc": "2026-12-28T19:55:58+00:00"
+      "onceki_kapanis": 4.6,
+      "seans_fiyati": 3.96,
+      "son_fiyat": 4.62,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "6",
-     "Symbol": "INEO",
-     "Company Name": "INNEOVA Holdings Limited",
-     "% Change": "10.49%",
-     "Afterhr. Price": "2.95",
-     "Afterhr. Close": "2.67",
-     "Market Cap": "8.70M",
+     "Symbol": "XRX",
+     "Company Name": "Xerox Holdings Corporation",
+     "% Change": "17.51%",
+     "Afterhr. Price": "2.08",
+     "Afterhr. Close": "1.77",
+     "Market Cap": "235.78M",
      "yahoo": {
-      "onceki_kapanis": 2.67,
-      "seans_fiyati": 2.76,
-      "son_fiyat": 2.759999990463257,
-      "seans_zamani_utc": "2026-12-28T17:40:27+00:00"
+      "onceki_kapanis": 1.31,
+      "seans_fiyati": 1.77,
+      "son_fiyat": 2.0799,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "7",
-     "Symbol": "IPX",
-     "Company Name": "IperionX Limited",
-     "% Change": "9.50%",
-     "Afterhr. Price": "13.50",
-     "Afterhr. Close": "12.33",
-     "Market Cap": "445.47M",
+     "Symbol": "GEMI",
+     "Company Name": "Gemini Space Station, Inc.",
+     "% Change": "16.10%",
+     "Afterhr. Price": "1.55",
+     "Afterhr. Close": "1.34",
+     "Market Cap": "174.92M",
      "yahoo": {
-      "onceki_kapanis": 12.33,
-      "seans_fiyati": 12.26,
-      "son_fiyat": 12.260000228881836,
-      "seans_zamani_utc": "2026-12-28T19:57:41+00:00"
+      "onceki_kapanis": 1.34,
+      "seans_fiyati": 1.335,
+      "son_fiyat": 1.5499,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "8",
-     "Symbol": "ACTU",
-     "Company Name": "Actuate Therapeutics, Inc.",
-     "% Change": "9.10%",
-     "Afterhr. Price": "0.21",
-     "Afterhr. Close": "0.19",
-     "Market Cap": "11.11M",
+     "Symbol": "DXST",
+     "Company Name": "Decent Holding Inc.",
+     "% Change": "15.71%",
+     "Afterhr. Price": "0.48",
+     "Afterhr. Close": "0.41",
+     "Market Cap": "1.29M",
      "yahoo": {
-      "onceki_kapanis": 0.1891,
-      "seans_fiyati": 0.1841,
-      "son_fiyat": 0.18410000205039978,
-      "seans_zamani_utc": "2026-12-28T19:55:18+00:00"
+      "onceki_kapanis": 0.4754,
+      "seans_fiyati": 0.413,
+      "son_fiyat": 0.4779,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "9",
-     "Symbol": "GIBO",
-     "Company Name": "GIBO Holdings Limited",
-     "% Change": "8.81%",
-     "Afterhr. Price": "67.46",
-     "Afterhr. Close": "62.00",
-     "Market Cap": "8.42M",
+     "Symbol": "TEAD",
+     "Company Name": "Teads Holding Co.",
+     "% Change": "13.34%",
+     "Afterhr. Price": "0.21",
+     "Afterhr. Close": "0.18",
+     "Market Cap": "17.98M",
      "yahoo": {
-      "onceki_kapanis": 62.0,
-      "seans_fiyati": 57.3,
-      "son_fiyat": 57.29999923706055,
-      "seans_zamani_utc": "2026-12-28T18:08:07+00:00"
+      "onceki_kapanis": 0.1831,
+      "seans_fiyati": 0.1821,
+      "son_fiyat": 0.1901,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "10",
-     "Symbol": "UK",
-     "Company Name": "Ucommune International Ltd",
-     "% Change": "8.78%",
+     "Symbol": "WHLR",
+     "Company Name": "Wheeler Real Estate Investment Trust, Inc.",
+     "% Change": "12.80%",
      "Afterhr. Price": "0.25",
-     "Afterhr. Close": "0.23",
-     "Market Cap": "779.90K",
+     "Afterhr. Close": "0.22",
+     "Market Cap": "120.60K",
      "yahoo": {
-      "onceki_kapanis": 0.23,
-      "seans_fiyati": 0.175,
-      "son_fiyat": 0.17489999532699585,
-      "seans_zamani_utc": "2026-12-28T19:55:41+00:00"
+      "onceki_kapanis": 0.232,
+      "seans_fiyati": 0.217,
+      "son_fiyat": 0.245,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     }
    ]
@@ -503,180 +503,180 @@
      "No.": "1",
      "Symbol": "SGLY",
      "Company Name": "Compower Ltd.",
-     "Change 1W": "220.63%",
-     "Stock Price": "5.16",
-     "Volume": "2,017,445",
-     "Market Cap": "2.89M",
+     "Change 1W": "218.13%",
+     "Stock Price": "5.09",
+     "Volume": "2,150,116",
+     "Market Cap": "2.85M",
      "yahoo": {
       "onceki_kapanis": 4.24,
-      "seans_fiyati": 5.13,
-      "son_fiyat": 5.130000114440918,
-      "seans_zamani_utc": "2026-12-28T19:56:58+00:00"
+      "seans_fiyati": 5.09,
+      "son_fiyat": 5.2183,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "2",
      "Symbol": "EHGO",
      "Company Name": "Eshallgo International Inc.",
-     "Change 1W": "210.51%",
-     "Stock Price": "4.120",
-     "Volume": "17,825,870",
-     "Market Cap": "3.89M",
+     "Change 1W": "206.52%",
+     "Stock Price": "4.230",
+     "Volume": "18,317,646",
+     "Market Cap": "4.00M",
      "yahoo": {
       "onceki_kapanis": 3.44,
-      "seans_fiyati": 4.13,
-      "son_fiyat": 4.130199909210205,
-      "seans_zamani_utc": "2026-12-28T19:56:48+00:00"
+      "seans_fiyati": 4.23,
+      "son_fiyat": 4.1,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "3",
      "Symbol": "FLD",
      "Company Name": "Fold Holdings, Inc.",
-     "Change 1W": "183.64%",
-     "Stock Price": "12.27",
-     "Volume": "111,394",
-     "Market Cap": "27.02M",
+     "Change 1W": "158.94%",
+     "Stock Price": "11.22",
+     "Volume": "123,259",
+     "Market Cap": "24.71M",
      "yahoo": {
       "onceki_kapanis": 9.8,
-      "seans_fiyati": 11.875,
-      "son_fiyat": 11.875,
-      "seans_zamani_utc": "2026-12-28T19:54:51+00:00"
+      "seans_fiyati": 11.22,
+      "son_fiyat": 11.22,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "4",
      "Symbol": "CLRB",
      "Company Name": "Cellectar Biosciences, Inc.",
-     "Change 1W": "127.75%",
-     "Stock Price": "1.010",
-     "Volume": "6,817,218",
-     "Market Cap": "10.14M",
+     "Change 1W": "119.32%",
+     "Stock Price": "1.040",
+     "Volume": "7,401,036",
+     "Market Cap": "10.44M",
      "yahoo": {
       "onceki_kapanis": 1.2,
-      "seans_fiyati": 1.02,
-      "son_fiyat": 1.0199999809265137,
-      "seans_zamani_utc": "2026-12-28T19:57:53+00:00"
+      "seans_fiyati": 1.04,
+      "son_fiyat": 1.04,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "5",
      "Symbol": "UCAR",
      "Company Name": "U Power Limited",
-     "Change 1W": "110.45%",
-     "Stock Price": "6.98",
-     "Volume": "1,846,234",
-     "Market Cap": "12.39M",
+     "Change 1W": "106.57%",
+     "Stock Price": "6.92",
+     "Volume": "2,042,973",
+     "Market Cap": "12.28M",
      "yahoo": {
       "onceki_kapanis": 4.05,
-      "seans_fiyati": 6.87,
-      "son_fiyat": 6.869999885559082,
-      "seans_zamani_utc": "2026-12-28T19:57:58+00:00"
+      "seans_fiyati": 6.92,
+      "son_fiyat": 6.9315,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "6",
-     "Symbol": "GPRO",
-     "Company Name": "GoPro, Inc.",
-     "Change 1W": "99.73%",
-     "Stock Price": "0.982",
-     "Volume": "240,030,692",
-     "Market Cap": "212.45M",
+     "Symbol": "LBGJ",
+     "Company Name": "Li Bang International Corporation Inc.",
+     "Change 1W": "105.39%",
+     "Stock Price": "6.10",
+     "Volume": "197,018",
+     "Market Cap": "4.33M",
      "yahoo": {
-      "onceki_kapanis": 0.7122,
-      "seans_fiyati": 0.9838,
-      "son_fiyat": 0.9837999939918518,
-      "seans_zamani_utc": "2026-12-28T19:57:58+00:00"
+      "onceki_kapanis": 5.27,
+      "seans_fiyati": 6.1,
+      "son_fiyat": 6.1,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "7",
      "Symbol": "RFL",
      "Company Name": "Rafael Holdings, Inc.",
-     "Change 1W": "99.14%",
-     "Stock Price": "1.140",
-     "Volume": "21,862,382",
-     "Market Cap": "59.48M",
+     "Change 1W": "100.86%",
+     "Stock Price": "1.170",
+     "Volume": "23,095,091",
+     "Market Cap": "61.05M",
      "yahoo": {
       "onceki_kapanis": 0.8832,
-      "seans_fiyati": 1.15,
-      "son_fiyat": 1.149999976158142,
-      "seans_zamani_utc": "2026-12-28T19:57:40+00:00"
+      "seans_fiyati": 1.17,
+      "son_fiyat": 1.1299,
+      "seans_zamani_utc": "2026-12-28T21:00:02+00:00"
      }
     },
     {
      "No.": "8",
-     "Symbol": "BDAI",
-     "Company Name": "Biddance AI Systems, Inc.",
-     "Change 1W": "98.44%",
-     "Stock Price": "2.570",
-     "Volume": "42,852,312",
-     "Market Cap": "23.11M",
+     "Symbol": "AOMC",
+     "Company Name": "American Ocean Minerals Corporation",
+     "Change 1W": "98.38%",
+     "Stock Price": "13.47",
+     "Volume": "204,174",
+     "Market Cap": "433.23M",
      "yahoo": {
-      "onceki_kapanis": 1.32,
-      "seans_fiyati": 2.58,
-      "son_fiyat": 2.5801000595092773,
-      "seans_zamani_utc": "2026-12-28T19:57:59+00:00"
+      "onceki_kapanis": 10.85,
+      "seans_fiyati": 13.47,
+      "son_fiyat": 12.69,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "9",
-     "Symbol": "AOMC",
-     "Company Name": "American Ocean Minerals Corporation",
-     "Change 1W": "98.09%",
-     "Stock Price": "13.15",
-     "Volume": "127,206",
-     "Market Cap": "422.93M",
+     "Symbol": "XIFR",
+     "Company Name": "XPLR Infrastructure, LP",
+     "Change 1W": "95.27%",
+     "Stock Price": "10.74",
+     "Volume": "8,853,160",
+     "Market Cap": "1.01B",
      "yahoo": {
-      "onceki_kapanis": 10.85,
-      "seans_fiyati": 13.155,
-      "son_fiyat": 13.154999732971191,
-      "seans_zamani_utc": "2026-12-28T19:51:58+00:00"
+      "onceki_kapanis": 10.78,
+      "seans_fiyati": 10.74,
+      "son_fiyat": 10.7416,
+      "seans_zamani_utc": "2026-12-28T21:00:03+00:00"
      }
     },
     {
      "No.": "10",
-     "Symbol": "LBGJ",
-     "Company Name": "Li Bang International Corporation Inc.",
-     "Change 1W": "96.96%",
-     "Stock Price": "5.81",
-     "Volume": "191,204",
-     "Market Cap": "4.13M",
+     "Symbol": "BDAI",
+     "Company Name": "Biddance AI Systems, Inc.",
+     "Change 1W": "88.28%",
+     "Stock Price": "2.410",
+     "Volume": "44,723,989",
+     "Market Cap": "21.67M",
      "yahoo": {
-      "onceki_kapanis": 5.27,
-      "seans_fiyati": 5.805,
-      "son_fiyat": 5.804800033569336,
-      "seans_zamani_utc": "2026-12-28T19:44:00+00:00"
+      "onceki_kapanis": 1.32,
+      "seans_fiyati": 2.41,
+      "son_fiyat": 2.31,
+      "seans_zamani_utc": "2026-12-28T21:00:00+00:00"
      }
     },
     {
      "No.": "11",
-     "Symbol": "XIFR",
-     "Company Name": "XPLR Infrastructure, LP",
-     "Change 1W": "95.55%",
-     "Stock Price": "10.76",
-     "Volume": "6,030,994",
-     "Market Cap": "1.01B",
+     "Symbol": "HTCR",
+     "Company Name": "HeartCore Enterprises, Inc.",
+     "Change 1W": "87.18%",
+     "Stock Price": "2.190",
+     "Volume": "699,118",
+     "Market Cap": "3.40M",
      "yahoo": {
-      "onceki_kapanis": 10.78,
-      "seans_fiyati": 10.755,
-      "son_fiyat": 10.755000114440918,
-      "seans_zamani_utc": "2026-12-28T19:58:00+00:00"
+      "onceki_kapanis": 2.35,
+      "seans_fiyati": 2.19,
+      "son_fiyat": 1.98,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     },
     {
      "No.": "12",
-     "Symbol": "MWYN",
-     "Company Name": "Marwynn Holdings, Inc.",
-     "Change 1W": "87.18%",
-     "Stock Price": "1.090",
-     "Volume": "2,928,070",
-     "Market Cap": "26.37M",
+     "Symbol": "GPRO",
+     "Company Name": "GoPro, Inc.",
+     "Change 1W": "85.51%",
+     "Stock Price": "0.896",
+     "Volume": "288,368,114",
+     "Market Cap": "193.93M",
      "yahoo": {
-      "onceki_kapanis": 1.05,
-      "seans_fiyati": 1.06,
-      "son_fiyat": 1.059999942779541,
-      "seans_zamani_utc": "2026-12-28T19:58:00+00:00"
+      "onceki_kapanis": 0.7122,
+      "seans_fiyati": 0.8964,
+      "son_fiyat": 0.9286,
+      "seans_zamani_utc": "2026-12-28T21:00:01+00:00"
      }
     }
    ]

@@ -1,5 +1,5 @@
 {
-  "son_gun": 11,
+  "son_gun": 12,
   "kullanilan_tickerlar": [
     "TKLF",
     "CSBR",
@@ -9,9 +9,10 @@
     "SGLY",
     "WNW",
     "SEED",
-    "DFLI"
+    "DFLI",
+    "CPOP"
   ],
   "paylasim_saati": "22:21 Europe/Istanbul",
   "hesap": "ayse30_gun (TikTok)",
-  "not": "Gun 11 (DFLI) 30 Aralik seansi (11:56 ET verisi), 30 Aralik 22:23 shareNow. Seri Gun 12'den devam. Zeynep/Ayse (13:30) serisinden AYRI."
+  "not": "Gun 12 (CPOP) 31 Aralik seansi (12:06 ET verisi), 31 Aralik 22:23 shareNow. Seri Gun 13'ten devam. Zeynep/Ayse (13:30) serisinden AYRI."
 }

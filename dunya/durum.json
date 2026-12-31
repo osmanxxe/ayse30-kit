@@ -1,5 +1,5 @@
 {
- "sonraki": 8,
+ "sonraki": 9,
  "bolumler": [
   {
    "no": 1,
@@ -30,6 +30,11 @@
    "no": 6,
    "tarih": "2026-12-29",
    "dunya": "sıraya en son giren ilk alınıyor (fırın, kapıyı kilitleme, anne arka kapıdan girmiş)"
+  },
+  {
+   "no": 8,
+   "tarih": "2026-12-31",
+   "dunya": "yılbaşı ikramiyesi kime çıkarsa mahallenin bütün borcunu o öder (bilet kim koydu, börek yağı)"
   }
  ],
  "yayinlanmayan_fikirler": [
@@ -37,12 +42,5 @@
   "evlilik puanı 100 olanın sözü kesiliyor (kullanıcı beğenmedi, tekrar kullanma)"
  ],
  "siradaki_fikirler": [],
- "planli": [
-  {
-   "tarih": "2026-12-31",
-   "bolum": "bolum/gun08.py",
-   "dunya": "yılbaşı ikramiyesi çıkan mahallenin borcunu öder",
-   "not": "hazır, kullanıcı onayı bekliyor; bu fikri tekrar kullanma"
-  }
- ]
+ "planli": []
 }

@@ -266,12 +266,12 @@ def frame(t):
             d.text((360, 200), ENDCARD[0], font=anton(40), fill=YEL, anchor="mm")
             d.rounded_rectangle((30, 1100, 690, 1200), 16, fill=(0, 0, 0, 190))
             d.text((360, 1130), ENDCARD[1], font=anton(30), fill=WHITE, anchor="mm"); d.text((360, 1170), ENDCARD[2], font=anton(30), fill=WHITE, anchor="mm")
-    if "hook" in fx:
+    if "hook" in fx:    # kart üstte: ilk karede yüz görünsün (31 Aralık 2026)
         a = back_out((t - st + 0.25) / 0.3)
-        d = ImageDraw.Draw(img); d.rounded_rectangle((40, 170, 680, 620), 34, fill=(11, 18, 32), outline=YEL, width=8)
-        outlined(img, (360, 260), CFG.get("donem", "1 GÜNDE"), anton(84), WHITE, 7)
-        outlined(img, (360, 420), "+%" + CFG["yuzde"], anton(int(190 * max(0.6, min(1.08, a)))), (60, 230, 140), 10)
-        outlined(img, (360, 555), "BU HİSSE HANGİSİ?", anton(60), YEL, 7)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((40, 108, 680, 368), 30, fill=(11, 18, 32), outline=YEL, width=8)
+        outlined(img, (360, 146), CFG.get("donem", "1 GÜNDE"), anton(46), WHITE, 5)
+        outlined(img, (360, 240), "+%" + CFG["yuzde"], anton(int(124 * max(0.6, min(1.08, a)))), (60, 230, 140), 8)
+        outlined(img, (360, 334), "BU HİSSE HANGİSİ?", anton(44), YEL, 5)
     if "news" in fx:
         a = back_out((t - st) / 0.3)
         if a > 0.05:

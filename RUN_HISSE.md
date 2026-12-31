@@ -29,6 +29,9 @@ Neden: HTCR videosu (23,1 sn) ort. 3,6 sn izlendi, 198 izlenme; hisse adı 2. c�
 - Seslendirme mp3'ü indirildikten sonra hızlandır: ffmpeg -filter:a atempo=1.08.
 - Kazanç vaadi, "kaçırdın", "kesin", sahte giriş/kâr YOK. Rakamlar yalnızca doğrulanmış gerçek rakam.
 
+## İlk kare (31 Aralık 2026)
+- DFLI: 88 izlenme, ort. 2,1 sn. Eski ilk karede dev kart karakterin yüzünü kapatıyordu. Tek değişiklik: kanca kartı küçüldü ve üste alındı; ilk karede şaşkın yüz + yeşil grafik görünür (make_hisse.py "hook"). Kartı tekrar yüzün üstüne indirme.
+
 ## Veri kaynağı (25 Aralık 2026: tarayıcı/WebFetch olmadığı için 24 Aralık akşamı video çıkmadı)
 1. ÖNCE repodaki `veri/yukselenler.json` (klondan sonra oku). GitHub Actions hafta içi 12:00-03:00 (İstanbul) arasında yarım saatte bir günceller. Listeler: piyasa_oncesi, seans, piyasa_sonrasi, hafta. Her listede stockanalysis satırları ("sayfa_tarihi" dahil) + hissenin Yahoo rakamları ("yahoo"). Stockanalysis ile Yahoo rakamı uyuşuyorsa bu iki kaynak sayılır; uyuşmuyorsa o hisseyi geç.
 2. Üç seansın ÜÇÜNE de bak (piyasa öncesi, seans, piyasa sonrası); önce o anki seans, sonra diğerleri, sonra hafta (hafta yalnızca dönem başı fiyatı ayrıca doğrulanabiliyorsa).

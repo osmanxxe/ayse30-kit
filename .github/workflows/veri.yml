@@ -4,7 +4,7 @@ on:
     - cron: "7,37 9-23 * * 1-5"
   workflow_dispatch:
   push:
-    paths: [veri_topla.py, .github/workflows/veri.yml]
+    paths: [veri_topla.py, .github/workflows/veri.yml, veri/tetik]
 permissions:
   contents: write
 concurrency: veri

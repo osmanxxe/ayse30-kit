@@ -20,20 +20,20 @@ Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gu
 
 ## TikTok açıklaması: HER ZAMAN BOŞ (text yok, metadata.tiktok.title yok, hashtag yok). Kullanıcı notundaki caption şablonu TikTok'ta KULLANILMAZ.
 
-## Merak şablonu (25 Aralık 2026) — örnek sahne planı: bolumler/hisse_sablon.py (bolumler/hisse_gunNN.py olarak kopyala)
-Neden: HTCR videosu (23,1 sn) ort. 3,6 sn izlendi, 198 izlenme; hisse adı 2. cümlede söylendiği için merak hemen bitiyordu. Tek değişiklik: ad geç söylenir.
-- 9 cümle = 9 sahne (haber yoksa 8), yaklaşık 15-20 sn (bu şablonda aşağıdaki 25-50 sn kuralı geçmez). İlk kare dev yüzde ("hook"), sonda "KANAL LİNKİ BİYODA" bandı ("cta"). Gün cümlesi okunmaz (GÜN rozeti ekranda).
-- Metin: <Kanca = fiyat hikâyesi, iki kısa cümle: "Bu hisse <önceki> dolardı. <Gün Ay> <seansında/kapanışında> <fiyat> dolar oldu!" (haftalıkta "Bu hisse bir hafta önce <önceki> dolardı. ...")>. Haberde <kısa neden>. Peki hangi hisse? <TICKER harf harf>, yaklaşık yüzde <Z> hareket. Bu <seans/kapanış> fiyatı, satış fiyatı değil. Girdiğimiz hisseleri kaçırmamak için biyografideki bağlantıdan kanala gelin. Yarın hangi hisseyi analiz edelim? Yorumlara yaz.
-- Genel "Bir günde yüzde X!" kanca cümlesi artık YOK (1 Ocak 2027). Neden: CPOP ort. 3,47 sn / 23,7 sn, 102 izlenme; somut fiyat hikâyesi ilk saniyede başlar.
-- Adı söylenene kadarki sahnelerde ticker ne seste, ne etikette, ne grafikte görünür ("gizli" etiketi grafikte ???? yazar).
-- cfg alanları: "haber" (kısa, BÜYÜK harf; kaynakta doğrulanmadıysa haber cümlesini ve "news" sahnesini çıkar; haberde ticker/şirket adı geçmesin), "donem" (kanca üst yazısı; varsayılan "1 GÜNDE", haftalıkta "1 HAFTADA"), "seans" ("SEANS", "KAPANIŞ" vb.).
-- Seslendirme mp3'ü indirildikten sonra hızlandır: ffmpeg -filter:a atempo=1.08.
-- Kazanç vaadi, "kaçırdın", "kesin", sahte giriş/kâr YOK. Rakamlar yalnızca doğrulanmış gerçek rakam.
+## 3D Roblox tarzı + viral metin (kullanıcı, 1 Ocak 2027: ZORUNLU)
+- Görüntü YALNIZCA `make_hisse3d.py` ile (r3d/ motoru). Eski 2D `make_hisse.py` / `hisse_mix.py` kullanılmaz; bölüm dosyası yazılmaz.
+- Sahneler cümlelerden otomatik kurulur; cümle kalıbını bozma. 8-9 cümle, 15-22 sn:
+  1. Kanca: somut ve şaşırtıcı bir fiyat hikâyesi. "Bu hisse <önceki> dolardı." 2. "<Gün Ay> <seansında> <fiyat> dolar oldu!"
+  (haber varsa "Haberde <kısa neden>.") 3. "Peki hangi hisse?" 4. "<TICKER>, yaklaşık yüzde <Z> hareket." (cümle ticker ile BAŞLAMALI)
+  5. "Bu <seans> fiyatı, satış fiyatı değil." 6. "Girdiğimiz hisseleri kaçırmamak için biyografideki bağlantıdan kanala gelin."
+  7. "Yarın hangi hisseyi analiz edelim?" 8. "Yorumlara yaz."
+- Rakamlar büyük etkiliyse ilk iki cümleyi kısa ve vurucu kur; sahte giriş/kâr, "kaçırdın", "kesin" yok. Hisse adı cevaptan önce seslendirilmez.
+- İzlenme düşükse yalnız BİR şeyi değiştir (ilk cümle, kamera, müzik...); 3D tarzı değişmez.
 
-## İlk kare (31 Aralık 2026)
-- DFLI: 88 izlenme, ort. 2,1 sn. Eski ilk karede dev kart karakterin yüzünü kapatıyordu. Tek değişiklik: kanca kartı küçüldü ve üste alındı; ilk karede şaşkın yüz + yeşil grafik görünür (make_hisse.py "hook"). Kartı tekrar yüzün üstüne indirme.
+## Veri kaynağı
+0. İşe başlarken verinin tazeliğine bak: alindi_utc 1 saatten eskiyse `date -u > veri/tetik; git add veri/tetik; git commit -m "veri tetik"; git push` yap (botu hemen çalıştırır), 2-3 dakika sonra `git pull --rebase`. Gelmezse eldeki veriyle devam et.
 
-## Veri kaynağı (25 Aralık 2026: tarayıcı/WebFetch olmadığı için 24 Aralık akşamı video çıkmadı)
+### Notlar (25 Aralık 2026: tarayıcı/WebFetch olmadığı için 24 Aralık akşamı video çıkmadı)
 1. ÖNCE repodaki `veri/yukselenler.json` (klondan sonra oku). GitHub Actions hafta içi 12:00-03:00 (İstanbul) arasında yarım saatte bir günceller. Listeler: piyasa_oncesi, seans, piyasa_sonrasi, hafta. Her listede stockanalysis satırları ("sayfa_tarihi" dahil) + hissenin Yahoo rakamları ("yahoo"). Stockanalysis ile Yahoo rakamı uyuşuyorsa bu iki kaynak sayılır; uyuşmuyorsa o hisseyi geç.
 2. Üç seansın ÜÇÜNE de bak (piyasa öncesi, seans, piyasa sonrası); önce o anki seans, sonra diğerleri, sonra hafta (hafta yalnızca dönem başı fiyatı ayrıca doğrulanabiliyorsa).
 3. Güncellik: "alindi_utc" hafta içi 2 saatten eskiyse dosya bayattır. "sayfa_tarihi" son işlem günü olmalı ve videoda o tarih söylenmeli.
@@ -44,9 +44,9 @@ Neden: HTCR videosu (23,1 sn) ort. 3,6 sn izlendi, 198 izlenme; hisse adı 2. c�
 ## Adımlar
 1. osmanxxe/ayse30-kit oturumda yoksa add_repo (push) + klonla. durum_hisse.json oku; N = son_gun+1 (seri GÜN 3'ten başlar; durum_hisse.json son_gun=2). Bugün saat 12:00'den (İstanbul) sonra paylaşılmış/planlı HİSSE postu (metni boş olan) varsa hiçbir şey yapma ve dur (23:21 yedek çalışması için) (Buffer org 6b1494829a5817de0a00fe97, TikTok channel 6b257e93b77058c0401488a6; Zeynep 13:30 postu ayrı).
 2. Hisseyi seç/doğrula. hisse_cfg/gunNN.json: {"ticker","onceki","simdi","yuzde","seans"}; seans = "PİYASA ÖNCESİ" | "SEANS" | "PİYASA SONRASI" | "HAFTALIK" | "AYLIK" (kısa etiket).
-3. Metin + sahne planı: hisse_gun01 dosyalarını kopyalayıp güncelle (cümle sayısı = S sayısı). hisse_mix.py efekt indeksleri 11 sahneli şablona (oy sahneleri yok, VOTE=None) göredir (ticker=5, uyarı=6, geçiş=7, kapanış=8).
-4. Ses: ElevenLabs creative_generate_speech, eleven_multilingual_v2, voice_id KQTJakrZuLnQvH2n7LwW (Yelda), generations_count 1; creative_get_generations → preview_url, curl ile ses/hisse_gunNN.mp3. Süre 25-50 sn.
-5. `GUN=NN STILL=1,5,9,13,18,24,30 python3 make_hisse.py` → chk/kontrol_hisseNN.jpg'ye Read ile bak. `GUN=NN python3 hisse_mix.py`. Önce `rm -rf video/parcalar`, sonra render: START=0 END=12, START=12 END=40; `AUDIO=ses/hisse_gunNN_mix.mp3 OUT=video/Hisse_GunNN.mp4 EP=N python3 birlestir.py`.
+3. Metni ses/hisse_gunNN.txt dosyasına yaz (yukarıdaki kalıp).
+4. Ses: ElevenLabs creative_generate_speech, eleven_multilingual_v2, voice_id KQTJakrZuLnQvH2n7LwW (Yelda), generations_count 1; creative_get_generations → preview_url, curl ile ses/hisse_gunNN.mp3; sonra ffmpeg -filter:a atempo=1.08. Süre 15-25 sn.
+5. Gerekirse `pip install playwright numpy --break-system-packages`. `GUN=NN STILL=0,3,8,11,14,19 python3 make_hisse3d.py` → chk/kontrol_hisseNN.jpg'ye Read ile bak. Sonra `GUN=NN python3 make_hisse3d.py` → video/Hisse_GunNN.mp4 (yaklaşık 2 dk; timeout 600000).
 6. /mnt/user-data/outputs/Hisse_GunNN.mp4'e kopyala, sync, sha256sum, upload_client_file. create_post: TikTok channel, automatic, shareNow, assets video, text BOŞ.
 7. durum_hisse.json güncelle, yeni dosyaları commit+push. En fazla 4 satır rapor.
 - Ses/video kontrolü başarısızsa hiçbir şey paylaşma. API anahtarı dosyaya yazma. osmanxxe/onurbey-2 ve nasdaqmete-video'ya dokunma.

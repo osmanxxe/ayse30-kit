@@ -1,8 +1,8 @@
 {
- "alindi_utc": "2026-12-31T22:38:39+00:00",
+ "alindi_utc": "2027-01-01T03:44:59+00:00",
  "listeler": {
   "piyasa_oncesi": {
-   "sayfa_tarihi": "Dec 31, 2026 - Premarket SPY S&P500  -0.19",
+   "sayfa_tarihi": "Dec 31, 2026 - Premarket SPY S&P500  -0.22",
    "hisseler": [
     {
      "No.": "1",
@@ -15,7 +15,7 @@
      "yahoo": {
       "onceki_kapanis": 0.6081,
       "seans_fiyati": 5.25,
-      "son_fiyat": 8.9901,
+      "son_fiyat": 7.54,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -30,7 +30,7 @@
      "yahoo": {
       "onceki_kapanis": 0.559,
       "seans_fiyati": 1.03,
-      "son_fiyat": 1.06,
+      "son_fiyat": 0.973,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -45,7 +45,7 @@
      "yahoo": {
       "onceki_kapanis": 0.44895,
       "seans_fiyati": 0.7972,
-      "son_fiyat": 0.7979,
+      "son_fiyat": 0.5502,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -60,7 +60,7 @@
      "yahoo": {
       "onceki_kapanis": 3.36,
       "seans_fiyati": 5.83,
-      "son_fiyat": 5.4,
+      "son_fiyat": 5.3001,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -75,7 +75,7 @@
      "yahoo": {
       "onceki_kapanis": 1.36,
       "seans_fiyati": 1.92,
-      "son_fiyat": 1.9294,
+      "son_fiyat": 1.9177,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -90,7 +90,7 @@
      "yahoo": {
       "onceki_kapanis": 1.03,
       "seans_fiyati": 1.38,
-      "son_fiyat": 1.37,
+      "son_fiyat": 1.31,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -105,7 +105,7 @@
      "yahoo": {
       "onceki_kapanis": 4.0,
       "seans_fiyati": 5.15,
-      "son_fiyat": 4.5986,
+      "son_fiyat": 4.72,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -120,7 +120,7 @@
      "yahoo": {
       "onceki_kapanis": 2.27,
       "seans_fiyati": 2.11,
-      "son_fiyat": 2.09,
+      "son_fiyat": 1.98,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -135,7 +135,7 @@
      "yahoo": {
       "onceki_kapanis": 1.06,
       "seans_fiyati": 1.25,
-      "son_fiyat": 1.24,
+      "son_fiyat": 1.08,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -150,7 +150,7 @@
      "yahoo": {
       "onceki_kapanis": 1.556,
       "seans_fiyati": 1.87,
-      "son_fiyat": 1.87,
+      "son_fiyat": 1.84,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     }
@@ -165,12 +165,12 @@
      "Company Name": "Meiwu Technology Company Limited",
      "% Change": "763.34%",
      "Stock Price": "5.25",
-     "Volume": "81,872,741",
+     "Volume": "85,596,559",
      "Market Cap": "138.23M",
      "yahoo": {
       "onceki_kapanis": 0.6081,
       "seans_fiyati": 5.25,
-      "son_fiyat": 8.9901,
+      "son_fiyat": 7.54,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -180,12 +180,12 @@
      "Company Name": "Idaho Copper Corporation",
      "% Change": "153.27%",
      "Stock Price": "1.550",
-     "Volume": "137,196,535",
+     "Volume": "134,548,067",
      "Market Cap": "29.11M",
      "yahoo": {
       "onceki_kapanis": 0.612,
       "seans_fiyati": 1.55,
-      "son_fiyat": 1.5209,
+      "son_fiyat": 1.45,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -195,12 +195,12 @@
      "Company Name": "Pop Culture Group Co., Ltd",
      "% Change": "90.12%",
      "Stock Price": "3.270",
-     "Volume": "24,234,814",
+     "Volume": "23,325,514",
      "Market Cap": "3.30M",
      "yahoo": {
       "onceki_kapanis": 1.7201,
       "seans_fiyati": 3.27,
-      "son_fiyat": 3.6999,
+      "son_fiyat": 3.2001,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -210,12 +210,12 @@
      "Company Name": "Vivakor, Inc.",
      "% Change": "84.26%",
      "Stock Price": "1.030",
-     "Volume": "127,715,885",
+     "Volume": "128,378,047",
      "Market Cap": "688.74K",
      "yahoo": {
       "onceki_kapanis": 0.559,
       "seans_fiyati": 1.03,
-      "son_fiyat": 1.06,
+      "son_fiyat": 0.973,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -225,12 +225,12 @@
      "Company Name": "Aptevo Therapeutics Inc.",
      "% Change": "81.36%",
      "Stock Price": "2.530",
-     "Volume": "37,129,898",
+     "Volume": "37,410,358",
      "Market Cap": "974.03K",
      "yahoo": {
       "onceki_kapanis": 1.395,
       "seans_fiyati": 2.53,
-      "son_fiyat": 2.66,
+      "son_fiyat": 2.7266,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -240,12 +240,12 @@
      "Company Name": "707 Cayman Holdings Limited",
      "% Change": "73.51%",
      "Stock Price": "5.83",
-     "Volume": "18,483,178",
+     "Volume": "18,597,460",
      "Market Cap": "202.69K",
      "yahoo": {
       "onceki_kapanis": 3.36,
       "seans_fiyati": 5.83,
-      "son_fiyat": 5.4,
+      "son_fiyat": 5.3001,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -255,12 +255,12 @@
      "Company Name": "Jinxin Technology Holding Company",
      "% Change": "71.92%",
      "Stock Price": "0.797",
-     "Volume": "81,111,471",
+     "Volume": "80,426,361",
      "Market Cap": "2.52M",
      "yahoo": {
       "onceki_kapanis": 0.44895,
       "seans_fiyati": 0.7972,
-      "son_fiyat": 0.7962,
+      "son_fiyat": 0.5502,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -275,7 +275,7 @@
      "yahoo": {
       "onceki_kapanis": 0.6567,
       "seans_fiyati": 0.93,
-      "son_fiyat": 0.9219,
+      "son_fiyat": 0.7826,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -285,12 +285,12 @@
      "Company Name": "TON Strategy Company",
      "% Change": "41.18%",
      "Stock Price": "1.920",
-     "Volume": "16,439,460",
+     "Volume": "16,544,627",
      "Market Cap": "106.74M",
      "yahoo": {
       "onceki_kapanis": 1.36,
       "seans_fiyati": 1.92,
-      "son_fiyat": 1.9294,
+      "son_fiyat": 1.9177,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -300,12 +300,12 @@
      "Company Name": "Waton Financial Limited",
      "% Change": "40.27%",
      "Stock Price": "3.100",
-     "Volume": "5,922,358",
+     "Volume": "5,467,113",
      "Market Cap": "149.54M",
      "yahoo": {
       "onceki_kapanis": 2.21,
       "seans_fiyati": 3.1,
-      "son_fiyat": 3.63,
+      "son_fiyat": 3.3501,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -315,12 +315,12 @@
      "Company Name": "Yimutian Inc.",
      "% Change": "39.73%",
      "Stock Price": "1.020",
-     "Volume": "24,264,908",
+     "Volume": "24,455,529",
      "Market Cap": "30.19M",
      "yahoo": {
       "onceki_kapanis": 0.73,
       "seans_fiyati": 1.02,
-      "son_fiyat": 0.9899,
+      "son_fiyat": 0.8595,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -330,12 +330,12 @@
      "Company Name": "Haoxi Health Technology Limited",
      "% Change": "39.17%",
      "Stock Price": "1.670",
-     "Volume": "151,673",
+     "Volume": "168,903",
      "Market Cap": "1.06M",
      "yahoo": {
       "onceki_kapanis": 1.2,
       "seans_fiyati": 1.67,
-      "son_fiyat": 1.4532,
+      "son_fiyat": 1.537,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     }
@@ -348,14 +348,14 @@
      "No.": "1",
      "Symbol": "WNW",
      "Company Name": "Meiwu Technology Company Limited",
-     "% Change": "72.95%",
-     "Afterhr. Price": "9.08",
+     "% Change": "43.24%",
+     "Afterhr. Price": "7.52",
      "Afterhr. Close": "5.25",
      "Market Cap": "138.23M",
      "yahoo": {
       "onceki_kapanis": 0.6081,
       "seans_fiyati": 5.25,
-      "son_fiyat": 8.9703,
+      "son_fiyat": 7.54,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -363,23 +363,38 @@
      "No.": "2",
      "Symbol": "WXM",
      "Company Name": "WF International Limited",
-     "% Change": "68.22%",
-     "Afterhr. Price": "0.45",
+     "% Change": "41.93%",
+     "Afterhr. Price": "0.38",
      "Afterhr. Close": "0.27",
      "Market Cap": "2.19M",
      "yahoo": {
       "onceki_kapanis": 0.381,
       "seans_fiyati": 0.27,
-      "son_fiyat": 0.45147,
+      "son_fiyat": 0.3832,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
     {
      "No.": "3",
+     "Symbol": "EHGO",
+     "Company Name": "Eshallgo International Inc.",
+     "% Change": "26.67%",
+     "Afterhr. Price": "2.85",
+     "Afterhr. Close": "2.25",
+     "Market Cap": "2.13M",
+     "yahoo": {
+      "onceki_kapanis": 3.37,
+      "seans_fiyati": 2.25,
+      "son_fiyat": 2.8,
+      "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
+     }
+    },
+    {
+     "No.": "4",
      "Symbol": "CLIK",
      "Company Name": "Click Holdings Limited",
-     "% Change": "31.03%",
-     "Afterhr. Price": "0.54",
+     "% Change": "22.34%",
+     "Afterhr. Price": "0.50",
      "Afterhr. Close": "0.41",
      "Market Cap": "3.50M",
      "yahoo": {
@@ -390,107 +405,92 @@
      }
     },
     {
-     "No.": "4",
-     "Symbol": "WTF",
-     "Company Name": "Waton Financial Limited",
-     "% Change": "17.74%",
-     "Afterhr. Price": "3.65",
-     "Afterhr. Close": "3.10",
-     "Market Cap": "149.54M",
-     "yahoo": {
-      "onceki_kapanis": 2.21,
-      "seans_fiyati": 3.1,
-      "son_fiyat": 3.63,
-      "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
-     }
-    },
-    {
      "No.": "5",
-     "Symbol": "CPOP",
-     "Company Name": "Pop Culture Group Co., Ltd",
-     "% Change": "14.37%",
-     "Afterhr. Price": "3.74",
-     "Afterhr. Close": "3.27",
-     "Market Cap": "3.30M",
+     "Symbol": "BLND",
+     "Company Name": "Blend Labs, Inc.",
+     "% Change": "11.99%",
+     "Afterhr. Price": "0.74",
+     "Afterhr. Close": "0.66",
+     "Market Cap": "157.45M",
      "yahoo": {
-      "onceki_kapanis": 1.7201,
-      "seans_fiyati": 3.27,
-      "son_fiyat": 3.6999,
-      "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
+      "onceki_kapanis": 0.5817,
+      "seans_fiyati": 0.6608,
+      "son_fiyat": 0.74,
+      "seans_zamani_utc": "2026-12-31T21:00:03+00:00"
      }
     },
     {
      "No.": "6",
-     "Symbol": "GVH",
-     "Company Name": "Globavend Holdings Limited",
-     "% Change": "13.23%",
-     "Afterhr. Price": "0.63",
-     "Afterhr. Close": "0.56",
-     "Market Cap": "2.39M",
+     "Symbol": "CTM",
+     "Company Name": "Castellum, Inc.",
+     "% Change": "11.79%",
+     "Afterhr. Price": "0.47",
+     "Afterhr. Close": "0.42",
+     "Market Cap": "39.66M",
      "yahoo": {
-      "onceki_kapanis": 0.6072,
-      "seans_fiyati": 0.5564,
-      "son_fiyat": 0.62999,
+      "onceki_kapanis": 0.4052,
+      "seans_fiyati": 0.4174,
+      "son_fiyat": 0.4666,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
     {
      "No.": "7",
-     "Symbol": "GLTK",
-     "Company Name": "GlobalTech Corporation",
-     "% Change": "12.07%",
-     "Afterhr. Price": "3.90",
-     "Afterhr. Close": "3.48",
-     "Market Cap": "176.48M",
+     "Symbol": "CYN",
+     "Company Name": "Cyngn Inc.",
+     "% Change": "11.45%",
+     "Afterhr. Price": "0.30",
+     "Afterhr. Close": "0.27",
+     "Market Cap": "4.11M",
      "yahoo": {
-      "onceki_kapanis": 3.43,
-      "seans_fiyati": 3.48,
-      "son_fiyat": 3.4800000190734863,
+      "onceki_kapanis": 0.2411,
+      "seans_fiyati": 0.2681,
+      "son_fiyat": 0.2988,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
     {
      "No.": "8",
-     "Symbol": "PTIV",
-     "Company Name": "Pineapple Financial Inc.",
-     "% Change": "10.04%",
-     "Afterhr. Price": "0.28",
-     "Afterhr. Close": "0.25",
-     "Market Cap": "6.42M",
+     "Symbol": "OWLS",
+     "Company Name": "Obook Holdings Inc.",
+     "% Change": "10.96%",
+     "Afterhr. Price": "0.49",
+     "Afterhr. Close": "0.44",
+     "Market Cap": "38.87M",
      "yahoo": {
-      "onceki_kapanis": 0.2608,
-      "seans_fiyati": 0.2541,
-      "son_fiyat": 0.272,
-      "seans_zamani_utc": "2026-12-31T20:59:59+00:00"
+      "onceki_kapanis": 0.469,
+      "seans_fiyati": 0.44,
+      "son_fiyat": 0.4739,
+      "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
     {
      "No.": "9",
-     "Symbol": "HOUR",
-     "Company Name": "Hour Loop, Inc.",
-     "% Change": "9.63%",
-     "Afterhr. Price": "1.48",
-     "Afterhr. Close": "1.35",
-     "Market Cap": "47.53M",
+     "Symbol": "UONEK",
+     "Company Name": "Urban One, Inc.",
+     "% Change": "10.49%",
+     "Afterhr. Price": "0.85",
+     "Afterhr. Close": "0.77",
+     "Market Cap": "3.51M",
      "yahoo": {
-      "onceki_kapanis": 1.39,
-      "seans_fiyati": 1.35,
-      "son_fiyat": 1.48,
+      "onceki_kapanis": 0.7031,
+      "seans_fiyati": 0.7701,
+      "son_fiyat": 0.8509,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
     {
      "No.": "10",
-     "Symbol": "ONFO",
-     "Company Name": "Onfolio Holdings, Inc.",
-     "% Change": "9.37%",
-     "Afterhr. Price": "0.37",
-     "Afterhr. Close": "0.34",
-     "Market Cap": "845.50K",
+     "Symbol": "VS",
+     "Company Name": "Versus Systems Inc.",
+     "% Change": "10.49%",
+     "Afterhr. Price": "0.73",
+     "Afterhr. Close": "0.66",
+     "Market Cap": "4.10M",
      "yahoo": {
-      "onceki_kapanis": 0.3539,
-      "seans_fiyati": 0.3383,
-      "son_fiyat": 0.37,
+      "onceki_kapanis": 0.7101,
+      "seans_fiyati": 0.66,
+      "son_fiyat": 0.66,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     }
@@ -505,12 +505,12 @@
      "Company Name": "Meiwu Technology Company Limited",
      "Change 1W": "400.00%",
      "Stock Price": "5.25",
-     "Volume": "81,872,741",
+     "Volume": "85,596,559",
      "Market Cap": "138.23M",
      "yahoo": {
       "onceki_kapanis": 0.6081,
       "seans_fiyati": 5.25,
-      "son_fiyat": 8.9284,
+      "son_fiyat": 7.54,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -520,12 +520,12 @@
      "Company Name": "Waton Financial Limited",
      "Change 1W": "399.84%",
      "Stock Price": "3.100",
-     "Volume": "5,922,358",
+     "Volume": "5,467,113",
      "Market Cap": "149.54M",
      "yahoo": {
       "onceki_kapanis": 2.21,
       "seans_fiyati": 3.1,
-      "son_fiyat": 3.63,
+      "son_fiyat": 3.3501,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -535,12 +535,12 @@
      "Company Name": "Dragonfly Energy Holdings Corp.",
      "Change 1W": "257.64%",
      "Stock Price": "5.15",
-     "Volume": "34,569,477",
+     "Volume": "34,076,743",
      "Market Cap": "10.04M",
      "yahoo": {
       "onceki_kapanis": 4.0,
       "seans_fiyati": 5.15,
-      "son_fiyat": 4.5986,
+      "son_fiyat": 4.72,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -550,12 +550,12 @@
      "Company Name": "Einride AB (publ)",
      "Change 1W": "141.16%",
      "Stock Price": "0.730",
-     "Volume": "1,057,400",
+     "Volume": "1,043,247",
      "Market Cap": "107.08M",
      "yahoo": {
       "onceki_kapanis": 0.8607,
       "seans_fiyati": 0.73,
-      "son_fiyat": 0.7,
+      "son_fiyat": 0.7891,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -565,12 +565,12 @@
      "Company Name": "Idaho Copper Corporation",
      "Change 1W": "117.54%",
      "Stock Price": "1.550",
-     "Volume": "137,196,535",
+     "Volume": "134,548,067",
      "Market Cap": "29.11M",
      "yahoo": {
       "onceki_kapanis": 0.612,
       "seans_fiyati": 1.55,
-      "son_fiyat": 1.5209,
+      "son_fiyat": 1.45,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -585,7 +585,7 @@
      "yahoo": {
       "onceki_kapanis": 1.99,
       "seans_fiyati": 2.14,
-      "son_fiyat": 2.14,
+      "son_fiyat": 1.98,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -610,12 +610,12 @@
      "Company Name": "Intrusion Inc.",
      "Change 1W": "97.45%",
      "Stock Price": "0.325",
-     "Volume": "17,372,483",
+     "Volume": "18,522,193",
      "Market Cap": "8.97M",
      "yahoo": {
       "onceki_kapanis": 0.2585,
       "seans_fiyati": 0.325,
-      "son_fiyat": 0.3381,
+      "son_fiyat": 0.352,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -625,12 +625,12 @@
      "Company Name": "Origin Agritech Limited",
      "Change 1W": "91.20%",
      "Stock Price": "0.876",
-     "Volume": "1,124,118",
+     "Volume": "1,104,470",
      "Market Cap": "10.44M",
      "yahoo": {
       "onceki_kapanis": 1.03,
       "seans_fiyati": 0.876,
-      "son_fiyat": 0.8721,
+      "son_fiyat": 0.8962,
       "seans_zamani_utc": "2026-12-31T21:00:00+00:00"
      }
     },
@@ -638,14 +638,14 @@
      "No.": "10",
      "Symbol": "BODI",
      "Company Name": "The Beachbody Company, Inc.",
-     "Change 1W": "89.82%",
+     "Change 1W": "90.84%",
      "Stock Price": "3.750",
-     "Volume": "246,457",
+     "Volume": "261,684",
      "Market Cap": "27.39M",
      "yahoo": {
       "onceki_kapanis": 3.3,
       "seans_fiyati": 3.75,
-      "son_fiyat": 3.7369,
+      "son_fiyat": 3.73,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },
@@ -660,7 +660,7 @@
      "yahoo": {
       "onceki_kapanis": 2.28,
       "seans_fiyati": 2.47,
-      "son_fiyat": 2.4791,
+      "son_fiyat": 2.47,
       "seans_zamani_utc": "2026-12-31T21:00:01+00:00"
      }
     },

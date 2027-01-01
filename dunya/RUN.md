@@ -1,13 +1,14 @@
 # Ayşe Bu Dünyada — günlük bölüm (TikTok ayse30_gun, her gün 13:30 İstanbul)
 
-## GÖRÜNTÜ: 3D Roblox sinematik (kullanıcı, 1 Ocak 2027: ZORUNLU, aşağıdaki eski 2D notlarından üstündür)
-Yalnızca `dunya/engine3d.py` kullanılır. Eski engine.py / insan.py / mekan.py / bolum/*.py 2D'dir, KULLANMA. Söz dizimi şablonu: dunya/bolum3d/ornek.py.
+gun02.py yalnızca ÇİZİM ve KOD şablonudur (karakter, mekân, replik yapısı). Senaryo kalıbı ondan alınmaz.
 
-## VİRAL KURGU (kullanıcı, 1 Ocak 2027: izlenmeler düştü, daha dikkat çekici)
-- Ölçüm: 26 Aralık 122 bin, sonraki bölümler 170-6700. Tutan bölüm: herkesin merak edip kendine uyarladığı kural (kafadaki para). Kural para, statü, utanç, aile gibi herkesin "ben olsam" diyeceği bir şeye dokunsun (kafa üstü sayaç yasağı sürer).
-- İlk cümle en fazla 2 sn ve kayıp/tehlike içersin; ilk karede büyük yakın yüz veya kalabalık aksiyon (sfx='boom').
-- Toplam 60-75 sn. Her plan en fazla 3-4 sn; art arda iki planda aynı kamera olmasın (cu / low / wide / auto karıştır).
-- Yanlarda en az 3-4 karakter; her 10 saniyede yeni ters köşe; finalde en büyük darbe.
+## GÖRÜNTÜ (kullanıcı, 1 Ocak 2027)
+Kullanıcı Ayşe'nin 3D örneğini gördü ve "böyle yapma" dedi: dunya/engine3d.py KULLANMA, eski görüntüyle (engine.py) devam et. Kullanıcı yeni bir örneği onaylamadan görüntü tarzı değişmez.
+
+## VİRAL KURGU (izlenmeler düştü)
+- Kural herkesin "ben olsam" diyeceği bir şeye dokunsun (para, statü, utanç, aile; kafa üstü sayaç yasak).
+- İlk cümle en fazla 2 sn ve kayıp/tehlike içersin; ilk karede yakın yüz veya kalabalık aksiyon.
+- 60-75 sn; her plan en fazla 3-4 sn; her 10 saniyede yeni ters köşe.
 
 ## SENARYO ÇEŞİTLİLİĞİ (kullanıcı, 29 Aralık 2026: ZORUNLU, her şeyden önce gelir)
 Kullanıcı "hep aynı senaryo, hepsinde kafasının üstünde bir şey var, çok saçma" dedi.
@@ -46,7 +47,7 @@ Kullanıcı "hep aynı senaryo, hepsinde kafasının üstünde bir şey var, ço
 - Kod örneği (senaryo değil): bolum/gun03.py.
 
 ## Değişmez
-- Ayşe: r3d/stage.js CH.ayse (uzun saç, kırmızı toka, sarı ceket, kot). Değiştirme.
+- Ayşe: insan.CH['ayse'] (uzun saç, kırmızı toka, sarı ceket, kot). Değiştirme.
 - Ayşe'nin sesi ve sabit sesler (eleven_v4, Elevenlabs_MCP creative_generate_speech, generations_count 1; kısa İngilizce yön etiketi serbest: [shocked], [whispering]):
   - Anlatıcı n: Fuat Han `ewgzwVywwo2pwiucAGxW`
   - Ayşe a: Yelda `KQTJakrZuLnQvH2n7LwW`
@@ -55,7 +56,7 @@ Kullanıcı "hep aynı senaryo, hepsinde kafasının üstünde bir şey var, ço
   - Kadın arkadaş: Bade `yLicw52DLpAN2Snhr13z`
   - Genç/orta yaş erkek: Hasan Yasin `tILIOdKERNNbBHVEXk7I`
   - Yaşlı erkek: Ergun Kalbak `0DihkedLJYKoWg7H1u4d`
-- ElevenLabs YALNIZCA seslendirme (bölüm başı ~1200 kredi; boşa tekrar üretme). Görüntü kodla (3D) üretilir.
+- ElevenLabs YALNIZCA seslendirme (bölüm başı ~1200 kredi; boşa tekrar üretme). Görüntü kodla çizilir.
 - Gerçek kişi, siyaset, din, tuvalet esprisi yok. Hisse serisi dosyalarına/görevlerine dokunma.
 
 ## Senaryo
@@ -66,16 +67,13 @@ Kullanıcı "hep aynı senaryo, hepsinde kafasının üstünde bir şey var, ço
 5. KAPANIŞ CÜMLESİ YOK (kullanıcı, 29 Aralık 2026): "Yarın Ayşe hangi dünyaya gitsin? Yorumlara yaz" seslendirmede ve ekranda olmaz. Video son espriyle ve kısa bir tepkiyle biter. (TikTok açıklaması aynı kalır.)
 Her gün yeni dünya (durum.json'daki kullanılanlara bak).
 
-## Üretim (3D; Claude kotasını az harca: motoru yeniden yazma)
-1. `dunya/bolum3d/gunNN.py` yaz: OUT=..., say(ses_anahtarı, sıra, altyazı, konuşan, S(set, a(...), ..., cam=..., props=[...]), sfx=..., big=...), P(süre, S(...)), en sonda build().
-   - Setler: street school kitchen salon market shop park office city desk. Karakterler: ayse anne teyze amca adam kadin dede cocuk mudur.
-   - Poz: down up point shrug cheeks hold one wave think phone run arms hips. Yüz: idle happy shock angry sad sly flat. Yürüyerek giriş: from_=(x,z), dur=1.2.
-   - Kamera: 'auto' | 'wide' | ('cu',kim) | ('low',kim) | dict(p=[..],l=[..],p2=[..],l2=[..]). Eşya: prop('sign',x,z,text=..), 'bush', 'crate', 'box', 'gold', 'ball'.
-   - Yan yana karakter arası en az 1.2 birim (x ekseni -1.8..1.8); kalabalıkta z ile derinlik ver (z negatif = arkada).
-2. Konuşmacı başına TEK ses: replikler sırayla, aralarında `[long pause]`. curl ile `/tmp/bolum/<anahtar>.mp3`.
-3. `cd /tmp/bolum && echo '{"a":5,"n":3,...}' > sayilar.json && python3 <repo>/dunya/engine3d.py sayilar.json spans` (her anahtarda replik sayısı), sonra `python3 <repo>/dunya/ses.py spans.json` (bir kez).
-4. Gerekirse `pip install playwright numpy scipy --break-system-packages`.
-5. `cd /tmp/bolum && python3 <repo>/dunya/engine3d.py <repo>/dunya/bolum3d/gunNN.py sheet` → sheet.jpg'ye Read ile bak, düzelt → aynı komut `render` (yaklaşık 6-8 dk: timeout 600000; süre yetmezse run_in_background).
+## Üretim (Claude kotasını az harca: motoru/çizimi yeniden yazma)
+1. `bolum/gunNN.py` yaz: gun02.py'yi şablon al (L=replik, P=sessiz an, a()=karakter, S/CU/SPLIT). Ortak kod sahne.py.
+   Yeni mekân mekan.py'ye, yeni karakter insan.CH'ye eklenir; dünyanın gerektirdiği eşya/dekoru bölüm dosyasında çiz. Konuşan karakter anahtarları COL'da olmalı.
+2. Konuşmacı başına TEK ses: replikler sırayla, aralarında `[long pause]`. curl ile `/tmp/bolum/<anahtar>.mp3` (anahtar: n, a, anne, teyze, sofor, amca...).
+3. Kelime zamanlarından spans.json yaz ({"a":[[bas,bitis],...]}), sonra `cd /tmp/bolum && python3 <repo>/dunya/ses.py spans.json`.
+4. Kurulum: `pip install cairocffi opencv-python-headless numpy scipy --break-system-packages`; yazı tipi Poppins Bold.
+5. `cd /tmp/bolum && PYTHONPATH=<repo>/dunya python3 <repo>/dunya/engine.py <repo>/dunya/bolum/gunNN.py sheet` → sheet.jpg'de taşma/çakışma bak, düzelt → `render` (timeout 600000).
 6. Kontrol: ffprobe 1080x1920, ses+görüntü, 60-90 sn. Geçmezse paylaşma.
 
 ## Paylaşım

@@ -5,7 +5,8 @@ Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gu
 ## Zamanlama ve seçim (kullanıcı talimatı)
 - Görev piyasa saatinde (~22:20 Europe/Istanbul = 14:20 ET) çalışır, videoyu hazırlar ve hemen paylaşır (shareNow).
 - Yalnızca %40 ve üzeri yükselmiş hisse. Önce O ANKİ canlı seans (piyasa öncesi / normal seans / piyasa sonrası; hangisindeysek) en yüksek yükselenler; yoksa günün diğer seansları; yoksa haftalık (son 5 işlem günü); yoksa aylık. Dönemi videoda söyle, "önceki kapanış" yerine dönem başı fiyatını kullan. Hiçbirinde doğrulanmış hisse yoksa video üretme, paylaşma, sadece rapor yaz.
-- Her gün FARKLI hisse; bir hisse asla tekrar kullanılmaz (durum_hisse.json kullanilan_tickerlar). Hafta sonu/tatilde son işlem gününe bak.
+- SEÇİM (kullanıcı, 1 Ocak 2027; üstteki seans sırasının YERİNE geçer): üç seans listesinin HEPSİNE bak ve doğrulanabilen (tekrar kuralına uyan) EN ÇOK yükselen hisseyi seç (örnek: önceki kapanıştan yüzlerce/binlerce % gidenler, WNW gibi). "simdi" = o hissenin doğrulanmış en güncel fiyatı (piyasa sonrası varsa o), "yuzde" önceki kapanışa göre hesaplanır. 1 Ocak 22:21 videosu: WNW (0,61 → piyasa sonrası yaklaşık 7,5; veriden doğrula).
+- Her gün FARKLI hisse; aynı hisse yalnızca YENİ bir günde %100 ve üzeri yeni bir yükseliş yaptıysa tekrar kullanılabilir (durum_hisse.json kullanilan_tickerlar; kullanıcı, 1 Ocak 2027). Hafta sonu/tatilde son işlem gününe bak.
 - Kaynaklar: stockanalysis.com gainers/premarket/after-hours, Yahoo, Benzinga, Motley Fool. Sayfa bugünün tarihli/saatli olmalı; mümkünse iki kaynakla doğrula; kaynaklar çelişirse o hisseyi geç. Ara fiyat UYDURMA (grafik yalnızca iki doğrulanmış fiyatı gösterir). Haber nedenini doğrulayamıyorsan söyleme.
 
 ## GİRİŞ KURALI (kullanıcı notu, kesin)

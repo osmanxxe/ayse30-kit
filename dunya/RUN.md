@@ -81,3 +81,6 @@ Her gün yeni dünya (durum.json'daki kullanılanlara bak).
 - Açıklama ASLA boş olmasın (hisse görevi boş açıklamalıyı kendi videosu sanıyor):
   `Ayşe bu dünyada 🌍 <tek cümlelik kanca>\nYarın hangi dünyaya gitsin? Yorumlara yaz 👇\n#aysebudunyada #çizgifilm #komedi #keşfet`
 - Sonra durum.json güncelle, bölüm dosyasını commit + push.
+
+## Kalite
+Render öncesi ve paylaşım öncesi `KALITE.md` (depo kökü) listesini uygula.

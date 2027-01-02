@@ -56,3 +56,6 @@ Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gu
 ## Her çalışmada kayıt ve bildirim (kullanıcı onayı, 23 Aralık 2026)
 - Sonuç ne olursa olsun `hisse_log.md` dosyasına tek satır ekle: tarih saat | PAYLAŞILDI veya PAYLAŞILMADI | hisse | neden (hangi adım, hangi hata ya da hangi kaynaklara bakıldı). Commit + push et.
 - Video paylaşılamadıysa PushNotification aracıyla (ToolSearch ile yükle) kısa nedeni bildir.
+
+## Kalite
+Render öncesi ve paylaşım öncesi `KALITE.md` (depo kökü) listesini uygula.

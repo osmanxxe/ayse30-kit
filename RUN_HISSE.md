@@ -33,6 +33,8 @@ Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gu
 - Kanal PARA SORUNU ÇÖZMEZ: kazandı, kurtuldu, zengin oldu, girdi/aldı YOK; giriş ve uyarı kuralları aynen geçerli.
 
 ## Veri kaynağı
+- FİYAT-SEANS EŞLEŞMESİ (2 Ocak 2027, KESİN): `en_yukselenler` içindeki `son_fiyat`/`yuzde` çoğu zaman PİYASA SONRASI fiyattır, seans fiyatı DEĞİLDİR. "seansında" diyorsan yalnızca `listeler.seans` satırındaki "Stock Price" ve "% Change" (= yahoo.seans_fiyati) kullanılır. "piyasa sonrasında" diyorsan yahoo.son_fiyat ve yüzdesi önceki kapanışa göre hesaplanır; seans zamanından sonra olduğu doğrulanmalı. Fiyat, yüzde ve seans adı aynı satırdan gelmeli; render öncesi tekrar karşılaştır.
+- bolumler/kup_ornek1-3'teki rakamlar bu hatayı taşır: yalnızca hikâye ve çekim kalıbı kopyalanır, rakam KOPYALANMAZ.
 0. İşe başlarken verinin tazeliğine bak: alindi_utc 1 saatten eskiyse `date -u > veri/tetik; git add veri/tetik; git commit -m "veri tetik"; git push` yap (botu hemen çalıştırır), 2-3 dakika sonra `git pull --rebase`. Gelmezse eldeki veriyle devam et.
 
 ### Notlar (25 Aralık 2026: tarayıcı/WebFetch olmadığı için 24 Aralık akşamı video çıkmadı)

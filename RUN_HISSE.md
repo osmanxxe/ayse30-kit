@@ -22,14 +22,15 @@ Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gu
 
 ## TikTok açıklaması: HER ZAMAN BOŞ (text yok, metadata.tiktok.title yok, hashtag yok). Kullanıcı notundaki caption şablonu TikTok'ta KULLANILMAZ.
 
-## Hikâye şablonu + 2D çizgi görüntü (kullanıcı, 2 Ocak 2027: ZORUNLU; Roblox/3D KALDIRILDI)
-- `make_hisse3d.py` ve küp/oyuncak görünümü kullanılmaz. Görüntü: `hisse_mix.py` + `make_hisse.py`, bölüm planı `bolumler/hisse_gunNN.py` (en son bölüm dosyasını kopyala; cümle sayısı = sahne sayısı).
-- Anlatım `promptlar/video_promptlari.md` 3. komutuna göre Türkçe hikâye: tek karakter, yaklaşık 30 sn (25-35), 8 sahne, her bölümde farklı gündelik durum (ör. ay sonu parasızlık).
-  1. Kanca: 8 kelimeden az, ne olacağını merak ettirir. 2-3. Durum ve hisse fiyatı: "Bu hisse <önceki> dolardı." "<Gün Ay> <seansında> <fiyat> dolar oldu!"
-  4. "Peki hangi hisse?" 5. "<TICKER>, yaklaşık yüzde <Z> hareket." + "Bu <seans> fiyatı, satış fiyatı değil."
-  6. Karakter biyografideki kanalı olayın doğal parçası olarak keşfeder (analizler orada paylaşılıyor). 7. Bunun sonucu. 8. Arkadaşa gönderilecek sürpriz son + "Sence hangi hisse? Yorumlara yaz."
-- Her sahneye en çok 6 kelimelik ekran yazısı (S(...) tag).
-- Komutta "teklif sorunu çözer" der; burada kanal PARA SORUNUNU ÇÖZMEZ: kazandı, kurtuldu, zengin oldu, girdi/aldı YOK; üstteki giriş ve uyarı kuralları aynen geçerli. Sürpriz son paradan değil durumun komikliğinden çıkar.
+## Hikâye şablonu + küp kafalı oyuncak dünya (kullanıcı, 2 Ocak 2027: ZORUNLU; 2D ve eski 3D Roblox KULLANILMAZ)
+- Görüntü YALNIZCA `make_hisse_kup.py`. `make_hisse.py`, `hisse_mix.py`, `make_hisse3d.py` kullanılmaz. Kaynak promptlar: `promptlar/video_promptlari.md`.
+- Plan: `bolumler/kup_gunNN.py`; en uygun örnekten kopyala (kup_ornek1 ofis, kup_ornek2 gece mutfak, kup_ornek3 sevgili). ÖRNEK HİKÂYELERİ AYNEN TEKRARLAMA: her gün farklı gündelik durum, ana karakter, mekân ve final; son 5 bölümün konusuna bak.
+- Tam 10 cümle = 8 sahne (5. ve 8. sahne ikişer cümle), 25-32 sn, hem gerilim hem komedi:
+  1. Kanca, 8 kelimeden az. 2. Durum. 3. Önceki fiyat ve "<Gün Ay> <seansında> <fiyat> oldu". 4. "Hangi hisse?" sorusu (hikâyenin içinden)
+  5. "<TICKER harf harf okunuşu>, yaklaşık yüzde <Z> hareket." + "Bu <seans> fiyatı, satış fiyatı değil."
+  6. Biyografideki kanal olayın doğal parçası olarak ortaya çıkar. 7. Sonucu. 8. Arkadaşa gönderilecek sürpriz son + "Sıradaki hisseyi yorumlara yaz."
+- Her sahnede en çok 6 kelimelik yazı. Ticker'ı seslendirme metninde harf harf yaz (COPR = "Ce O Pe Re").
+- Kanal PARA SORUNU ÇÖZMEZ: kazandı, kurtuldu, zengin oldu, girdi/aldı YOK; giriş ve uyarı kuralları aynen geçerli.
 
 ## Veri kaynağı
 0. İşe başlarken verinin tazeliğine bak: alindi_utc 1 saatten eskiyse `date -u > veri/tetik; git add veri/tetik; git commit -m "veri tetik"; git push` yap (botu hemen çalıştırır), 2-3 dakika sonra `git pull --rebase`. Gelmezse eldeki veriyle devam et.
@@ -46,8 +47,8 @@ Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gu
 1. osmanxxe/ayse30-kit oturumda yoksa add_repo (push) + klonla. durum_hisse.json oku; N = son_gun+1 (seri GÜN 3'ten başlar; durum_hisse.json son_gun=2). Bugün saat 12:00'den (İstanbul) sonra paylaşılmış/planlı HİSSE postu (metni boş olan) varsa hiçbir şey yapma ve dur (23:21 yedek çalışması için) (Buffer org 6b1494829a5817de0a00fe97, TikTok channel 6b257e93b77058c0401488a6; Zeynep 13:30 postu ayrı).
 2. Hisseyi seç/doğrula. hisse_cfg/gunNN.json: {"ticker","onceki","simdi","yuzde","seans"}; seans = "PİYASA ÖNCESİ" | "SEANS" | "PİYASA SONRASI" | "HAFTALIK" | "AYLIK" (kısa etiket).
 3. Metni ses/hisse_gunNN.txt dosyasına yaz (hikâye şablonu).
-4. Ses: ElevenLabs creative_generate_speech, eleven_multilingual_v2, voice_id KQTJakrZuLnQvH2n7LwW (Yelda), generations_count 1; creative_get_generations → preview_url, curl ile ses/hisse_gunNN.mp3; sonra ffmpeg -filter:a atempo=1.08. Süre 25-35 sn.
-5. Bölüm planını yaz. `GUN=NN python3 hisse_mix.py` → `GUN=NN STILL=0,4,9,14,20,27 python3 make_hisse.py` → chk/kontrol_hisseNN.jpg'ye Read ile bak. Sonra `GUN=NN AUDIO=ses/hisse_gunNN_mix.mp3 python3 make_hisse.py` → video/Hisse_GunNN.mp4 (timeout 600000).
+4. Ses: ElevenLabs creative_generate_speech, eleven_v4, generations_count 1, duygu etiketleriyle ([nervous], [excited], [whispering]). Ses ana karaktere göre: Yelda KQTJakrZuLnQvH2n7LwW, Ayça eUUtjbi66JcWz3T4Gvvo, erkek Fuat Han ewgzwVywwo2pwiucAGxW. creative_get_generations → preview_url, curl; ffmpeg -filter:a atempo=1.05 → ses/hisse_gunNN.mp3.
+5. Gerekirse `pip install playwright numpy --break-system-packages`. `GUN=NN STILL=1 python3 make_hisse_kup.py` → chk/kup_NN.jpg'ye Read ile bak (yüz kapanmasın, yazı taşmasın). Yazdırdığı sahne saatlerini sesteki duraklarla (align.silences) karşılaştır; kayıksa plana `BASLAR = {cümle no: saniye}` ekle. Sonra `GUN=NN python3 make_hisse_kup.py` → video/Hisse_GunNN.mp4 (yaklaşık 2 dk; timeout 600000), `python3 kalite_kontrol.py`.
 6. /mnt/user-data/outputs/Hisse_GunNN.mp4'e kopyala, sync, sha256sum, upload_client_file. create_post: TikTok channel, automatic, shareNow, assets video, text BOŞ.
 7. durum_hisse.json güncelle, yeni dosyaları commit+push. En fazla 4 satır rapor.
 - Ses/video kontrolü başarısızsa hiçbir şey paylaşma. API anahtarı dosyaya yazma. osmanxxe/onurbey-2 ve nasdaqmete-video'ya dokunma.

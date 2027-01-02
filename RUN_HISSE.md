@@ -29,6 +29,7 @@ Zeynep dizisinden (13:30) AYRI. Zeynep dosyalarına (make_zeynep.py, bolumler/gu
   1. Kanca, 8 kelimeden az. 2. Durum. 3. Önceki fiyat ve "<Gün Ay> <seansında> <fiyat> oldu". 4. "Hangi hisse?" sorusu (hikâyenin içinden)
   5. "<TICKER harf harf okunuşu>, yaklaşık yüzde <Z> hareket." + "Bu <seans> fiyatı, satış fiyatı değil."
   6. Biyografideki kanal olayın doğal parçası olarak ortaya çıkar. 7. Sonucu. 8. Arkadaşa gönderilecek sürpriz son + "Sıradaki hisseyi yorumlara yaz."
+- İLK SANİYE (2 Ocak 2027 analizi, küp tarzında deneniyor): 1. cümle en fazla 5 kelime; 1. sahne iki çekim, 1,2. saniyeye yakın ana karakterin yüzüne yakın plana kes (`cekim` 2. öğe, `bas` ile). Gerekçe: eski tarzda ortalama izlenme 2-4 sn.
 - Her sahnede en çok 6 kelimelik yazı. Ticker'ı seslendirme metninde harf harf yaz (COPR = "Ce O Pe Re").
 - Kanal PARA SORUNU ÇÖZMEZ: kazandı, kurtuldu, zengin oldu, girdi/aldı YOK; giriş ve uyarı kuralları aynen geçerli.
 

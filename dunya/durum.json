@@ -1,5 +1,5 @@
 {
- "sonraki": 10,
+ "sonraki": 11,
  "bolumler": [
   {
    "no": 1,
@@ -40,6 +40,11 @@
    "no": 9,
    "tarih": "2027-01-01",
    "dunya": "okula en geç gelen alkışlanıyor, erken gelen kapıda ceza bekliyor (okul kapısı, geri geri girme, en geç gelen veli anne)"
+  },
+  {
+   "no": 10,
+   "tarih": "2027-01-02",
+   "dunya": "misafir gelince ev sahibi ağırlanır; yemeği, çayı, bulaşığı misafir yapar (salon, mahalle kapışması, Nermin Teyze, kırk kişilik bulaşık)"
   }
  ],
  "yayinlanmayan_fikirler": [
@@ -47,5 +52,12 @@
   "evlilik puanı 100 olanın sözü kesiliyor (kullanıcı beğenmedi, tekrar kullanma)"
  ],
  "siradaki_fikirler": [],
- "planli": []
+ "planli": [
+  {
+   "no": 10,
+   "tarih": "2027-01-02",
+   "buffer_post": "6b38ab5b4ded4d9c9164637e",
+   "saat": "13:30+03:00"
+  }
+ ]
 }
